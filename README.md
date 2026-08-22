@@ -103,36 +103,3 @@ hub changes; §5.4 documents it changing under our own instrument mid-study.
 Every snapshot carries a provenance record — source commit, interpreter version,
 platform, endpoint, request rate, throttle count, collection timestamp — so a
 re-run that disagrees is a second observation, not a failed reproduction.
-
-## Before uploading
-
-```
-NAMES='Your Name,Your Institution' make scan
-make package NAMES='Your Name'
-```
-
-`anon_scan.py` looks for two things: *structural* leaks whose shape identifies
-someone regardless of who they are (home-directory paths, e-mail addresses, git
-remotes, private keys, ORCIDs), and *names* you supply. Names are matched on
-word boundaries and are never stored in the repository — pass them on the
-command line or in `ANON_NAMES`, so the scanner itself carries no identity and
-is safe to ship inside the artifact it checks.
-
-Read every hit. A repository name in the census can legitimately contain a
-name-like substring; ours turned up exactly one, a model called
-`nelsonhawk/…`, and nothing real. A home-directory path never can.
-
-Two hits are expected on a clean tree, and both are the tool working:
-`paper/main.tex` carries two `@example.org` placeholder addresses in the author
-block. That domain is IANA-reserved for documentation, and the addresses are
-suppressed during review by the class's `anonymous` option — but they are also the exact place a real
-address would appear once the camera-ready fills that block in, which is why
-the scan flags their shape rather than trusting their content.
-
-`make package` runs the scan itself and refuses to build a bundle that fails it.
-
-## Licensing
-
-Not set. Choose one before release — artifact evaluation generally requires an
-explicit licence, and the measurement snapshots and the code may warrant
-different ones.
