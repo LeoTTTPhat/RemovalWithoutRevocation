@@ -1,0 +1,82 @@
+{
+ "collected_utc": "2026-10-31T06:43:37Z",
+ "parents": {
+  "microsoft/WizardLM-2-7B": {
+   "census_name": "microsoft/WizardLM-2-7B",
+   "probe_aug2026": {
+    "id": "microsoft/WizardLM-2-7B",
+    "state": "restricted",
+    "code": 401
+   },
+   "census_children": [
+    "MaziyarPanahi/WizardLM-2-7B-GGUF",
+    "KLMFOREVER/WizardLM-2-7B-GGUF-Q4-K_M",
+    "MaziyarPanahi/WizardLM-2-7B-AWQ",
+    "mradermacher/WizardLM-2-7B-GGUF",
+    "RikudouSage/WizardLM-2-7B-GGUF"
+   ],
+   "children_today": {
+    "MaziyarPanahi/WizardLM-2-7B-GGUF": {
+     "status": 200,
+     "downloads": 39218,
+     "gated": false,
+     "private": false
+    },
+    "KLMFOREVER/WizardLM-2-7B-GGUF-Q4-K_M": {
+     "status": 200,
+     "downloads": 226,
+     "gated": false,
+     "private": false
+    },
+    "MaziyarPanahi/WizardLM-2-7B-AWQ": {
+     "status": 200,
+     "downloads": 20,
+     "gated": false,
+     "private": false
+    },
+    "mradermacher/WizardLM-2-7B-GGUF": {
+     "status": 200,
+     "downloads": 113,
+     "gated": false,
+     "private": false
+    },
+    "RikudouSage/WizardLM-2-7B-GGUF": {
+     "status": 200,
+     "downloads": 131,
+     "gated": false,
+     "private": false
+    }
+   },
+   "parent_today": 401,
+   "hub_children_today": 9
+  },
+  "microsoft/WizardLM-2-8x22B": {
+   "census_name": "microsoft/WizardLM-2-8x22B",
+   "probe_aug2026": {
+    "id": "microsoft/WizardLM-2-8x22B",
+    "state": "restricted",
+    "code": 401
+   },
+   "census_children": [
+    "MaziyarPanahi/WizardLM-2-8x22B-GGUF",
+    "backyardai/WizardLM-2-8x22B-GGUF"
+   ],
+   "children_today": {
+    "MaziyarPanahi/WizardLM-2-8x22B-GGUF": {
+     "status": 200,
+     "downloads": 4039,
+     "gated": false,
+     "private": false
+    },
+    "backyardai/WizardLM-2-8x22B-GGUF": {
+     "status": 200,
+     "downloads": 2069,
+     "gated": false,
+     "private": false
+    }
+   },
+   "parent_today": 401,
+   "hub_children_today": 18
+  }
+ }
+}

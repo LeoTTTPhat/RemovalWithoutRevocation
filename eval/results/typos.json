@@ -1,0 +1,314 @@
+{
+  "provenance": {
+    "method": "edit-distance-1 neighbour within the same owner, against every name the public can resolve",
+    "seed": 20270126,
+    "resolving_pool": 227527,
+    "network": "none; offline over census.json and removals_full.json"
+  },
+  "arms": [
+    {
+      "arm": "unresolvable",
+      "n": 6067,
+      "with_neighbour": 248,
+      "rate": 0.04087687489698368,
+      "ci95": [
+        0.03617812315417939,
+        0.04615666720580342
+      ],
+      "examples": [
+        {
+          "declared": "0xSero/GLM-4.7-REAP-40",
+          "resolves": "0xSero/GLM-4.7-REAP-50"
+        },
+        {
+          "declared": "Alphacode-AI/AlphaMist7B-slr-v4",
+          "resolves": "Alphacode-AI/AlphaMist7B-slr-v1"
+        },
+        {
+          "declared": "Alphacode-AI/AlphaMist7B-slr-v4-slow2",
+          "resolves": "Alphacode-AI/AlphaMist7B-slr-v4-slow"
+        },
+        {
+          "declared": "Alsebay/L3-8B-SMaid-v0.3",
+          "resolves": "Alsebay/L3-8B-SMaid-v0.1"
+        },
+        {
+          "declared": "AmberYifan/Qwen2.5-14B-Instruct-ultrafeedback-iterdpo-iter3-RPO",
+          "resolves": "AmberYifan/Qwen2.5-14B-Instruct-ultrafeedback-iterdpo-iter2-RPO"
+        },
+        {
+          "declared": "AmberYifan/Qwen2.5-14B-Instruct-ultrafeedback-spin-iter1-RPO",
+          "resolves": "AmberYifan/Qwen2.5-14B-Instruct-ultrafeedback-spin-iter2-RPO"
+        },
+        {
+          "declared": "AmberYifan/Qwen2.5-14B-Instruct-wildfeedback-RPO-iterDPO-iter1",
+          "resolves": "AmberYifan/Qwen2.5-14B-Instruct-wildfeedback-RPO-iterDPO-iter2"
+        },
+        {
+          "declared": "BookingCare/multilingual-e5-base-v2",
+          "resolves": "BookingCare/multilingual-e5-base-v3"
+        }
+      ]
+    },
+    {
+      "arm": "control (resolves)",
+      "n": 6067,
+      "with_neighbour": 1011,
+      "rate": 0.16663919564859073,
+      "ci95": [
+        0.1574736817101653,
+        0.17622659238894267
+      ],
+      "examples": [
+        {
+          "declared": "Darkknight535/Magidonia-24B-v4.3-heretic-v4",
+          "resolves": "Darkknight535/Magidonia-24B-v4.3-heretic-v3"
+        },
+        {
+          "declared": "T3Q-LLM/T3Q-LLM2-sft1.2",
+          "resolves": "T3Q-LLM/T3Q-LLM2-sft1.3"
+        },
+        {
+          "declared": "ToastyPigeon/gemma-4-12b-marvin-v1",
+          "resolves": "ToastyPigeon/gemma-4-12b-marvin-v2"
+        },
+        {
+          "declared": "alpindale/Llama-3.2-3B",
+          "resolves": "alpindale/Llama-3.2-1B"
+        },
+        {
+          "declared": "AetherArchitectural/lwd-Mirau-RP-14B",
+          "resolves": "AetherArchitectural/lwd-Mirau-RP-14b"
+        },
+        {
+          "declared": "zelk12/MT1-Gen5-gemma-2-9B",
+          "resolves": "zelk12/MT-Gen5-gemma-2-9B"
+        },
+        {
+          "declared": "amadeusai/Amadeus-Verbo-MI-Qwen-2.5-7B-PT-BR-Instruct-Experimental",
+          "resolves": "amadeusai/Amadeus-Verbo-BI-Qwen-2.5-7B-PT-BR-Instruct-Experimental"
+        },
+        {
+          "declared": "djomo/MISTRALllux2000-7b-v6",
+          "resolves": "djomo/MISTRALllux2000-7b-v3"
+        }
+      ]
+    },
+    {
+      "arm": "unresolvable, neighbour also unresolvable",
+      "n": 6067,
+      "with_neighbour": 846,
+      "rate": 0.13944288775342015,
+      "ci95": [
+        0.1309541698857406,
+        0.14838790655025383
+      ],
+      "examples": [
+        {
+          "declared": "0xA50C1A1/Llama-3.3-8B-Casimir-v0.1",
+          "resolves": "0xA50C1A1/Llama-3.3-8B-Casimir-v0.2"
+        },
+        {
+          "declared": "0xA50C1A1/Llama-3.3-8B-Casimir-v0.2",
+          "resolves": "0xA50C1A1/Llama-3.3-8B-Casimir-v0.1"
+        },
+        {
+          "declared": "AIDC-ai-business/Marcoroni-70b",
+          "resolves": "AIDC-ai-business/Marcoroni-7b"
+        },
+        {
+          "declared": "AIDC-ai-business/Marcoroni-7B-v2",
+          "resolves": "AIDC-ai-business/Marcoroni-7B-v3"
+        },
+        {
+          "declared": "AIDC-ai-business/Marcoroni-7B-v3",
+          "resolves": "AIDC-ai-business/Marcoroni-7B-v2"
+        },
+        {
+          "declared": "AIDC-ai-business/Marcoroni-7b",
+          "resolves": "AIDC-ai-business/Marcoroni-70b"
+        },
+        {
+          "declared": "Aleteian/Avalon_5",
+          "resolves": "Aleteian/Avalon_7"
+        },
+        {
+          "declared": "Aleteian/Avalon_7",
+          "resolves": "Aleteian/Avalon_5"
+        }
+      ]
+    },
+    {
+      "arm": "control, neighbour unresolvable",
+      "n": 6067,
+      "with_neighbour": 29,
+      "rate": 0.004779957145211801,
+      "ci95": [
+        0.0033302640684475444,
+        0.006856373029584544
+      ],
+      "examples": [
+        {
+          "declared": "aetherwiing/MN-12B-Starcannon-v3",
+          "resolves": "aetherwiing/MN-12B-Starcannon-v1"
+        },
+        {
+          "declared": "T145/ZEUS-8B-V22",
+          "resolves": "T145/ZEUS-8B-V21"
+        },
+        {
+          "declared": "UsernameJustAnother/Nemo-12B-Marlin-v4",
+          "resolves": "UsernameJustAnother/Nemo-12B-Marlin-v7"
+        },
+        {
+          "declared": "llmfan46/Qwen3.5-9B-ultra-uncensored-heretic-v2",
+          "resolves": "llmfan46/Qwen3.5-9B-ultra-uncensored-heretic-v1"
+        },
+        {
+          "declared": "T145/ZEUS-8B-V8",
+          "resolves": "T145/ZEUS-8B-V5"
+        },
+        {
+          "declared": "OpenBuddy/openbuddy-nemotron-70b-v23.1-131k",
+          "resolves": "OpenBuddy/openbuddy-nemotron-70b-v23.2-131k"
+        },
+        {
+          "declared": "websfactory/Webs-Sejong-31B-v7",
+          "resolves": "websfactory/Webs-Sejong-31B-v2"
+        },
+        {
+          "declared": "jukofyork/DeepSeek-V3-DRAFT-0.6B-v3.0",
+          "resolves": "jukofyork/DeepSeek-V3-DRAFT-0.6B-v2.0"
+        }
+      ]
+    },
+    {
+      "arm": "unresolvable, neighbour in either pool",
+      "n": 6067,
+      "with_neighbour": 1026,
+      "rate": 0.16911158727542444,
+      "ci95": [
+        0.15988929158027756,
+        0.17875263685184078
+      ],
+      "examples": [
+        {
+          "declared": "0xA50C1A1/Llama-3.3-8B-Casimir-v0.1",
+          "resolves": "0xA50C1A1/Llama-3.3-8B-Casimir-v0.2"
+        },
+        {
+          "declared": "0xA50C1A1/Llama-3.3-8B-Casimir-v0.2",
+          "resolves": "0xA50C1A1/Llama-3.3-8B-Casimir-v0.1"
+        },
+        {
+          "declared": "0xSero/GLM-4.7-REAP-40",
+          "resolves": "0xSero/GLM-4.7-REAP-50"
+        },
+        {
+          "declared": "AIDC-ai-business/Marcoroni-70b",
+          "resolves": "AIDC-ai-business/Marcoroni-7b"
+        },
+        {
+          "declared": "AIDC-ai-business/Marcoroni-7B-v2",
+          "resolves": "AIDC-ai-business/Marcoroni-7B-v3"
+        },
+        {
+          "declared": "AIDC-ai-business/Marcoroni-7B-v3",
+          "resolves": "AIDC-ai-business/Marcoroni-7B-v2"
+        },
+        {
+          "declared": "AIDC-ai-business/Marcoroni-7b",
+          "resolves": "AIDC-ai-business/Marcoroni-70b"
+        },
+        {
+          "declared": "Aleteian/Avalon_5",
+          "resolves": "Aleteian/Avalon_7"
+        }
+      ]
+    },
+    {
+      "arm": "control, neighbour in either pool",
+      "n": 6067,
+      "with_neighbour": 1025,
+      "rate": 0.16894676116696886,
+      "ci95": [
+        0.15972822810550136,
+        0.17858425670441627
+      ],
+      "examples": [
+        {
+          "declared": "Darkknight535/Magidonia-24B-v4.3-heretic-v4",
+          "resolves": "Darkknight535/Magidonia-24B-v4.3-heretic-v3"
+        },
+        {
+          "declared": "T3Q-LLM/T3Q-LLM2-sft1.2",
+          "resolves": "T3Q-LLM/T3Q-LLM2-sft1.3"
+        },
+        {
+          "declared": "ToastyPigeon/gemma-4-12b-marvin-v1",
+          "resolves": "ToastyPigeon/gemma-4-12b-marvin-v2"
+        },
+        {
+          "declared": "alpindale/Llama-3.2-3B",
+          "resolves": "alpindale/Llama-3.2-1B"
+        },
+        {
+          "declared": "AetherArchitectural/lwd-Mirau-RP-14B",
+          "resolves": "AetherArchitectural/lwd-Mirau-RP-14b"
+        },
+        {
+          "declared": "zelk12/MT1-Gen5-gemma-2-9B",
+          "resolves": "zelk12/MT-Gen5-gemma-2-9B"
+        },
+        {
+          "declared": "amadeusai/Amadeus-Verbo-MI-Qwen-2.5-7B-PT-BR-Instruct-Experimental",
+          "resolves": "amadeusai/Amadeus-Verbo-BI-Qwen-2.5-7B-PT-BR-Instruct-Experimental"
+        },
+        {
+          "declared": "djomo/MISTRALllux2000-7b-v6",
+          "resolves": "djomo/MISTRALllux2000-7b-v3"
+        }
+      ]
+    }
+  ],
+  "excess_over_control": -0.12576232075160704,
+  "corrected_typo_share": 0.0,
+  "crowding": {
+    "unresolvable": 0.16911158727542444,
+    "control": 0.16894676116696886,
+    "note": "neighbour in either pool, counted as a union rather than as the sum of the two arms; near-equal rates say the instrument tracks how crowded a namespace is"
+  },
+  "co_deletion_on_phantoms": {
+    "arm": "confirmed phantoms",
+    "n": 8,
+    "with_neighbour": 5,
+    "rate": 0.625,
+    "ci95": [
+      0.3057423946026273,
+      0.8631557141764027
+    ],
+    "examples": [
+      {
+        "declared": "Qwen/Qwen2.5-VL-3B",
+        "resolves": "Qwen/Qwen2.5-VL-7B"
+      },
+      {
+        "declared": "Qwen/Qwen2.5-VL-7B",
+        "resolves": "Qwen/Qwen2.5-VL-3B"
+      },
+      {
+        "declared": "Qwen/Qwen3-VL-4B",
+        "resolves": "Qwen/Qwen3-VL-2B"
+      },
+      {
+        "declared": "Qwen/Qwen3-VL-8B",
+        "resolves": "Qwen/Qwen3-VL-2B"
+      },
+      {
+        "declared": "meta-llama/Meta-Llama-3.2-3B",
+        "resolves": "meta-llama/Meta-Llama-3.2-1B"
+      }
+    ]
+  },
+  "finding": "the near-neighbour rate among unresolvable parents is 4.1%, below the 16.7% the same instrument reports for parents that resolve, so it fires harder on names that are demonstrably not typos than on the population it is meant to indict; corrected for that false-positive rate the typo-attributable share floors at zero, and the instrument joins the other two as a failed lower bound rather than a measurement"
+}

@@ -1,0 +1,384 @@
+{
+ "provenance": {
+  "commit": "0eb65ae6fc15f707cd319f444f42d0ee37fb5a89",
+  "python": "3.9.6",
+  "platform": "macOS-26.5.2-arm64-arm-64bit",
+  "collected_utc": "2026-08-22T09:44:31.721523+00:00",
+  "census_n": 200000,
+  "census_collected": "2026-08-10T13:48:53.100168+00:00",
+  "removals_collected": "2026-08-10T23:08:18.774986+00:00"
+ },
+ "removals": {
+  "probed": 33594,
+  "absent": 6067,
+  "restricted": 6067,
+  "by_state": {
+   "present": 27527,
+   "restricted": 6067
+  }
+ },
+ "escape": {
+  "direct_derivatives": 8508,
+  "direct_derivative_edges": 8857,
+  "transitive_closure": 9459,
+  "closure_download_share": 0.0024517683835457394,
+  "closure_downloads": 7083518,
+  "depth_histogram": {
+   "1": 8508,
+   "2": 528,
+   "3": 255,
+   "4": 136,
+   "5": 27,
+   "6": 3,
+   "7": 1,
+   "8": 1
+  },
+  "by_operation_class": {
+   "quant": 6227,
+   "other": 490,
+   "merge": 2454,
+   "adapter": 277,
+   "distill": 11
+  },
+  "max_closure": [
+   "google/gemma-3-12b",
+   309
+  ],
+  "top_removals": [
+   [
+    "google/gemma-3-12b",
+    309
+   ],
+   [
+    "meta-llama/Llama-3-8B-Instruct",
+    84
+   ],
+   [
+    "cocktailpeanut/pony-diffusion-v6-xl",
+    55
+   ],
+   [
+    "meta-llama/Meta-Llama-3.2-3B",
+    48
+   ],
+   [
+    "CultriX/NeuralTrix-v4-bf16",
+    34
+   ],
+   [
+    "armand0e/Qwen3.6-27B-Fable-5-Experimental",
+    33
+   ],
+   [
+    "bardsai/jaskier-7b-dpo-v3.3",
+    33
+   ],
+   [
+    "DavidAU/Qwen3.5-27B-Polar-Rev1-Uncensored-Heretic",
+    32
+   ],
+   [
+    "NurtureAI/neural-chat-7b-v3-1-16k",
+    31
+   ],
+   [
+    "darkc0de/BlackXorDolphTronGOAT",
+    28
+   ],
+   [
+    "stabilityai/stable-diffusion-2-1-base",
+    27
+   ],
+   [
+    "KingNish/KingNish-Llama3-8b",
+    24
+   ],
+   [
+    "Hastagaras/llama-3-8b-okay",
+    23
+   ],
+   [
+    "darkc0de/XortronCriminalComputing",
+    23
+   ],
+   [
+    "nightmedia/Qwen3.5-9B-TNG-PKD-Qwopus-Coder",
+    23
+   ]
+  ]
+ },
+ "revoke": {
+  "statements": 6067,
+  "ingest_total_s": 35.547447332999994,
+  "ingest_per_statement_ms": 5.8591474094280525,
+  "checks": 20000,
+  "check_total_s": 0.04442537500000299,
+  "check_per_artifact_us": 2.2212687500001493,
+  "refused_in_sample": 1008,
+  "reach_root_anchored": 9459,
+  "reach_named_only": 0,
+  "baselines": {
+   "truth_closure": 9459,
+   "truth_note": "the declared transitive closure, which Table 1 shows is itself an undercount; recall below is therefore generous to every baseline and over-refusal is an upper bound",
+   "arms": {
+    "exact_name": {
+     "refused": 0,
+     "recall": 0.0,
+     "over_refused": 0,
+     "over_refused_downloads": 0
+    },
+    "owner_namespace": {
+     "refused": 21937,
+     "recall": 0.07950100433449625,
+     "over_refused": 21185,
+     "over_refused_downloads": 1219066244
+    },
+    "name_heuristic": {
+     "refused": 32456,
+     "recall": 0.8186911935722593,
+     "over_refused": 24712,
+     "over_refused_downloads": 622472353
+    },
+    "declared_one_hop": {
+     "refused": 8508,
+     "recall": 0.8994608309546464,
+     "over_refused": 0,
+     "over_refused_downloads": 0
+    },
+    "root_anchored": {
+     "refused": 9459,
+     "recall": 1.0,
+     "over_refused": 0,
+     "over_refused_downloads": 0
+    }
+   }
+  },
+  "log_size": 6068,
+  "consistency_proof_nodes": 13,
+  "consistency_verify_us": 10.792416499999291,
+  "ingest_note": "issuer-side proof generation recomputes the tree per statement, so per-statement ingest grows with log size; a production log keeps incremental state. Client-side check cost is unaffected."
+ },
+ "retroactive_widening": {
+  "arms": [
+   {
+    "omission": 0.1,
+    "replicates": 5,
+    "realized_omission": [
+     0.0991,
+     0.1009,
+     0.1001,
+     0.0996,
+     0.1014
+    ],
+    "edges_in_full": 130373,
+    "statements_issued": 6067,
+    "statements_reissued": 0,
+    "reissue_cost": 864,
+    "refused_before": 8444,
+    "refused_after": 9459,
+    "gained": 1015,
+    "gained_downloads": 615909,
+    "gained_share_of_final": 0.10730521196743842,
+    "gained_share_min": 0.10339359340310815,
+    "gained_share_max": 0.13066920393276246
+   },
+   {
+    "omission": 0.2,
+    "replicates": 5,
+    "realized_omission": [
+     0.1995,
+     0.2007,
+     0.2001,
+     0.2009,
+     0.2015
+    ],
+    "edges_in_full": 130373,
+    "statements_issued": 6067,
+    "statements_reissued": 0,
+    "reissue_cost": 1631,
+    "refused_before": 7344,
+    "refused_after": 9459,
+    "gained": 2115,
+    "gained_downloads": 1215863,
+    "gained_share_of_final": 0.22359657469077068,
+    "gained_share_min": 0.21017020826725868,
+    "gained_share_max": 0.23459139443915847
+   },
+   {
+    "omission": 0.3,
+    "replicates": 5,
+    "realized_omission": [
+     0.2989,
+     0.3001,
+     0.3005,
+     0.301,
+     0.3019
+    ],
+    "edges_in_full": 130373,
+    "statements_issued": 6067,
+    "statements_reissued": 0,
+    "reissue_cost": 2348,
+    "refused_before": 6328,
+    "refused_after": 9459,
+    "gained": 3131,
+    "gained_downloads": 3360771,
+    "gained_share_of_final": 0.3310075060788667,
+    "gained_share_min": 0.31102653557458504,
+    "gained_share_max": 0.3443281530817211
+   },
+   {
+    "omission": 0.5,
+    "replicates": 5,
+    "realized_omission": [
+     0.4998,
+     0.4991,
+     0.4996,
+     0.5026,
+     0.5037
+    ],
+    "edges_in_full": 130373,
+    "statements_issued": 6067,
+    "statements_reissued": 0,
+    "reissue_cost": 3565,
+    "refused_before": 4534,
+    "refused_after": 9459,
+    "gained": 4925,
+    "gained_downloads": 4571836,
+    "gained_share_of_final": 0.5206681467385559,
+    "gained_share_min": 0.5140078232371287,
+    "gained_share_max": 0.5416005920287557
+   }
+  ],
+  "clustered_arms": [
+   {
+    "omission": 0.1,
+    "replicates": 5,
+    "realized_omission": [
+     0.1,
+     0.1,
+     0.1,
+     0.1,
+     0.1
+    ],
+    "edges_in_full": 130373,
+    "statements_issued": 6067,
+    "statements_reissued": 0,
+    "reissue_cost": 355,
+    "refused_before": 8963,
+    "refused_after": 9459,
+    "gained": 496,
+    "gained_downloads": 943181,
+    "gained_share_of_final": 0.052436832646157096,
+    "gained_share_min": 0.047045142192620786,
+    "gained_share_max": 0.1287662543609261
+   },
+   {
+    "omission": 0.2,
+    "replicates": 5,
+    "realized_omission": [
+     0.2,
+     0.2,
+     0.2,
+     0.2,
+     0.2
+    ],
+    "edges_in_full": 130373,
+    "statements_issued": 6067,
+    "statements_reissued": 0,
+    "reissue_cost": 688,
+    "refused_before": 8144,
+    "refused_after": 9459,
+    "gained": 1315,
+    "gained_downloads": 1260396,
+    "gained_share_of_final": 0.13902103816471087,
+    "gained_share_min": 0.10519082355428692,
+    "gained_share_max": 0.3166296648694365
+   },
+   {
+    "omission": 0.3,
+    "replicates": 5,
+    "realized_omission": [
+     0.3,
+     0.3,
+     0.3,
+     0.3,
+     0.3
+    ],
+    "edges_in_full": 130373,
+    "statements_issued": 6067,
+    "statements_reissued": 0,
+    "reissue_cost": 1654,
+    "refused_before": 7236,
+    "refused_after": 9459,
+    "gained": 2223,
+    "gained_downloads": 1827843,
+    "gained_share_of_final": 0.23501427212178877,
+    "gained_share_min": 0.1598477640342531,
+    "gained_share_max": 0.5019558092821651
+   },
+   {
+    "omission": 0.5,
+    "replicates": 5,
+    "realized_omission": [
+     0.5,
+     0.5,
+     0.5,
+     0.5,
+     0.5
+    ],
+    "edges_in_full": 130373,
+    "statements_issued": 6067,
+    "statements_reissued": 0,
+    "reissue_cost": 4274,
+    "refused_before": 3719,
+    "refused_after": 9459,
+    "gained": 5740,
+    "gained_downloads": 2636853,
+    "gained_share_of_final": 0.6068294745744793,
+    "gained_share_min": 0.41917750290728406,
+    "gained_share_max": 0.8015646474257321
+   }
+  ],
+  "replicates": 5,
+  "top_owner": "mradermacher",
+  "top_owner_edges": 49730,
+  "top_owner_edge_share": 0.3814440106463762,
+  "clustering_note": "both arms are replicated and summarised identically; the clustered arm silences whole uploaders rather than individual edges, matched on the fraction of edges lost",
+  "frozen_enumeration_gain": 0,
+  "frozen_enumeration_note": "a statement carrying its own derivative list gains nothing here by construction; recovering the widening costs one reissued statement per root whose derivative list changed, against the single logged snapshot Revoke publishes"
+ },
+ "archive_confirmed_escape": {
+  "head_exhaustive": {
+   "roots": 51,
+   "closure": 480,
+   "deep": 163,
+   "downloads": 282656,
+   "max_single": 32,
+   "owners": 133,
+   "top_owner": "mradermacher",
+   "top_owner_models": 155,
+   "top_owner_share": 0.3229166666666667
+  },
+  "all_archived": {
+   "roots": 102,
+   "closure": 561,
+   "deep": 162,
+   "downloads": 295385,
+   "max_single": 32,
+   "owners": 139,
+   "top_owner": "mradermacher",
+   "top_owner_models": 223,
+   "top_owner_share": 0.39750445632798576
+  },
+  "note": "the head arm is exhaustive over the largest-closure stratum, so its count is not a sample estimate"
+ },
+ "instrument_disagreement": {
+  "archive_confirmed_removed": 102,
+  "live_confirmed_phantom": 8,
+  "contradictions_confirming_arms": [],
+  "offline_suspected": 45,
+  "contradictions_with_offline_arm": [
+   "Qwen/Qwen-1_8B-Chat"
+  ]
+ }
+}

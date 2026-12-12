@@ -40,19 +40,9 @@ mkdir -p "$STAGE/eval/results"
 find "$ROOT/eval/results" -maxdepth 1 \( -name '*.json' -o -name '*.jsonl' \) \
   ! -name '*.partial.json' -exec cp {} "$STAGE/eval/results/" \;
 
-echo "==> staging paper sources"
-mkdir -p "$STAGE/paper"
-for d in sections appendix tables figures; do
-  [ -d "$ROOT/paper/$d" ] && cp -R "$ROOT/paper/$d" "$STAGE/paper/"
-done
-for f in main.tex abstract.tex acm-common.tex preamble-local.tex refs.bib \
-         Makefile checkpages.py; do
-  [ -f "$ROOT/paper/$f" ] && cp "$ROOT/paper/$f" "$STAGE/paper/"
-done
-
 echo "==> staging artifact documentation"
-cp "$HERE/../README.md" "$HERE/../CLAIMS.md" "$STAGE/"
-mkdir -p "$STAGE/scripts" && cp "$HERE/verify.sh" "$HERE/anon_scan.py" "$STAGE/scripts/"
+cp "$HERE/../README.md" "$HERE/../CLAIMS.md" "$HERE/../tables.sha256" "$STAGE/"
+mkdir -p "$STAGE/scripts" && cp "$HERE/verify.sh" "$HERE/check_tables.py" "$HERE/anon_scan.py" "$STAGE/scripts/"
 
 echo "==> writing MANIFEST.md"
 {

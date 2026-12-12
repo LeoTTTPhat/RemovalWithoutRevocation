@@ -1,0 +1,245 @@
+{
+ "provenance": {
+  "commit": "b9bf5282e1ada7c914c68ab7636f867f2d242706",
+  "python": "3.9.6",
+  "platform": "macOS-26.5.2-arm64-arm-64bit",
+  "collected_utc": "2026-08-18T00:25:36.844401+00:00",
+  "endpoint": "https://huggingface.co/api/models",
+  "expand": "tags",
+  "census_rows": 200000,
+  "tags_fetched": 200000,
+  "requests_issued": 200,
+  "matched": 179880,
+  "match_rate": 0.8994,
+  "note": "unmatched census rows retain their original class; the crawl drifted between runs and a flip we did not observe is not a flip"
+ },
+ "silent": {
+  "count_published": 26202,
+  "count_corrected": 25825,
+  "download_share_published": 0.03366523871530028,
+  "download_share_corrected": 0.018563905407410215,
+  "by_class_published": {
+   "adapter": 467,
+   "distill": 85,
+   "merge": 830,
+   "quant": 24820
+  },
+  "by_class_corrected": {
+   "adapter": 470,
+   "distill": 88,
+   "merge": 830,
+   "quant": 24437
+  }
+ },
+ "reclassified": {
+  "n": 384,
+  "share_of_count": 0.014655369819097779,
+  "share_of_downloads": 0.44904062257238836,
+  "top": [
+   {
+    "model_id": "deepseek-ai/DeepSeek-R1",
+    "downloads": 8690797,
+    "was": "quant",
+    "precision_markers": [
+     "fp8"
+    ]
+   },
+   {
+    "model_id": "openai/gpt-oss-20b",
+    "downloads": 7909482,
+    "was": "quant",
+    "precision_markers": [
+     "8-bit"
+    ]
+   },
+   {
+    "model_id": "openai/gpt-oss-120b",
+    "downloads": 4014507,
+    "was": "quant",
+    "precision_markers": [
+     "8-bit"
+    ]
+   },
+   {
+    "model_id": "nvidia/NVIDIA-Nemotron-3-Super-120B-A12B-NVFP4",
+    "downloads": 2646330,
+    "was": "quant",
+    "precision_markers": [
+     "8-bit"
+    ]
+   },
+   {
+    "model_id": "deepseek-ai/DeepSeek-V4-Flash",
+    "downloads": 2367771,
+    "was": "quant",
+    "precision_markers": [
+     "8-bit",
+     "fp8"
+    ]
+   },
+   {
+    "model_id": "zai-org/GLM-5.2-FP8",
+    "downloads": 2097424,
+    "was": "quant",
+    "precision_markers": [
+     "fp8"
+    ]
+   },
+   {
+    "model_id": "Qwen/Qwen3-Coder-Next-FP8",
+    "downloads": 1577966,
+    "was": "quant",
+    "precision_markers": [
+     "fp8"
+    ]
+   },
+   {
+    "model_id": "deepseek-ai/DeepSeek-V4-Pro",
+    "downloads": 1443565,
+    "was": "quant",
+    "precision_markers": [
+     "8-bit",
+     "fp8"
+    ]
+   },
+   {
+    "model_id": "Qwen/Qwen3-Coder-30B-A3B-Instruct-FP8",
+    "downloads": 1350833,
+    "was": "quant",
+    "precision_markers": [
+     "fp8"
+    ]
+   },
+   {
+    "model_id": "deepseek-ai/DeepSeek-V3-0324",
+    "downloads": 1100754,
+    "was": "quant",
+    "precision_markers": [
+     "fp8"
+    ]
+   },
+   {
+    "model_id": "deepseek-ai/DeepSeek-V3",
+    "downloads": 1059029,
+    "was": "quant",
+    "precision_markers": [
+     "fp8"
+    ]
+   },
+   {
+    "model_id": "zai-org/GLM-5-FP8",
+    "downloads": 957599,
+    "was": "quant",
+    "precision_markers": [
+     "fp8"
+    ]
+   },
+   {
+    "model_id": "deepseek-ai/DeepSeek-V4-Flash-0731",
+    "downloads": 954441,
+    "was": "quant",
+    "precision_markers": [
+     "8-bit",
+     "fp8"
+    ]
+   },
+   {
+    "model_id": "MiniMaxAI/MiniMax-M2.7",
+    "downloads": 875421,
+    "was": "quant",
+    "precision_markers": [
+     "fp8"
+    ]
+   },
+   {
+    "model_id": "MiniMaxAI/MiniMax-M2.5",
+    "downloads": 701882,
+    "was": "quant",
+    "precision_markers": [
+     "fp8"
+    ]
+   },
+   {
+    "model_id": "deepseek-ai/DeepSeek-V4-Flash-DSpark",
+    "downloads": 517155,
+    "was": "quant",
+    "precision_markers": [
+     "8-bit",
+     "fp8"
+    ]
+   },
+   {
+    "model_id": "zai-org/GLM-5.1-FP8",
+    "downloads": 462473,
+    "was": "quant",
+    "precision_markers": [
+     "fp8"
+    ]
+   },
+   {
+    "model_id": "nvidia/Qwen3-VL-235B-A22B-Instruct-NVFP4-MLPerf-Inference-Closed-V6.1-FP8-KV",
+    "downloads": 409331,
+    "was": "quant",
+    "precision_markers": [
+     "8-bit"
+    ]
+   },
+   {
+    "model_id": "XiaomiMiMo/MiMo-V2.5",
+    "downloads": 399411,
+    "was": "quant",
+    "precision_markers": [
+     "fp8"
+    ]
+   },
+   {
+    "model_id": "internlm/Intern-S1-Pro",
+    "downloads": 356696,
+    "was": "quant",
+    "precision_markers": [
+     "fp8"
+    ]
+   },
+   {
+    "model_id": "deepseek-ai/DeepSeek-V4-Flash-Base",
+    "downloads": 333208,
+    "was": "quant",
+    "precision_markers": [
+     "fp8"
+    ]
+   },
+   {
+    "model_id": "Qwen/Qwen3-Coder-480B-A35B-Instruct-FP8",
+    "downloads": 327643,
+    "was": "quant",
+    "precision_markers": [
+     "fp8"
+    ]
+   },
+   {
+    "model_id": "nvidia/NVIDIA-Nemotron-3-Ultra-550B-A55B-NVFP4",
+    "downloads": 238842,
+    "was": "quant",
+    "precision_markers": [
+     "8-bit"
+    ]
+   },
+   {
+    "model_id": "lmsys/DeepSeek-R1-NextN",
+    "downloads": 214902,
+    "was": "quant",
+    "precision_markers": [
+     "fp8"
+    ]
+   },
+   {
+    "model_id": "RedHatAI/DeepSeek-Coder-V2-Lite-Instruct-FP8",
+    "downloads": 185072,
+    "was": "quant",
+    "precision_markers": [
+     "fp8"
+    ]
+   }
+  ]
+ }
+}

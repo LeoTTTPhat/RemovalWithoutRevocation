@@ -1,2 +1,7 @@
-dist/
+__pycache__/
+*.pyc
+.pytest_cache/
 .DS_Store
+artifact/dist/
+# Regenerated tables (make tables / make verify)
+out/

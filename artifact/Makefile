@@ -9,7 +9,7 @@ NAMES ?=
 help:
 	@echo "make verify        offline reproduction, tiers 1 and 2 (see README)"
 	@echo "make verify-tier1  tier 1 only: needs no released data"
-	@echo "make tables        regenerate every table, figure macro and number"
+	@echo "make tables        regenerate every table, figure macro and number in out/tables/"
 	@echo "make package       build the anonymised release bundle in dist/"
 	@echo "make scan          anonymity scan of the working tree"
 	@echo "                   NAMES='Ada Lovelace,Somewhere University' make scan"
@@ -22,7 +22,8 @@ verify-tier1:
 	@bash scripts/verify.sh 1
 
 tables:
-	@$(MAKE) -C ../paper tables
+	cd ../code && python3 experiments.py --out ../out/tables --results ../eval/results
+	cd ../code && python3 emit_real_tables.py
 
 package:
 	@bash scripts/package.sh $(if $(NAMES),--names "$(NAMES)",)

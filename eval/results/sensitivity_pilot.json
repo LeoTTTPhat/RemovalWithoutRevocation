@@ -1,0 +1,31 @@
+{
+ "provenance": {
+  "commit": "b9bf5282e1ada7c914c68ab7636f867f2d242706",
+  "python": "3.9.6",
+  "platform": "macOS-26.5.2-arm64-arm-64bit",
+  "collected_utc": "2026-08-17T22:31:09.257848+00:00",
+  "requests_issued": 30,
+  "transport_errors": 0,
+  "seed": 20260818,
+  "delay_s": 0.7,
+  "wall_clock_s": 21.0,
+  "description": "synthetic family shorthands built by stripping an official release affix from a live model name, kept only when the stripped name does not resolve, then put to the unmodified discriminator of validate_probe.live_verdict"
+ },
+ "population": {
+  "strippable_in_census": 4511,
+  "probed": 15,
+  "resolved_and_discarded": 0,
+  "known_phantoms": 15
+ },
+ "tally": {
+  "phantom_suspected": 15
+ },
+ "sensitivity": 1.0,
+ "sensitivity_ci95": [
+  0.7961107336956521,
+  1.0
+ ],
+ "caught": 15,
+ "missed": 0,
+ "one_sidedness": "UPPER BOUND on sensitivity: every synthetic phantom is drawn from the affix family the veto keys on, while real phantoms also include typos, invented names and misattributed owners that it cannot see. Substituted into Rogan-Gladen an upper bound on sensitivity gives a lower bound on the phantom share and so an upper bound on the disappearance ceiling, which is the direction the paper's headline requires."
+}

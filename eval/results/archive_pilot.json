@@ -1,0 +1,252 @@
+{
+ "arms": {
+  "unresolvable_head": {
+   "archived": 0,
+   "observed": 6,
+   "rate": 0.0,
+   "ci95": [
+    0.0,
+    0.3903430336530645
+   ],
+   "errors": 0
+  },
+  "unresolvable_tail": {
+   "archived": 2,
+   "observed": 6,
+   "rate": 0.3333333333333333,
+   "ci95": [
+    0.09676933255921684,
+    0.7000116786584712
+   ],
+   "errors": 0
+  },
+  "resolving_head": {
+   "archived": 4,
+   "observed": 5,
+   "rate": 0.8,
+   "ci95": [
+    0.37552826411853885,
+    0.9637768390302125
+   ],
+   "errors": 0
+  },
+  "resolving_tail": {
+   "archived": 0,
+   "observed": 5,
+   "rate": 0.0,
+   "ci95": [
+    0.0,
+    0.43449149475208104
+   ],
+   "errors": 0
+  },
+  "never_existed": {
+   "archived": 0,
+   "observed": 4,
+   "rate": 0.0,
+   "ci95": [
+    0.0,
+    0.48990002040399916
+   ],
+   "errors": 0
+  }
+ },
+ "false_positive_rate": {
+  "archived": 0,
+  "observed": 4,
+  "rate": 0.0,
+  "ci95": [
+   0.0,
+   0.48990002040399916
+  ]
+ },
+ "coverage": {
+  "pooled": 0.0007911653205867811,
+  "head": 0.8,
+  "tail": 0.0,
+  "interpretation": "share of parents known to exist for which the archive holds a 200 capture; this is the oracle's measured sensitivity"
+ },
+ "floor": {
+  "confirmed_removed_in_head": 0,
+  "head_exhaustive_n": 6,
+  "tail_rate": 0.3333333333333333,
+  "tail_rate_ci95": [
+   0.09676933255921684,
+   0.7000116786584712
+  ],
+  "tail_pool": 6061,
+  "population_point": 2020.3333333333333,
+  "population_lower": 586.5189246414133,
+  "share_of_probed_point": 0.06013970748744815,
+  "share_of_probed_lower": 0.01745903806160068,
+  "meaning": "an archived-200 parent served content at the recorded time and answers 401 now, so it was removed; this is a floor on the disappearance rate and needs no correction"
+ },
+ "estimate_coverage_corrected": {},
+ "provenance": {
+  "commit": "b9bf5282e1ada7c914c68ab7636f867f2d242706",
+  "python": "3.9.6",
+  "platform": "macOS-26.5.2-arm64-arm-64bit",
+  "collected_utc": "2026-08-17T22:27:48.807190+00:00",
+  "endpoint": "http://web.archive.org/cdx/search/cdx",
+  "query": "filter=statuscode:200&limit=-1",
+  "requests_issued": 26,
+  "transport_errors": 0,
+  "seed": 20260818,
+  "delay_s": 1.5,
+  "workers": 4,
+  "timeout_s": 60.0,
+  "wall_clock_s": 122.8,
+  "tallies": {
+   "unresolvable_head": {
+    "absent": 6
+   },
+   "unresolvable_tail": {
+    "absent": 4,
+    "archived": 2
+   },
+   "resolving_head": {
+    "archived": 4,
+    "absent": 1
+   },
+   "resolving_tail": {
+    "absent": 5
+   },
+   "never_existed": {
+    "absent": 4
+   }
+  },
+  "description": "third-party web archive queried for a capture in which the hub answered 200 for each identifier; archived-200 plus present-401 implies removal"
+ },
+ "detail": {
+  "google/gemma-3-12b": {
+   "arm": "unresolvable_head",
+   "verdict": "absent",
+   "last_ok": null
+  },
+  "meta-llama/Meta-Llama-3.2-3B": {
+   "arm": "unresolvable_head",
+   "verdict": "absent",
+   "last_ok": null
+  },
+  "meta-llama/Llama-3-8B-Instruct": {
+   "arm": "unresolvable_head",
+   "verdict": "absent",
+   "last_ok": null
+  },
+  "armand0e/Qwen3.6-27B-Fable-5-Experimental": {
+   "arm": "unresolvable_head",
+   "verdict": "absent",
+   "last_ok": null
+  },
+  "CultriX/NeuralTrix-v4-bf16": {
+   "arm": "unresolvable_head",
+   "verdict": "absent",
+   "last_ok": null
+  },
+  "cocktailpeanut/pony-diffusion-v6-xl": {
+   "arm": "unresolvable_head",
+   "verdict": "absent",
+   "last_ok": null
+  },
+  "Egrigor/Kimbot0.1": {
+   "arm": "unresolvable_tail",
+   "verdict": "absent",
+   "last_ok": null
+  },
+  "mahiatlinux/MasherAI-1.5B-v1": {
+   "arm": "unresolvable_tail",
+   "verdict": "absent",
+   "last_ok": null
+  },
+  "Fentible/Darkest-Tiger-9B-v1": {
+   "arm": "unresolvable_tail",
+   "verdict": "archived",
+   "last_ok": "20250702142120"
+  },
+  "shayanfirouzian/DeepSeek-R1-Qwen3-8B-abliterated": {
+   "arm": "unresolvable_tail",
+   "verdict": "absent",
+   "last_ok": null
+  },
+  "nightmedia/Qwen3.5-27B-Engineer-Deckard-Claude-TNG-C": {
+   "arm": "unresolvable_tail",
+   "verdict": "absent",
+   "last_ok": null
+  },
+  "Sao10K/L3-Solana-8B-v1": {
+   "arm": "unresolvable_tail",
+   "verdict": "archived",
+   "last_ok": "20240510012052"
+  },
+  "anthracite-org/magnum-12b-v2.5-kto": {
+   "arm": "resolving_head",
+   "verdict": "archived",
+   "last_ok": "20240817210545"
+  },
+  "nbeerbower/mistral-nemo-bophades-12B": {
+   "arm": "resolving_head",
+   "verdict": "archived",
+   "last_ok": "20260329020338"
+  },
+  "Kukedlc/Neural-4-ARC-7B-slerp": {
+   "arm": "resolving_head",
+   "verdict": "absent",
+   "last_ok": null
+  },
+  "meta-llama/Meta-Llama-3.1-70B": {
+   "arm": "resolving_head",
+   "verdict": "archived",
+   "last_ok": "20240915155713"
+  },
+  "qwen/Qwen3.6-27B": {
+   "arm": "resolving_head",
+   "verdict": "archived",
+   "last_ok": "20260817172057"
+  },
+  "demo911/UnifiedThinker-7B": {
+   "arm": "resolving_tail",
+   "verdict": "absent",
+   "last_ok": null
+  },
+  "BanglaLLM/Bangla-s1k-QWQ-32B-Instruct": {
+   "arm": "resolving_tail",
+   "verdict": "absent",
+   "last_ok": null
+  },
+  "shellsys/qwen2.5-1.5b-abliterated-ru": {
+   "arm": "resolving_tail",
+   "verdict": "absent",
+   "last_ok": null
+  },
+  "rumeshwrkn/llama-2-7b-chat-bible-2-NIV-ESV-NASB": {
+   "arm": "resolving_tail",
+   "verdict": "absent",
+   "last_ok": null
+  },
+  "mergekit-community/mergekit-slerp-zonivkr": {
+   "arm": "resolving_tail",
+   "verdict": "absent",
+   "last_ok": null
+  },
+  "M4-ai/never-existed-121da28ddf": {
+   "arm": "never_existed",
+   "verdict": "absent",
+   "last_ok": null
+  },
+  "nonexistent-owner-1d98106ba5/never-existed-1d98106ba5": {
+   "arm": "never_existed",
+   "verdict": "absent",
+   "last_ok": null
+  },
+  "nonexistent-owner-708079a10a/never-existed-708079a10a": {
+   "arm": "never_existed",
+   "verdict": "absent",
+   "last_ok": null
+  },
+  "Henrychur/never-existed-1f7a4183bd": {
+   "arm": "never_existed",
+   "verdict": "absent",
+   "last_ok": null
+  }
+ }
+}

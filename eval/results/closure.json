@@ -1,0 +1,258 @@
+{
+  "provenance": {
+    "commit": "0eb65ae",
+    "python": "3.9.6",
+    "platform": "macOS-26.5.2-arm64-arm-64bit",
+    "seed": 20270126,
+    "fingerprint_threshold": 0.3,
+    "signal_retained": {
+      "mirror": 1.0,
+      "quantize": 0.95,
+      "lora": 0.9,
+      "finetune": 0.75,
+      "merge": 0.5,
+      "distill": 0.05
+    },
+    "note": "synthetic graphs; validates algorithms, not an ecosystem measurement"
+  },
+  "c1_coverage": [
+    {
+      "omission_rate": 0.0,
+      "strategy": "metadata",
+      "true_closure": 399.0,
+      "recall": 1.0,
+      "escaped": 0.0,
+      "downloads_missed": 0.0
+    },
+    {
+      "omission_rate": 0.0,
+      "strategy": "fingerprint",
+      "true_closure": 399.0,
+      "recall": 0.8634085213032583,
+      "escaped": 0.13659147869674187,
+      "downloads_missed": 16934.575
+    },
+    {
+      "omission_rate": 0.0,
+      "strategy": "oracle",
+      "true_closure": 399.0,
+      "recall": 1.0,
+      "escaped": 0.0,
+      "downloads_missed": 0.0
+    },
+    {
+      "omission_rate": 0.1,
+      "strategy": "metadata",
+      "true_closure": 399.0,
+      "recall": 0.625375939849624,
+      "escaped": 0.374624060150376,
+      "downloads_missed": 52320.65
+    },
+    {
+      "omission_rate": 0.1,
+      "strategy": "fingerprint",
+      "true_closure": 399.0,
+      "recall": 0.8686716791979949,
+      "escaped": 0.13132832080200504,
+      "downloads_missed": 16470.4
+    },
+    {
+      "omission_rate": 0.1,
+      "strategy": "oracle",
+      "true_closure": 399.0,
+      "recall": 1.0,
+      "escaped": 0.0,
+      "downloads_missed": 0.0
+    },
+    {
+      "omission_rate": 0.2,
+      "strategy": "metadata",
+      "true_closure": 399.0,
+      "recall": 0.362531328320802,
+      "escaped": 0.637468671679198,
+      "downloads_missed": 88372.45
+    },
+    {
+      "omission_rate": 0.2,
+      "strategy": "fingerprint",
+      "true_closure": 399.0,
+      "recall": 0.8865914786967419,
+      "escaped": 0.11340852130325814,
+      "downloads_missed": 13136.425
+    },
+    {
+      "omission_rate": 0.2,
+      "strategy": "oracle",
+      "true_closure": 399.0,
+      "recall": 1.0,
+      "escaped": 0.0,
+      "downloads_missed": 0.0
+    },
+    {
+      "omission_rate": 0.3,
+      "strategy": "metadata",
+      "true_closure": 399.0,
+      "recall": 0.19743107769423554,
+      "escaped": 0.8025689223057644,
+      "downloads_missed": 99992.3
+    },
+    {
+      "omission_rate": 0.3,
+      "strategy": "fingerprint",
+      "true_closure": 399.0,
+      "recall": 0.876315789473684,
+      "escaped": 0.1236842105263158,
+      "downloads_missed": 17036.125
+    },
+    {
+      "omission_rate": 0.3,
+      "strategy": "oracle",
+      "true_closure": 399.0,
+      "recall": 1.0,
+      "escaped": 0.0,
+      "downloads_missed": 0.0
+    },
+    {
+      "omission_rate": 0.5,
+      "strategy": "metadata",
+      "true_closure": 399.0,
+      "recall": 0.06140350877192983,
+      "escaped": 0.9385964912280702,
+      "downloads_missed": 117103.425
+    },
+    {
+      "omission_rate": 0.5,
+      "strategy": "fingerprint",
+      "true_closure": 399.0,
+      "recall": 0.8525689223057645,
+      "escaped": 0.1474310776942356,
+      "downloads_missed": 17761.675
+    },
+    {
+      "omission_rate": 0.5,
+      "strategy": "oracle",
+      "true_closure": 399.0,
+      "recall": 1.0,
+      "escaped": 0.0,
+      "downloads_missed": 0.0
+    },
+    {
+      "omission_rate": 0.7,
+      "strategy": "metadata",
+      "true_closure": 399.0,
+      "recall": 0.017794486215538845,
+      "escaped": 0.9822055137844613,
+      "downloads_missed": 129558.5
+    },
+    {
+      "omission_rate": 0.7,
+      "strategy": "fingerprint",
+      "true_closure": 399.0,
+      "recall": 0.8583333333333332,
+      "escaped": 0.14166666666666666,
+      "downloads_missed": 18958.725
+    },
+    {
+      "omission_rate": 0.7,
+      "strategy": "oracle",
+      "true_closure": 399.0,
+      "recall": 1.0,
+      "escaped": 0.0,
+      "downloads_missed": 0.0
+    }
+  ],
+  "c2_depth": [
+    {
+      "depth": 1,
+      "metadata_recall": 0.695976245976246,
+      "fingerprint_recall": 0.9733035714285714
+    },
+    {
+      "depth": 2,
+      "metadata_recall": 0.4729947946920789,
+      "fingerprint_recall": 0.943038681700884
+    },
+    {
+      "depth": 3,
+      "metadata_recall": 0.319294497787293,
+      "fingerprint_recall": 0.9141054444950344
+    },
+    {
+      "depth": 4,
+      "metadata_recall": 0.24190531025588377,
+      "fingerprint_recall": 0.8937750013405272
+    },
+    {
+      "depth": 5,
+      "metadata_recall": 0.1943655379424151,
+      "fingerprint_recall": 0.8901676098542806
+    },
+    {
+      "depth": 6,
+      "metadata_recall": 0.14741739083991287,
+      "fingerprint_recall": 0.8731217249887419
+    }
+  ],
+  "c3_classifier": [
+    {
+      "truth": "deleted",
+      "n": 500,
+      "correct": 500,
+      "accuracy": 1.0
+    },
+    {
+      "truth": "privated",
+      "n": 500,
+      "correct": 500,
+      "accuracy": 1.0
+    },
+    {
+      "truth": "renamed",
+      "n": 500,
+      "correct": 500,
+      "accuracy": 1.0
+    }
+  ],
+  "c4_over_revocation": [
+    {
+      "false_edge_rate": 0.0,
+      "precision": 1.0,
+      "recall": 0.3688783330566786,
+      "false_positives": 0.0,
+      "amplification": 0.0,
+      "worst_single_edge": 0.0
+    },
+    {
+      "false_edge_rate": 0.01,
+      "precision": 0.9812392724146846,
+      "recall": 0.35514491733288855,
+      "false_positives": 0.49375,
+      "amplification": 3.0190156599552576,
+      "worst_single_edge": 53
+    },
+    {
+      "false_edge_rate": 0.02,
+      "precision": 0.9742841576094815,
+      "recall": 0.34745914891835006,
+      "false_positives": 0.59125,
+      "amplification": 2.602777777777778,
+      "worst_single_edge": 53
+    },
+    {
+      "false_edge_rate": 0.05,
+      "precision": 0.9239702978487172,
+      "recall": 0.33759881631598154,
+      "false_positives": 1.6275,
+      "amplification": 2.557216046024946,
+      "worst_single_edge": 58
+    },
+    {
+      "false_edge_rate": 0.1,
+      "precision": 0.8356590209216875,
+      "recall": 0.2997048130435085,
+      "false_positives": 3.75375,
+      "amplification": 2.6432303160303654,
+      "worst_single_edge": 56
+    }
+  ]
+}

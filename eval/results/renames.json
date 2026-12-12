@@ -1,0 +1,153 @@
+{
+ "provenance": {
+  "commit": "b9bf5282e1ada7c914c68ab7636f867f2d242706",
+  "python": "3.9.6",
+  "platform": "macOS-26.5.2-arm64-arm-64bit",
+  "collected_utc": "2026-08-17T18:24:13.631924+00:00",
+  "requests_issued": 500,
+  "transport_errors": 0,
+  "seed": 20260818,
+  "delay_s": 0.8,
+  "description": "random sample of parents the full probe recorded as present, re-fetched with the returned id compared against the requested id"
+ },
+ "population": {
+  "present_parents": 27527,
+  "sampled": 500,
+  "answered_200": 500
+ },
+ "tally": {
+  "same": 476,
+  "both_changed": 3,
+  "owner_transfer": 9,
+  "case_only": 8,
+  "name_change": 4
+ },
+ "redirect_rate": 0.048,
+ "redirect_ci95": [
+  0.03246497509125217,
+  0.07042768006068446
+ ],
+ "finding": "a repository move answers 200 with a different id, so a tracked rename IS publicly distinguishable from a deletion; what stays indistinguishable is deleted vs private vs never-existed vs re-uploaded elsewhere",
+ "examples": [
+  {
+   "requested": "apexion-ai/Nous-1-2B",
+   "returned": "Loom-Labs/Apollo-1-2B",
+   "kind": "both_changed"
+  },
+  {
+   "requested": "skyfury/CTMEDE5-cl1-step_8000",
+   "returned": "MohammadKhodadad/CTMEDE5-cl1-step_8000",
+   "kind": "owner_transfer"
+  },
+  {
+   "requested": "google/gemma-4-e2b-it",
+   "returned": "google/gemma-4-E2B-it",
+   "kind": "case_only"
+  },
+  {
+   "requested": "AwanLLM/Awanllm-Llama-3-8B-Dolfin-v0.6-Abliterated",
+   "returned": "OwenArli/ArliAI-Llama-3-8B-Dolfin-v0.6-Abliterated",
+   "kind": "both_changed"
+  },
+  {
+   "requested": "Yntec/ElldrethsRetroMix",
+   "returned": "Yntec/ElldrethSRetroMix",
+   "kind": "case_only"
+  },
+  {
+   "requested": "unsloth/gemma-4-e2b-unsloth-bnb-4bit",
+   "returned": "unsloth/gemma-4-E2B-unsloth-bnb-4bit",
+   "kind": "case_only"
+  },
+  {
+   "requested": "unsloth/gemma-3n-e2b-it",
+   "returned": "unsloth/gemma-3n-E2B-it",
+   "kind": "case_only"
+  },
+  {
+   "requested": "KaraKaraWitch/Llama-3.3-MagicalGirl-2.5",
+   "returned": "KaraKaraWarehouse/Llama-3.3-MagicalGirl-2.5",
+   "kind": "owner_transfer"
+  },
+  {
+   "requested": "anthracite-forge/magnum-v3-27b-KTO-e1-r2",
+   "returned": "anthracite-forge/magnum-v3-27b-kto-e1-r2",
+   "kind": "case_only"
+  },
+  {
+   "requested": "unsloth/smollm-360m-instruct-bnb-4bit",
+   "returned": "unsloth/SmolLM-360M-Instruct-bnb-4bit",
+   "kind": "case_only"
+  },
+  {
+   "requested": "Sayan567/NeuralPentest-v5.1-Singularity-GGU",
+   "returned": "sayanoxi/NeuralPentest-v5.1-Singularity-GGU",
+   "kind": "owner_transfer"
+  },
+  {
+   "requested": "neuralmagic/Sparse-Llama-3.1-8B-2of4",
+   "returned": "RedHatAI/Sparse-Llama-3.1-8B-2of4",
+   "kind": "owner_transfer"
+  },
+  {
+   "requested": "ToreroDev/Cupid-Qwen3-4B-v0.2",
+   "returned": "Torero96Dev/Cupid-Qwen3-4B-v0.2",
+   "kind": "owner_transfer"
+  },
+  {
+   "requested": "rednote-hilab/dots.llm1.inst",
+   "returned": "dots-studio/dots.llm1.inst",
+   "kind": "owner_transfer"
+  },
+  {
+   "requested": "CYFRAGOVPL/PLLuM-8x7B-nc-instruct",
+   "returned": "CYFRAGOVPL/PLLuM-8x7B-nc-instruct-2412",
+   "kind": "name_change"
+  },
+  {
+   "requested": "ponytang3/Qwen3.5-35B-A3B-Opus-Reasoning-Distilled-Uncensored",
+   "returned": "ponytang3/Qwen3.5-35B-A3B-Opus-Reasoning-Distilled",
+   "kind": "name_change"
+  },
+  {
+   "requested": "cyberdelia/CyberRealsticXL",
+   "returned": "cyberdelia/CyberRealisticXL",
+   "kind": "name_change"
+  },
+  {
+   "requested": "TheSkullery/L3.3-Unnamed-Exp-70B-v0.8",
+   "returned": "Steelskull/L3.3-Shakudo-70b",
+   "kind": "both_changed"
+  },
+  {
+   "requested": "PleIAs/Pleias-1.2B-Preview",
+   "returned": "PleIAs/Pleias-1.2b-Preview",
+   "kind": "case_only"
+  },
+  {
+   "requested": "THUDM/glm-4-9b-hf",
+   "returned": "zai-org/glm-4-9b-hf",
+   "kind": "owner_transfer"
+  },
+  {
+   "requested": "ehartford/dolphin-2_2-yi-34b",
+   "returned": "dphn/dolphin-2_2-yi-34b",
+   "kind": "owner_transfer"
+  },
+  {
+   "requested": "cognitivecomputations/dolphin-2.2.1-mistral-7b",
+   "returned": "dphn/dolphin-2.2.1-mistral-7b",
+   "kind": "owner_transfer"
+  },
+  {
+   "requested": "yanolja/EEVE-Korean-Instruct-7B-v2.0-Preview",
+   "returned": "yanolja/YanoljaNEXT-EEVE-Instruct-7B-v2-Preview",
+   "kind": "name_change"
+  },
+  {
+   "requested": "dragonkue/bge-m3-ko",
+   "returned": "dragonkue/BGE-m3-ko",
+   "kind": "case_only"
+  }
+ ]
+}

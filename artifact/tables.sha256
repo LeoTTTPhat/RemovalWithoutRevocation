@@ -1,0 +1,10 @@
+# SHA-256 of each generated table as printed in the paper.
+# Digits on lines naming a \revoke...Ms timing are masked first;
+# see scripts/check_tables.py.
+c6097a3660921ce9e7a9eba7ff06b70deefbce11470cc560b4f9574438a6584d  closure-coverage.tex
+0635fb5a069808665dcc867ae7bea203f86328dd2614351b8ed3aec0dabc69eb  lineage.tex
+848c1ae6bee6470c14aea0d69d68e9aebc640e854cee01188886d90d75897a69  macros-real.tex
+016725b2886d7dd1337bcb973be3e2800e35dac35ae742d9c7f7db4db520d4ea  macros.tex
+ab5c03b0abfd8078b3737d2a2d3521024f99e9b7ad4525f54cd7d29ff3c7e4fe  removals.tex
+cfcd825f0c7e358abd97bfea768d807ba7ec42d6090dac2f9d4ced6533f08eb6  revoke.tex
+38b0ee0560e0a7bb8ad8073a4e3a09d580a6933d2cc48b57b98df58c28d0d316  validity.tex

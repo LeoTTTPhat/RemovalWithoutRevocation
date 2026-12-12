@@ -13,16 +13,22 @@ the snapshot it reads. Tier numbers refer to `README.md`.
 | Table 3 — the two-sided bound | `emit_real_tables.py` | `validation.json`, `archive.json`, `archive_control.json` | 2 |
 | Table 4 — `Revoke` over the real graph | `revoke_eval.py` → `emit_real_tables.py` | `census.json`, `revoke_eval.json`, `closure_real.json` | 2 |
 | Table 5 (App. A) — closure recall, synthetic | `experiments.py` | *nothing — generated, fixed seed* | 1 |
-| Figure 1 — study design | `paper/figures/framework.tex` | macros from `emit_real_tables.py` | 2 |
-| Figure 2 — the two intervals | `paper/figures/bounds.tex` | `\fig*` macros | 2 |
-| Figure 3 — survivors by hop | `paper/figures/depth.tex` | `\fig*` macros | 2 |
-| Figure 4 — retroactive widening | `paper/figures/widening.tex` | `\fig*` macros | 2 |
+| Figure 1 — study design | `emit_real_tables.py` (`\fig*` macros) | the snapshots behind Tables 1–4 | 2 |
+| Figure 2 — the two intervals | `emit_real_tables.py` (`\fig*` macros) | the snapshots behind Tables 1–4 | 2 |
+| Figure 3 — survivors by hop | `emit_real_tables.py` (`\fig*` macros) | the snapshots behind Tables 1–4 | 2 |
+| Figure 4 — retroactive widening | `emit_real_tables.py` (`\fig*` macros) | the snapshots behind Tables 1–4 | 2 |
+
+The figures are drawn in the paper from the `\fig*` macros in `macros-real.tex`.
+This repository regenerates those macros; the drawing code is part of the
+paper's sources, which are not included.
 
 ## Section claims that are not a table
 
 | Claim | Established by | Tier |
 |---|---|---|
-| §4.2 — the log rejects split views, forks, rollbacks and stale heads | `test_revoke.py`, 54 cases (8 split-view, 8 tree-head, 5 staleness) | 1 |
+| §4.1 — the log rejects split views, forks, rollbacks and stale heads | `test_revoke.py`, 54 cases (8 split-view, 8 tree-head, 5 staleness) | 1 |
+| §4.1 — retirement statement and descendant policy | `test_retirement_policy.py`, 17 cases | 1 |
+| §7.5 — the two for-cause checks | `listed_intersection.py` (MalHug and JFrog lists); `emit_real_tables.py` reads `forcause_wizardlm2.json` | 2 |
 | §5.5 — republishing intermediary refused 100/100/0 | `closure_real.py`, republish arm | 2 |
 | §5.5 — statements widen when the snapshot is repaired | `closure_real.py`, `retroactive_widening` | 2 |
 | §5.5 — identifier-heuristic baselines | `baselines.py`, driven by `revoke_eval.py` | 2 |
@@ -48,8 +54,8 @@ the snapshot it reads. Tier numbers refer to `README.md`.
 | `panel.py` | `panel.json`, `panel_rounds.jsonl` | yes |
 | `revoke_eval.py` | `revoke_eval.json` | no |
 | `closure_real.py` | `closure_real.json` | no |
-| `experiments.py` | `closure.json`, `tables/closure-coverage.tex` | no |
-| `emit_real_tables.py` | `paper/tables/*.tex` | no |
+| `experiments.py` | `closure.json`, `out/tables/closure-coverage.tex`, `out/tables/macros.tex` | no |
+| `emit_real_tables.py` | the other `out/tables/*.tex` | no |
 
 Every collector writes a provenance record — source commit, interpreter version,
 platform, endpoint, request rate, throttle count, collection timestamp — into

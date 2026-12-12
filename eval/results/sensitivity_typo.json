@@ -1,0 +1,32 @@
+{
+ "provenance": {
+  "commit": "b9bf5282e1ada7c914c68ab7636f867f2d242706",
+  "python": "3.9.6",
+  "platform": "macOS-26.5.2-arm64-arm-64bit",
+  "collected_utc": "2026-08-17T22:45:11.947648+00:00",
+  "requests_issued": 600,
+  "transport_errors": 0,
+  "seed": 20260818,
+  "delay_s": 0.7,
+  "arm": "typo",
+  "wall_clock_s": 425.7,
+  "description": "synthetic typos built by one character deletion, substitution or transposition inside a live model name, kept only when the result does not resolve, then put to the unmodified discriminator of validate_probe.live_verdict"
+ },
+ "population": {
+  "candidates_in_census": 192409,
+  "probed": 200,
+  "resolved_and_discarded": 0,
+  "known_phantoms": 200
+ },
+ "tally": {
+  "no_live_variant": 200
+ },
+ "sensitivity": 0.0,
+ "sensitivity_ci95": [
+  0.0,
+  0.018846005918320894
+ ],
+ "caught": 0,
+ "missed": 200,
+ "scope": "Sensitivity is class-conditional and must not be quoted as the discriminator's sensitivity in general. The affix arm is the class the veto is built for and its live sibling is guaranteed present, so a high figure there confirms the rule fires but little else. The typo arm is a class with no affixed sibling, so a low figure there is the veto's blindness rather than its failure. The phantom mix in the real unresolvable population is unobservable, so no single sensitivity can be substituted into Rogan-Gladen; the paper therefore restricts its adjudication claim to shorthand phantoms."
+}

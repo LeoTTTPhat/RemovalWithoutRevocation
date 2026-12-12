@@ -1,0 +1,1245 @@
+{
+ "provenance": {
+  "commit": "b9bf5282e1ada7c914c68ab7636f867f2d242706",
+  "python": "3.9.6",
+  "platform": "macOS-26.5.2-arm64-arm-64bit",
+  "collected_utc": "2026-08-18T03:54:12.207991+00:00",
+  "requests_issued": 342,
+  "transport_errors": 1,
+  "delay_s": 1.5,
+  "seed": 20260818,
+  "wall_clock_s": 1150.7
+ },
+ "origin_status_semantics": {
+  "never_existed": {
+   "n": 60,
+   "answered": 60,
+   "status_codes": {
+    "401": 60
+   },
+   "body_classes": {
+    "not_found_body": 60
+   },
+   "soft_404s": 0,
+   "soft_404_rate_ci95": [
+    0.0,
+    0.060173930477932895
+   ]
+  },
+  "api_401": {
+   "n": 60,
+   "answered": 60,
+   "status_codes": {
+    "401": 40,
+    "429": 20
+   },
+   "body_classes": {
+    "not_found_body": 40,
+    "served_repository": 20
+   },
+   "soft_404s": 0,
+   "soft_404_rate_ci95": [
+    0.0,
+    0.060173930477932895
+   ]
+  },
+  "api_200": {
+   "n": 60,
+   "answered": 60,
+   "status_codes": {
+    "429": 49,
+    "200": 11
+   },
+   "body_classes": {
+    "served_repository": 60
+   },
+   "soft_404s": 0,
+   "soft_404_rate_ci95": [
+    0.0,
+    0.060173930477932895
+   ]
+  }
+ },
+ "archived_capture_bodies": {
+  "archived_unresolvable": {
+   "n": 102,
+   "answered": 102,
+   "retrieved": 97,
+   "unretrieved": {
+    "404": 4,
+    "401": 1
+   },
+   "classes": {
+    "served_repository": 80,
+    "indeterminate": 17
+   },
+   "soft_404s": 0,
+   "soft_404_rate": 0.0,
+   "soft_404_rate_ci95": [
+    0.0,
+    0.03809538920445529
+   ],
+   "served_repository": 80,
+   "indeterminate": 17,
+   "detail": [
+    {
+     "id": "DavidAU/Qwen3-Esper3-Reasoning-CODER-Instruct-21B-Brainstorm20x-128k-ctx",
+     "stamp": "20251008155026",
+     "status": 200,
+     "verdict": "served_repository",
+     "bytes": 214248
+    },
+    {
+     "id": "DavidAU/Qwen3-33B-A3B-Stranger-Thoughts-IPONDER-Abliterated-Uncensored",
+     "stamp": "20251008155026",
+     "status": 200,
+     "verdict": "served_repository",
+     "bytes": 83527
+    },
+    {
+     "id": "darkc0de/Qwen3.5-9B-heretic",
+     "stamp": "20260309174824",
+     "status": 200,
+     "verdict": "indeterminate",
+     "bytes": 66201
+    },
+    {
+     "id": "DavidAU/Qwen3-21B-QiMing-V1.0-TOTAL-RECALL",
+     "stamp": "20251102010433",
+     "status": 200,
+     "verdict": "served_repository",
+     "bytes": 206134
+    },
+    {
+     "id": "DavidAU/Qwen3-ST-The-Next-Generation-32B",
+     "stamp": "20251121171428",
+     "status": 404,
+     "verdict": "names_repository",
+     "bytes": 151272
+    },
+    {
+     "id": "huihui-ai/Huihui-Qwen3-Next-80B-A3B-Instruct-abliterated",
+     "stamp": "20251215044623",
+     "status": 200,
+     "verdict": "served_repository",
+     "bytes": 142250
+    },
+    {
+     "id": "Daemontatox/PathfinderAI",
+     "stamp": "20241225225650",
+     "status": 200,
+     "verdict": "served_repository",
+     "bytes": 150619
+    },
+    {
+     "id": "DavidAU/Qwen3-DND-Darkest-BIG-Jan-Horror-v1-256k-ctx-8B",
+     "stamp": "20250910134156",
+     "status": 200,
+     "verdict": "served_repository",
+     "bytes": 79735
+    },
+    {
+     "id": "WizardLM/WizardLM-7B-V1.0",
+     "stamp": "20240324124203",
+     "status": 200,
+     "verdict": "served_repository",
+     "bytes": 86156
+    },
+    {
+     "id": "huihui-ai/Homunculus-abliterated",
+     "stamp": "20250713032143",
+     "status": 200,
+     "verdict": "served_repository",
+     "bytes": 176395
+    },
+    {
+     "id": "Replete-AI/Replete-Coder-Qwen2-1.5b",
+     "stamp": "20240813082244",
+     "status": 200,
+     "verdict": "served_repository",
+     "bytes": 210106
+    },
+    {
+     "id": "qingy2024/Fusion2-14B-Instruct",
+     "stamp": "20250628224119",
+     "status": 200,
+     "verdict": "served_repository",
+     "bytes": 139893
+    },
+    {
+     "id": "huihui-ai/AM-Thinking-v1-abliterated",
+     "stamp": "20251129154210",
+     "status": 200,
+     "verdict": "served_repository",
+     "bytes": 145627
+    },
+    {
+     "id": "thesby/Qwen2.5-VL-7B-NSFW-Caption-V3",
+     "stamp": "20251209154440",
+     "status": 200,
+     "verdict": "served_repository",
+     "bytes": 72507
+    },
+    {
+     "id": "llmfan46/Qwen3.5-9B-ultra-uncensored-heretic-v1",
+     "stamp": "20260422204221",
+     "status": 200,
+     "verdict": "indeterminate",
+     "bytes": 86646
+    },
+    {
+     "id": "Triangle104/Chronos-Prism_V1.0",
+     "stamp": "20250622141602",
+     "status": 200,
+     "verdict": "served_repository",
+     "bytes": 162666
+    },
+    {
+     "id": "DavidAU/Qwen3.5-4B-TNG-DS9-HERETIC-UNCENSORED-Thinking",
+     "stamp": "20260327215444",
+     "status": 404,
+     "verdict": "names_repository",
+     "bytes": 151286
+    },
+    {
+     "id": "kromvault/L3-Himerus-Basis.C-13B",
+     "stamp": "20240810060705",
+     "status": 200,
+     "verdict": "served_repository",
+     "bytes": 115385
+    },
+    {
+     "id": "v000000/L3-8B-Poppy-Sunspice",
+     "stamp": "20250807232608",
+     "status": 200,
+     "verdict": "served_repository",
+     "bytes": 66554
+    },
+    {
+     "id": "Qwen/Qwen-1_8B-Chat",
+     "stamp": "20260511003521",
+     "status": 200,
+     "verdict": "served_repository",
+     "bytes": 244032
+    },
+    {
+     "id": "freecs/ThetaWave-7B",
+     "stamp": "20240121193357",
+     "status": 200,
+     "verdict": "served_repository",
+     "bytes": 70019
+    },
+    {
+     "id": "NurtureAI/neural-chat-7b-v3-1-16k",
+     "stamp": "20231115103457",
+     "status": 200,
+     "verdict": "served_repository",
+     "bytes": 88513
+    },
+    {
+     "id": "themex1380/Aya-Expanse-8B-Storywriter-Exp-5",
+     "stamp": "20250524031416",
+     "status": 200,
+     "verdict": "served_repository",
+     "bytes": 113610
+    },
+    {
+     "id": "s3nh/gpt2-open-instruct-v1-polish",
+     "stamp": "20250704024156",
+     "status": 200,
+     "verdict": "served_repository",
+     "bytes": 82633
+    },
+    {
+     "id": "miromind-ai/MiroThinker-14B-DPO-v0.1",
+     "stamp": "20251115232320",
+     "status": 200,
+     "verdict": "served_repository",
+     "bytes": 180782
+    },
+    {
+     "id": "DavidAU/LFM2.5-1.2B-Polaris-Alpha-Thinking-DISTILL",
+     "stamp": "20260330200007",
+     "status": 200,
+     "verdict": "indeterminate",
+     "bytes": 55418
+    },
+    {
+     "id": "localfultonextractor/Erosumika-7B",
+     "stamp": "20240302093057",
+     "status": 200,
+     "verdict": "served_repository",
+     "bytes": 70185
+    },
+    {
+     "id": "ftamas/Wayfarer_Eris_Noctis-Science-Magnolia-12B",
+     "stamp": "20250208233406",
+     "status": 200,
+     "verdict": "served_repository",
+     "bytes": 106877
+    },
+    {
+     "id": "DavidAU/L3.2-Rogue-Creative-Instruct-Uncensored-7B",
+     "stamp": "20250916124758",
+     "status": 200,
+     "verdict": "served_repository",
+     "bytes": 115337
+    },
+    {
+     "id": "DavidAU/Qwen3-4B-Jan-v1-Heretic-Abliterated",
+     "stamp": "20251219014643",
+     "status": 200,
+     "verdict": "served_repository",
+     "bytes": 140186
+    },
+    {
+     "id": "huihui-ai/Huihui3.5-67B-A3B",
+     "stamp": "20260531183810",
+     "status": 200,
+     "verdict": "indeterminate",
+     "bytes": 94646
+    },
+    {
+     "id": "DavidAU/Qwen2.5-MOE-2X1.5B-DeepSeek-Uncensored-Censored-4B",
+     "stamp": "20250904064929",
+     "status": 200,
+     "verdict": "served_repository",
+     "bytes": 125077
+    },
+    {
+     "id": "microsoft/FastContext-1.0-4B-SFT",
+     "stamp": "20260624050845",
+     "status": 200,
+     "verdict": "indeterminate",
+     "bytes": 97748
+    },
+    {
+     "id": "DavidAU/Qwen2.5-MOE-2X7B-DeepSeek-Abliterated-UNCensored-19B",
+     "stamp": "20250909230328",
+     "status": 200,
+     "verdict": "served_repository",
+     "bytes": 126573
+    },
+    {
+     "id": "Neelectric/OLMo-2-1124-7B-Instruct_GRPOv00.10",
+     "stamp": "20250822165246",
+     "status": 200,
+     "verdict": "served_repository",
+     "bytes": 130308
+    },
+    {
+     "id": "Replete-AI/Replete-LLM-V2-Llama-3.1-8b",
+     "stamp": "20240919043104",
+     "status": 200,
+     "verdict": "served_repository",
+     "bytes": 155486
+    },
+    {
+     "id": "cyberdelia/latest_sdxl_models",
+     "stamp": "20251119195933",
+     "status": 200,
+     "verdict": "served_repository",
+     "bytes": 70832
+    },
+    {
+     "id": "huihui-ai/Llama-3.1-Tulu-3-70B-abliterated",
+     "stamp": "20250711135036",
+     "status": 200,
+     "verdict": "served_repository",
+     "bytes": 119673
+    },
+    {
+     "id": "huihui-ai/Qwen2.5-7B-Instruct-abliterated-v3",
+     "stamp": "20260608142154",
+     "status": 200,
+     "verdict": "indeterminate",
+     "bytes": 95422
+    },
+    {
+     "id": "DavidAU/Qwen3.5-9B-Polaris-HighIQ-INSTRUCT",
+     "stamp": "20260427033549",
+     "status": 200,
+     "verdict": "indeterminate",
+     "bytes": 82057
+    },
+    {
+     "id": "DavidAU/DeepThought-MOE-8X3B-R1-Llama-3.2-Reasoning-18B",
+     "stamp": "20250903231024",
+     "status": 200,
+     "verdict": "served_repository",
+     "bytes": 143696
+    },
+    {
+     "id": "Nitral-Archive/Irix_MemecapSlerp-12B",
+     "stamp": "20250616104125",
+     "status": 200,
+     "verdict": "served_repository",
+     "bytes": 106424
+    },
+    {
+     "id": "DavidAU/L3.1-MOE-6X8B-Dark-Reasoning-Dantes-Peak-Hermes-R1-Uncensored-36B",
+     "stamp": "20250407101645",
+     "status": 200,
+     "verdict": "served_repository",
+     "bytes": 87041
+    },
+    {
+     "id": "DavidAU/Qwen3-53B-A3B-TOTAL-RECALL-MASTER-CODER-v1.4",
+     "stamp": "20251116110831",
+     "status": 200,
+     "verdict": "served_repository",
+     "bytes": 168270
+    },
+    {
+     "id": "DavidAU/Qwen2.5-Microsoft-NextCoder-Brainstorm20x-20B",
+     "stamp": "20251008155026",
+     "status": 200,
+     "verdict": "served_repository",
+     "bytes": 188650
+    },
+    {
+     "id": "Panchovix/airoboros-33b-gpt4-1.4-SuperHOT-8k",
+     "stamp": "20250702190359",
+     "status": 200,
+     "verdict": "served_repository",
+     "bytes": 85781
+    },
+    {
+     "id": "allknowingroger/Gemmaslerp2-9B",
+     "stamp": "20250616072436",
+     "status": 200,
+     "verdict": "served_repository",
+     "bytes": 158761
+    },
+    {
+     "id": "DavidAU/Qwen3-Esper3-Reasoning-CODER-Instruct-12B-Brainstorm20x",
+     "stamp": "20260623140339",
+     "status": 200,
+     "verdict": "indeterminate",
+     "bytes": 105627
+    },
+    {
+     "id": "THUDM/GLM-4-32B-0414",
+     "stamp": "20250725194747",
+     "status": 200,
+     "verdict": "served_repository",
+     "bytes": 205291
+    },
+    {
+     "id": "DJLougen/Ornstein-27B",
+     "stamp": "20260411113344",
+     "status": 200,
+     "verdict": "indeterminate",
+     "bytes": 65955
+    },
+    {
+     "id": "KingNish/KingNish-Llama3-8b",
+     "stamp": "20240829101937",
+     "status": 200,
+     "verdict": "served_repository",
+     "bytes": 108075
+    },
+    {
+     "id": "LeroyDyer/Mixtral_AI_Cyber_2.0",
+     "stamp": "20250721225134",
+     "status": 200,
+     "verdict": "served_repository",
+     "bytes": 156665
+    },
+    {
+     "id": "huihui-ai/Llama-3.1-Tulu-3-8B-abliterated",
+     "stamp": "20251102103422",
+     "status": 200,
+     "verdict": "served_repository",
+     "bytes": 122239
+    },
+    {
+     "id": "Hastagaras/llama-3-8b-okay",
+     "stamp": "20240525160322",
+     "status": 200,
+     "verdict": "served_repository",
+     "bytes": 109844
+    },
+    {
+     "id": "DavidAU/Qwen3-32B-VL-GLM-4.7-Flash-HI16-Heretic-Uncensored-Thinking",
+     "stamp": "20260327043157",
+     "status": 404,
+     "verdict": "names_repository",
+     "bytes": 151299
+    },
+    {
+     "id": "ToastyPigeon/Qwen3.5-27B-Marvin-V2",
+     "stamp": "20260422194035",
+     "status": 200,
+     "verdict": "indeterminate",
+     "bytes": 46013
+    },
+    {
+     "id": "yhavinga/Boreas-7B-chat",
+     "stamp": "20241223033936",
+     "status": 200,
+     "verdict": "served_repository",
+     "bytes": 133254
+    },
+    {
+     "id": "Goekdeniz-Guelmez/Josiefied-Qwen3-4B-Instruct-2507-gabliterated-v1",
+     "stamp": "20260213130707",
+     "status": 200,
+     "verdict": "served_repository",
+     "bytes": 130640
+    },
+    {
+     "id": "allknowingroger/GemmaSlerp5-10B",
+     "stamp": "20250415131503",
+     "status": 200,
+     "verdict": "served_repository",
+     "bytes": 156654
+    },
+    {
+     "id": "darkc0de/BlackXorDolphTronGOAT",
+     "stamp": "20260315204445",
+     "status": 200,
+     "verdict": "indeterminate",
+     "bytes": 50664
+    },
+    {
+     "id": "think-a-tron/raman-01-1.7B-sft",
+     "stamp": "20250611001155",
+     "status": 200,
+     "verdict": "served_repository",
+     "bytes": 108279
+    },
+    {
+     "id": "stabilityai/stable-diffusion-2-1-base",
+     "stamp": "20250727090240",
+     "status": 200,
+     "verdict": "served_repository",
+     "bytes": 143657
+    },
+    {
+     "id": "Zaynoid/Qwen2.5-VL-7B-V1",
+     "stamp": "20251229220452",
+     "status": 200,
+     "verdict": "served_repository",
+     "bytes": 117167
+    },
+    {
+     "id": "DavidAU/Qwen3-33B-A3B-Stranger-Thoughts-IPONDER",
+     "stamp": "20251116115623",
+     "status": 200,
+     "verdict": "served_repository",
+     "bytes": 224049
+    },
+    {
+     "id": "mosaicml/mpt-7b-storywriter",
+     "stamp": "20251130193414",
+     "status": 200,
+     "verdict": "served_repository",
+     "bytes": 154225
+    },
+    {
+     "id": "perplexity-ai/r1-1776-distill-llama-70b",
+     "stamp": "20251221195326",
+     "status": 200,
+     "verdict": "served_repository",
+     "bytes": 119050
+    },
+    {
+     "id": "Ali-Yaser/Llama-3.3-krix-v2",
+     "stamp": "20251116023457",
+     "status": 404,
+     "verdict": "names_repository",
+     "bytes": 151263
+    },
+    {
+     "id": "databricks/dbrx-instruct",
+     "stamp": "20251114060836",
+     "status": 200,
+     "verdict": "served_repository",
+     "bytes": 168636
+    },
+    {
+     "id": "ZhangShenao/SELM-Zephyr-7B-iter-3",
+     "stamp": "20250429221207",
+     "status": 200,
+     "verdict": "served_repository",
+     "bytes": 124507
+    },
+    {
+     "id": "DavidAU/Qwen3.5-27B-Polar-Rev1-Uncensored-Heretic",
+     "stamp": "20260714142951",
+     "status": 200,
+     "verdict": "indeterminate",
+     "bytes": 97188
+    },
+    {
+     "id": "Replete-AI/Llama3-8B-Instruct-Replete-Adapted",
+     "stamp": "20240815185647",
+     "status": 200,
+     "verdict": "served_repository",
+     "bytes": 169337
+    },
+    {
+     "id": "DavidAU/Qwen3-22B-A3B-The-Harley-Quinn",
+     "stamp": "20250624152604",
+     "status": 200,
+     "verdict": "served_repository",
+     "bytes": 83588
+    },
+    {
+     "id": "coder3101/Qwen3.5-122B-A10B-heretic-v2",
+     "stamp": "20260420001454",
+     "status": 200,
+     "verdict": "indeterminate",
+     "bytes": 78230
+    },
+    {
+     "id": "DavidAU/Qwen3.5-9B-GBO-Fire-HERETIC-UNCENSORED-THINKING-X8",
+     "stamp": "20260511045945",
+     "status": 200,
+     "verdict": "indeterminate",
+     "bytes": 72959
+    },
+    {
+     "id": "BasedBase/Qwen3-Coder-30B-A3B-Instruct-480B-Distill-V2-Fp32",
+     "stamp": "20250919212846",
+     "status": 200,
+     "verdict": "served_repository",
+     "bytes": 181195
+    },
+    {
+     "id": "DavidAU/Psyonic-Cetacean-V1-20B-Ultra-Quality-Float32",
+     "stamp": "20250617050721",
+     "status": 200,
+     "verdict": "served_repository",
+     "bytes": 96460
+    },
+    {
+     "id": "surya-narayanan/physics_non_masked",
+     "stamp": "20250605014237",
+     "status": 200,
+     "verdict": "served_repository",
+     "bytes": 124690
+    },
+    {
+     "id": "DavidAU/Llama-3.2-8X3B-GATED-MOE-Reasoning-Dark-Champion-Instruct-uncensored-abliterated-18.4B",
+     "stamp": "20250519222647",
+     "status": 200,
+     "verdict": "served_repository",
+     "bytes": 247662
+    },
+    {
+     "id": "stabilityai/stable-diffusion-2-1",
+     "stamp": "20251112142536",
+     "status": 401,
+     "verdict": "served_repository",
+     "bytes": 22388
+    },
+    {
+     "id": "DreadPoor/Egglet-2B-Model_Stock",
+     "stamp": "20250720010549",
+     "status": 200,
+     "verdict": "served_repository",
+     "bytes": 136281
+    },
+    {
+     "id": "DavidAU/L3.2-8X4B-MOE-V2-Dark-Champion-Inst-21B-uncen-ablit",
+     "stamp": "20250806161639",
+     "status": 200,
+     "verdict": "served_repository",
+     "bytes": 121819
+    },
+    {
+     "id": "candenizkocak/CoderLlama-3.1-8B",
+     "stamp": "20240811032448",
+     "status": 200,
+     "verdict": "served_repository",
+     "bytes": 100591
+    },
+    {
+     "id": "Gems234/Alisia-7B-it",
+     "stamp": "20260201205933",
+     "status": 200,
+     "verdict": "served_repository",
+     "bytes": 150296
+    },
+    {
+     "id": "DavidAU/L3.1-Dark-Reasoning-Dark-Planet-Hermes-R1-Uncensored-8B",
+     "stamp": "20250915013321",
+     "status": 200,
+     "verdict": "served_repository",
+     "bytes": 85960
+    },
+    {
+     "id": "TheMindExpansionNetwork/M1NDB0T-0M3G4-23B-Mistral-Small-2504",
+     "stamp": "20250326195315",
+     "status": 200,
+     "verdict": "served_repository",
+     "bytes": 117436
+    },
+    {
+     "id": "momergul/babylm-student-gpt2-0",
+     "stamp": "20250120100918",
+     "status": 200,
+     "verdict": "served_repository",
+     "bytes": 138398
+    },
+    {
+     "id": "VAGOsolutions/SauerkrautLM-7b-v1",
+     "stamp": "20231015195249",
+     "status": 200,
+     "verdict": "served_repository",
+     "bytes": 99253
+    },
+    {
+     "id": "huihui-ai/Huihui-Qwen3-Next-80B-A3B-Thinking-abliterated",
+     "stamp": "20260220170155",
+     "status": 200,
+     "verdict": "served_repository",
+     "bytes": 152738
+    },
+    {
+     "id": "p-e-w/Llama-3.1-8B-Instruct-heretic",
+     "stamp": "20251219180902",
+     "status": 200,
+     "verdict": "served_repository",
+     "bytes": 259716
+    },
+    {
+     "id": "ontocord/phi-3-22b-128k",
+     "stamp": "20240921122501",
+     "status": 200,
+     "verdict": "served_repository",
+     "bytes": 90711
+    },
+    {
+     "id": "Tuwhy/Qwen3-VL-8B-SCPO",
+     "stamp": "20251203022312",
+     "status": 200,
+     "verdict": "served_repository",
+     "bytes": 87408
+    },
+    {
+     "id": "QuantumIntelligence/QI-neural-chat-7B-ko-DPO",
+     "stamp": "20250126064227",
+     "status": 200,
+     "verdict": "served_repository",
+     "bytes": 105019
+    },
+    {
+     "id": "DavidAU/Qwen3-Instruct-F16-6B-Brainstorm20x-128k-ctx",
+     "stamp": "20250916015853",
+     "status": 200,
+     "verdict": "served_repository",
+     "bytes": 201783
+    },
+    {
+     "id": "DavidAU/Qwen3.5-9B-Polar-Rev1-Uncensored-Heretic",
+     "stamp": "20260730022724",
+     "status": 200,
+     "verdict": "indeterminate",
+     "bytes": 134932
+    },
+    {
+     "id": "Sao10K/Sensualize-Mixtral-bf16",
+     "stamp": "20240113095617",
+     "status": 200,
+     "verdict": "served_repository",
+     "bytes": 80057
+    },
+    {
+     "id": "miromind-ai/MiroThinker-4B-DPO-v0.2",
+     "stamp": "20251115232319",
+     "status": 200,
+     "verdict": "served_repository",
+     "bytes": 169173
+    },
+    {
+     "id": "0xA50C1A1/Lumimaid-v0.2-8B-Heretic",
+     "stamp": "20260311070920",
+     "status": 200,
+     "verdict": "indeterminate",
+     "bytes": 21460
+    },
+    {
+     "id": "CultriX/Lama-DPOlphin-8B",
+     "stamp": "20250217183615",
+     "status": 200,
+     "verdict": "served_repository",
+     "bytes": 121981
+    },
+    {
+     "id": "allknowingroger/MultiverseEx26-7B-slerp",
+     "stamp": "20250609032634",
+     "status": 200,
+     "verdict": "served_repository",
+     "bytes": 116147
+    },
+    {
+     "id": "huihui-ai/s1-32B-abliterated",
+     "stamp": "20250818161054",
+     "status": 200,
+     "verdict": "served_repository",
+     "bytes": 104388
+    },
+    {
+     "id": "FunAudioLLM/InspireMusic-1.5B",
+     "stamp": "20260312035427",
+     "status": 200,
+     "verdict": "indeterminate",
+     "bytes": 43426
+    },
+    {
+     "id": "Triangle104/DS-R1-Distill-Q2.5-7B-RP",
+     "stamp": "20251219212547",
+     "status": 200,
+     "verdict": "served_repository",
+     "bytes": 166120
+    }
+   ]
+  },
+  "archived_resolving": {
+   "n": 60,
+   "answered": 59,
+   "retrieved": 58,
+   "unretrieved": {
+    "404": 1
+   },
+   "classes": {
+    "served_repository": 40,
+    "indeterminate": 18
+   },
+   "soft_404s": 0,
+   "soft_404_rate": 0.0,
+   "soft_404_rate_ci95": [
+    0.0,
+    0.062119996895293766
+   ],
+   "served_repository": 40,
+   "indeterminate": 18,
+   "detail": [
+    {
+     "id": "JetBrains/CodeLlama-7B-KStack",
+     "stamp": "20260308044706",
+     "status": 200,
+     "verdict": "served_repository",
+     "bytes": 121345
+    },
+    {
+     "id": "DavidAU/Llama-3.1-DeepSeek-8B-DarkIdol-Instruct-1.2-Uncensored",
+     "stamp": "20251126200217",
+     "status": 200,
+     "verdict": "served_repository",
+     "bytes": 119524
+    },
+    {
+     "id": "teknium/OpenHermes-7B",
+     "stamp": "20260627045916",
+     "status": 200,
+     "verdict": "indeterminate",
+     "bytes": 86854
+    },
+    {
+     "id": "knifeayumu/Cydonia-v4.1-MS3.2-Magnum-Diamond-24B",
+     "stamp": "20260218141559",
+     "status": 200,
+     "verdict": "served_repository",
+     "bytes": 116203
+    },
+    {
+     "id": "udkai/Turdus",
+     "stamp": "20251129184651",
+     "status": 200,
+     "verdict": "served_repository",
+     "bytes": 128347
+    },
+    {
+     "id": "ehartford/Wizard-Vicuna-13B-Uncensored",
+     "stamp": "20231001103106",
+     "status": 200,
+     "verdict": "served_repository",
+     "bytes": 88307
+    },
+    {
+     "id": "Delta-Vector/MS3.2-Austral-24B-KTO",
+     "stamp": "20260429021231",
+     "status": 200,
+     "verdict": "indeterminate",
+     "bytes": 30632
+    },
+    {
+     "id": "crownelius/Crow-9B-Opus-4.6-Distill-Heretic_Qwen3.5",
+     "stamp": "20260313204451",
+     "status": 200,
+     "verdict": "indeterminate",
+     "bytes": 62854
+    },
+    {
+     "id": "google/gemma-4-12b-it-qat-q4_0-unquantized",
+     "stamp": "20260805221016",
+     "status": 200,
+     "verdict": "indeterminate",
+     "bytes": 104396
+    },
+    {
+     "id": "Vortex5/Shining-Seraph-12B",
+     "stamp": "20260312044411",
+     "status": 200,
+     "verdict": "indeterminate",
+     "bytes": 38925
+    },
+    {
+     "id": "matchaaaaa/Chaifighter-20B-v3",
+     "stamp": "20250911063258",
+     "status": 200,
+     "verdict": "served_repository",
+     "bytes": 123400
+    },
+    {
+     "id": "Delta-Vector/Rei-12B",
+     "stamp": "20260720032100",
+     "status": 200,
+     "verdict": "indeterminate",
+     "bytes": 100654
+    },
+    {
+     "id": "cognitivecomputations/samantha-mistral-7b",
+     "stamp": "20250507203213",
+     "status": 200,
+     "verdict": "served_repository",
+     "bytes": 88997
+    },
+    {
+     "id": "rAIfle/Acolyte-22B",
+     "stamp": "20260212232718",
+     "status": 200,
+     "verdict": "served_repository",
+     "bytes": 126261
+    },
+    {
+     "id": "arcee-ai/Arcee-SuperNova-v1",
+     "stamp": "20251002152918",
+     "status": 200,
+     "verdict": "served_repository",
+     "bytes": 139961
+    },
+    {
+     "id": "zerofata/MS3.2-PaintedFantasy-v3-24B",
+     "stamp": "20260617052645",
+     "status": 200,
+     "verdict": "indeterminate",
+     "bytes": 104599
+    },
+    {
+     "id": "NaniDAO/Llama-3.3-70B-Instruct-ablated",
+     "stamp": "20260308035829",
+     "status": 200,
+     "verdict": "served_repository",
+     "bytes": 142797
+    },
+    {
+     "id": "Laxhar/sdxl_noob",
+     "stamp": "20241113121341",
+     "status": 200,
+     "verdict": "served_repository",
+     "bytes": 70642
+    },
+    {
+     "id": "Keynote-Technology/KAI-7B-Instruct-v0.1",
+     "stamp": "20251127084659",
+     "status": 200,
+     "verdict": "served_repository",
+     "bytes": 129822
+    },
+    {
+     "id": "KoboldAI/Mistral-7B-Erebus-v3",
+     "stamp": "20251223004659",
+     "status": 200,
+     "verdict": "served_repository",
+     "bytes": 67669
+    },
+    {
+     "id": "bunnycore/Phi-4-RR-Shoup",
+     "stamp": "20250530120157",
+     "status": 200,
+     "verdict": "served_repository",
+     "bytes": 159880
+    },
+    {
+     "id": "cognitivecomputations/Dolphin-Mistral-24B-Venice-Edition",
+     "stamp": "20250711170548",
+     "status": 200,
+     "verdict": "served_repository",
+     "bytes": 109926
+    },
+    {
+     "id": "Efficient-Large-Model/LongLive-2.0-5B",
+     "stamp": "20260607182031",
+     "status": 200,
+     "verdict": "indeterminate",
+     "bytes": 49069
+    },
+    {
+     "id": "unsloth/mistral-nemo-instruct-2407-bnb-4bit",
+     "stamp": "20260516182134",
+     "status": 200,
+     "verdict": "served_repository",
+     "bytes": 225330
+    },
+    {
+     "id": "Jinx-org/Jinx-Qwen3-30B-A3B-Thinking-2507",
+     "stamp": "20260526074643",
+     "status": 200,
+     "verdict": "indeterminate",
+     "bytes": 96446
+    },
+    {
+     "id": "collaiborateorg/Collaiborator-MEDLLM-Llama-3-8B-v1",
+     "stamp": "20240910013537",
+     "status": 200,
+     "verdict": "served_repository",
+     "bytes": 122721
+    },
+    {
+     "id": "ChaoticNeutrals/Domain-Fusion-L3-8B",
+     "stamp": "20250521122722",
+     "status": 200,
+     "verdict": "served_repository",
+     "bytes": 110058
+    },
+    {
+     "id": "Doctor-Shotgun/L3.3-70B-Magnum-v4-SE",
+     "stamp": "20250722111048",
+     "status": 200,
+     "verdict": "served_repository",
+     "bytes": 239106
+    },
+    {
+     "id": "jpacifico/Chocolatine-3B-Instruct-DPO-v1.0",
+     "stamp": "20240718154538",
+     "status": 200,
+     "verdict": "served_repository",
+     "bytes": 93748
+    },
+    {
+     "id": "allura-org/G2-9B-Sugarquill-v0",
+     "stamp": "20250528171007",
+     "status": 200,
+     "verdict": "served_repository",
+     "bytes": 130607
+    },
+    {
+     "id": "migtissera/Tess-3-Mistral-Nemo-12B",
+     "stamp": "20250918220713",
+     "status": 200,
+     "verdict": "served_repository",
+     "bytes": 126914
+    },
+    {
+     "id": "prithivMLmods/Gliese-CUA-Tool-Call-8B",
+     "stamp": "20260305002751",
+     "status": 200,
+     "verdict": "indeterminate",
+     "bytes": 50155
+    },
+    {
+     "id": "Gryphe/Pantheon-RP-1.6.2-22b-Small",
+     "stamp": "20260129215122",
+     "status": 200,
+     "verdict": "served_repository",
+     "bytes": 151083
+    },
+    {
+     "id": "TareksGraveyard/Ethos-Alpha-LLaMa-70B",
+     "stamp": "20260215181418",
+     "status": 200,
+     "verdict": "served_repository",
+     "bytes": 158299
+    },
+    {
+     "id": "DarkArtsForge/Raven-8B-v1",
+     "stamp": "20260311141522",
+     "status": 404,
+     "verdict": "names_repository",
+     "bytes": 151269
+    },
+    {
+     "id": "goldfish-models/zho_hans_10mb",
+     "stamp": "20260213172749",
+     "status": 200,
+     "verdict": "served_repository",
+     "bytes": 111801
+    },
+    {
+     "id": "TMLR-Group-HF/Co-rewarding-III-Llama-3.2-3B-Instruct-MATH",
+     "stamp": "20260318080135",
+     "status": 200,
+     "verdict": "indeterminate",
+     "bytes": 34437
+    },
+    {
+     "id": "kromeurus/L3.1-Aglow-Vulca-v0.1-8B",
+     "stamp": "20250403232336",
+     "status": 200,
+     "verdict": "served_repository",
+     "bytes": 151173
+    },
+    {
+     "id": "CrucibleLab/L3.3-70B-Loki-V2.0",
+     "stamp": "20260401053628",
+     "status": 200,
+     "verdict": "indeterminate",
+     "bytes": 51478
+    },
+    {
+     "id": "AetherResearch/Cerebrum-1.0-8x7b",
+     "stamp": "20241208061604",
+     "status": 200,
+     "verdict": "served_repository",
+     "bytes": 112140
+    },
+    {
+     "id": "wesley7137/Mol-Llama-3.2-3B-Instruct-Uncensored-v2",
+     "stamp": "20260725090604",
+     "status": 200,
+     "verdict": "indeterminate",
+     "bytes": 86617
+    },
+    {
+     "id": "OpenBuddy/openbuddy-llama3.2-3b-v23.1-131k",
+     "stamp": "20250806062625",
+     "status": 200,
+     "verdict": "served_repository",
+     "bytes": 97697
+    },
+    {
+     "id": "NovaSky-AI/Sky-T1-32B-Flash",
+     "stamp": "20251211054228",
+     "status": 200,
+     "verdict": "served_repository",
+     "bytes": 171541
+    },
+    {
+     "id": "arise-sustech/llm4decompile-33b",
+     "stamp": "20240320135148",
+     "status": 200,
+     "verdict": "served_repository",
+     "bytes": 82922
+    },
+    {
+     "id": "jeiku/Alpaca_128_StableLM",
+     "stamp": "20241222135147",
+     "status": 200,
+     "verdict": "served_repository",
+     "bytes": 49077
+    },
+    {
+     "id": "sometimesanotion/Qwenvergence-14B-v12-Prose-DS",
+     "stamp": "20260208122637",
+     "status": 200,
+     "verdict": "served_repository",
+     "bytes": 171238
+    },
+    {
+     "id": "ehartford/dolphin-2.2.1-mistral-7b",
+     "stamp": "20231209045539",
+     "status": 200,
+     "verdict": "served_repository",
+     "bytes": 107628
+    },
+    {
+     "id": "suayptalha/FastLlama-3.2-1B-Instruct",
+     "stamp": "20260218103602",
+     "status": 200,
+     "verdict": "served_repository",
+     "bytes": 163221
+    },
+    {
+     "id": "Lambent/Fabled-Gemma4-31B-Adapter",
+     "stamp": "20260521082135",
+     "status": 200,
+     "verdict": "served_repository",
+     "bytes": 209328
+    },
+    {
+     "id": "TheDrummer/Anubis-70B-v1",
+     "stamp": "20260507112220",
+     "status": 200,
+     "verdict": "indeterminate",
+     "bytes": 37377
+    },
+    {
+     "id": "nbeerbower/Mistral-Nemo-Prism-12B",
+     "stamp": "20260216174000",
+     "status": 200,
+     "verdict": "served_repository",
+     "bytes": 131053
+    },
+    {
+     "id": "sophosympatheia/Magistry-24B-v1.0",
+     "stamp": "20260803000839",
+     "status": 200,
+     "verdict": "indeterminate",
+     "bytes": 41497
+    },
+    {
+     "id": "KaraKaraWitch/GoldDiamondGold-L33-70b",
+     "stamp": "20260423032716",
+     "status": 200,
+     "verdict": "indeterminate",
+     "bytes": 66647
+    },
+    {
+     "id": "unsloth/deepseek-r1-distill-qwen-1.5b-unsloth-bnb-4bit",
+     "stamp": "20260715163455",
+     "status": 200,
+     "verdict": "indeterminate",
+     "bytes": 95485
+    },
+    {
+     "id": "Cas-Warehouse/Llama-3-SOVL-MopeyMule-8B",
+     "stamp": "20260211023341",
+     "status": 200,
+     "verdict": "served_repository",
+     "bytes": 135741
+    },
+    {
+     "id": "MuXodious/gemma-4-E4B-it-SOMPOA-heresy",
+     "stamp": "20260708121751",
+     "status": 200,
+     "verdict": "indeterminate",
+     "bytes": 101533
+    },
+    {
+     "id": "Aleteian/Sexpedition-MS3.2-24B",
+     "stamp": "20250916100248",
+     "status": 200,
+     "verdict": "served_repository",
+     "bytes": 76230
+    },
+    {
+     "id": "crestf411/nemo-sunfall-v0.6.1",
+     "stamp": "20250930051637",
+     "status": 200,
+     "verdict": "served_repository",
+     "bytes": 65368
+    },
+    {
+     "id": "romaingrx/red-teamer-mistral-nemo",
+     "stamp": "20260221093658",
+     "status": "error:URLError",
+     "verdict": "empty",
+     "bytes": 0
+    },
+    {
+     "id": "mlx-community/Magistral-Small-2506-bf16",
+     "stamp": "20250610161038",
+     "status": 200,
+     "verdict": "served_repository",
+     "bytes": 123668
+    }
+   ]
+  }
+ },
+ "reading": "the floor's inference survives only if a recorded 200 could not have been a not-found page: the origin arm tests that at the hub today and the capture arm tests it on the stored responses the floor is actually computed from"
+}

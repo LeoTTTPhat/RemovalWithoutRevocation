@@ -1,0 +1,5738 @@
+{
+ "arms": {
+  "unresolvable_head": {
+   "archived": 51,
+   "observed": 132,
+   "rate": 0.38636363636363635,
+   "ci95": [
+    0.307631310133776,
+    0.47152323457123324
+   ],
+   "errors": 18
+  },
+  "unresolvable_tail": {
+   "archived": 51,
+   "observed": 228,
+   "rate": 0.2236842105263158,
+   "ci95": [
+    0.17442664992255938,
+    0.28209883989462614
+   ],
+   "errors": 72
+  },
+  "resolving_head": {
+   "archived": 155,
+   "observed": 196,
+   "rate": 0.7908163265306123,
+   "ci95": [
+    0.7285578174579945,
+    0.841893980365882
+   ],
+   "errors": 37
+  },
+  "resolving_tail": {
+   "archived": 68,
+   "observed": 210,
+   "rate": 0.3238095238095238,
+   "ci95": [
+    0.26417733098659435,
+    0.3897721344120934
+   ],
+   "errors": 61
+  },
+  "never_existed": {
+   "archived": 0,
+   "observed": 91,
+   "rate": 0.0,
+   "ci95": [
+    0.0,
+    0.04050543221539915
+   ],
+   "errors": 29
+  }
+ },
+ "false_positive_rate": {
+  "archived": 0,
+  "observed": 91,
+  "rate": 0.0,
+  "ci95": [
+   0.0,
+   0.04050543221539915
+  ]
+ },
+ "phantom_control": {
+  "live_confirmed": {
+   "archived": 0,
+   "observed": 6,
+   "rate": 0.0,
+   "ci95": [
+    0.0,
+    0.3903430336530645
+   ],
+   "requested": 8,
+   "errors": 2,
+   "archived_ids": []
+  },
+  "offline_suspected": {
+   "archived": 3,
+   "observed": 38,
+   "rate": 0.07894736842105263,
+   "ci95": [
+    0.027214101394264924,
+    0.2079967892026529
+   ],
+   "requested": 45,
+   "errors": 7,
+   "archived_ids": [
+    "OpenLLM-France/Lucie-7B-Instruct",
+    "Qwen/Qwen-1_8B-Chat",
+    "inclusionAI/Ring-1T-preview"
+   ]
+  }
+ },
+ "coverage": {
+  "pooled": 0.33535576089674374,
+  "head": 0.7908163265306123,
+  "tail": 0.3238095238095238,
+  "interpretation": "share of parents known to exist for which the archive holds a 200 capture; this is the oracle's measured sensitivity"
+ },
+ "floor": {
+  "confirmed_removed_in_head": 51,
+  "head_exhaustive_n": 150,
+  "tail_rate": 0.2236842105263158,
+  "tail_rate_ci95": [
+   0.17442664992255938,
+   0.28209883989462614
+  ],
+  "tail_pool": 5917,
+  "population_point": 1374.5394736842106,
+  "population_lower": 1083.0824875917838,
+  "share_of_probed_point": 0.04091621937501371,
+  "share_of_probed_lower": 0.032240355051252716,
+  "population_lower_fpr_corrected": 852.6434782940338,
+  "share_of_probed_lower_fpr_corrected": 0.025380826287254684,
+  "pooled_control": {
+   "archived": 0,
+   "observed": 97,
+   "rate": 0.0,
+   "ci95": [
+    0.0,
+    0.03809538920445529
+   ],
+   "requested": 128,
+   "errors": 31,
+   "archived_ids": []
+  },
+  "pooled_fpr_upper": 0.03809538920445529,
+  "alt_pooling_with_suspected": {
+   "control": {
+    "archived": 3,
+    "observed": 129,
+    "rate": 0.023255813953488372,
+    "ci95": [
+     0.007939993605110279,
+     0.06614523270953815
+    ],
+    "requested": 165,
+    "errors": 36,
+    "archived_ids": [
+     "OpenLLM-France/Lucie-7B-Instruct",
+     "Qwen/Qwen-1_8B-Chat",
+     "inclusionAI/Ring-1T-preview"
+    ]
+   },
+   "fpr_upper": 0.06614523270953815,
+   "population_lower_fpr_corrected": 682.9699749317876,
+   "share_of_probed": 0.02033011772732594,
+   "note": "the same deflation charging the archive for the offline detector's suspicions as well; reported so the control choice is visible rather than implicit"
+  },
+  "meaning": "an archived-200 parent served content at the recorded time and answers 401 now, so it was removed; this is a lower confidence bound on the disappearance rate, taking the tail rate at its interval's lower endpoint and, in the fpr_corrected variant, deflating both arms by the pooled control's 95% upper false-positive rate"
+ },
+ "estimate_coverage_corrected": {
+  "removed_models": 4151.891638370119,
+  "removed_share_of_probed": 0.12359027321456566,
+  "caveat": "coverage-corrected point ESTIMATE, not a bound: it assumes archival coverage of removed repositories equals coverage of surviving ones, which is untestable and probably false in both directions --- a repository that lived briefly had less chance of being crawled, while one notable enough to be removed had more"
+ },
+ "provenance": {
+  "commit": "b9bf5282e1ada7c914c68ab7636f867f2d242706",
+  "python": "3.9.6",
+  "platform": "macOS-26.5.2-arm64-arm-64bit",
+  "collected_utc": "2026-08-18T00:29:50.941940+00:00",
+  "endpoint": "http://web.archive.org/cdx/search/cdx",
+  "query": "filter=statuscode:200&limit=-1",
+  "requests_issued": 1110,
+  "transport_errors": 56,
+  "requests_this_session": 0,
+  "seed": 20260818,
+  "delay_s": 1.5,
+  "workers": 4,
+  "timeout_s": 60.0,
+  "closure_split_at": 4,
+  "coverage_pools": {
+   "head": 1316,
+   "tail": 26211
+  },
+  "wall_clock_s": 0.0,
+  "tallies": {
+   "unresolvable_head": {},
+   "unresolvable_tail": {},
+   "resolving_head": {},
+   "resolving_tail": {},
+   "never_existed": {},
+   "phantom_control": {}
+  },
+  "description": "third-party web archive queried for a capture in which the hub answered 200 for each identifier; archived-200 plus present-401 implies removal"
+ },
+ "detail": {
+  "cocktailpeanut/pony-diffusion-v6-xl": {
+   "arm": "unresolvable_head",
+   "verdict": "absent",
+   "last_ok": null
+  },
+  "google/gemma-3-12b": {
+   "arm": "unresolvable_head",
+   "verdict": "absent",
+   "last_ok": null
+  },
+  "CultriX/NeuralTrix-v4-bf16": {
+   "arm": "unresolvable_head",
+   "verdict": "absent",
+   "last_ok": null
+  },
+  "meta-llama/Llama-3-8B-Instruct": {
+   "arm": "unresolvable_head",
+   "verdict": "absent",
+   "last_ok": null
+  },
+  "bardsai/jaskier-7b-dpo-v3.3": {
+   "arm": "unresolvable_head",
+   "verdict": "absent",
+   "last_ok": null
+  },
+  "NurtureAI/neural-chat-7b-v3-1-16k": {
+   "arm": "unresolvable_head",
+   "verdict": "archived",
+   "last_ok": "20231115103457"
+  },
+  "darkc0de/BlackXorDolphTronGOAT": {
+   "arm": "unresolvable_head",
+   "verdict": "archived",
+   "last_ok": "20260315204445"
+  },
+  "stabilityai/stable-diffusion-2-1-base": {
+   "arm": "unresolvable_head",
+   "verdict": "archived",
+   "last_ok": "20250727090240"
+  },
+  "KingNish/KingNish-Llama3-8b": {
+   "arm": "unresolvable_head",
+   "verdict": "archived",
+   "last_ok": "20240829101937"
+  },
+  "meta-llama/Meta-Llama-3.2-3B": {
+   "arm": "unresolvable_head",
+   "verdict": "absent",
+   "last_ok": null
+  },
+  "Hastagaras/llama-3-8b-okay": {
+   "arm": "unresolvable_head",
+   "verdict": "archived",
+   "last_ok": "20240525160322"
+  },
+  "darkc0de/XortronCriminalComputing": {
+   "arm": "unresolvable_head",
+   "verdict": "absent",
+   "last_ok": null
+  },
+  "nightmedia/Qwen3.5-9B-TNG-PKD-Qwopus-Coder": {
+   "arm": "unresolvable_head",
+   "verdict": "absent",
+   "last_ok": null
+  },
+  "janai-hq/trinity-v1": {
+   "arm": "unresolvable_head",
+   "verdict": "absent",
+   "last_ok": null
+  },
+  "DavidAU/Qwen3.5-27B-Polar-Rev1-Uncensored-Heretic": {
+   "arm": "unresolvable_head",
+   "verdict": "archived",
+   "last_ok": "20260714142951"
+  },
+  "stabilityai/stable-diffusion-2-1": {
+   "arm": "unresolvable_head",
+   "verdict": "archived",
+   "last_ok": "20251112142536"
+  },
+  "google/gemma-4-26b-it": {
+   "arm": "unresolvable_head",
+   "verdict": "absent",
+   "last_ok": null
+  },
+  "microsoft/FastContext-1.0-4B-SFT": {
+   "arm": "unresolvable_head",
+   "verdict": "archived",
+   "last_ok": "20260624050845"
+  },
+  "nightmedia/Qwen3.6-27B-Architect-Polaris": {
+   "arm": "unresolvable_head",
+   "verdict": "error",
+   "last_ok": "URLError"
+  },
+  "armand0e/Qwen3.6-27B-Fable-5-Experimental": {
+   "arm": "unresolvable_head",
+   "verdict": "absent",
+   "last_ok": null
+  },
+  "DavidAU/Qwen3.5-9B-Pro-Writer-1984-Orwell-Uncensored-Heretic": {
+   "arm": "unresolvable_head",
+   "verdict": "error",
+   "last_ok": "URLError"
+  },
+  "roboflow/rfdetr": {
+   "arm": "unresolvable_head",
+   "verdict": "absent",
+   "last_ok": null
+  },
+  "rwitz/experiment26-truthy-iter-0": {
+   "arm": "unresolvable_head",
+   "verdict": "absent",
+   "last_ok": null
+  },
+  "huihui-ai/Huihui-Devstral-Small-2-24B-Instruct-2512-abliterated": {
+   "arm": "unresolvable_head",
+   "verdict": "error",
+   "last_ok": "URLError"
+  },
+  "p-e-w/Llama-3.1-8B-Instruct-heretic": {
+   "arm": "unresolvable_head",
+   "verdict": "archived",
+   "last_ok": "20251219180902"
+  },
+  "mistralai/Mistral-Small-3.2-24B-Instruct-2507": {
+   "arm": "unresolvable_head",
+   "verdict": "error",
+   "last_ok": "URLError"
+  },
+  "THUDM/GLM-4-32B-0414": {
+   "arm": "unresolvable_head",
+   "verdict": "archived",
+   "last_ok": "20250725194747"
+  },
+  "sometimesanotion/Qwenvergence-14B-v3-Prose": {
+   "arm": "unresolvable_head",
+   "verdict": "error",
+   "last_ok": "URLError"
+  },
+  "microsoft/FastContext-1.0-4B-RL": {
+   "arm": "unresolvable_head",
+   "verdict": "error",
+   "last_ok": "URLError"
+  },
+  "sometimesanotion/Qwenvergence-14B-v9": {
+   "arm": "unresolvable_head",
+   "verdict": "error",
+   "last_ok": "URLError"
+  },
+  "DavidAU/Qwen3.5-9B-Polar-Rev1-Uncensored-Heretic": {
+   "arm": "unresolvable_head",
+   "verdict": "archived",
+   "last_ok": "20260730022724"
+  },
+  "crestf411/L3-8B-sunfall-v0.4-stheno-v3.2": {
+   "arm": "unresolvable_head",
+   "verdict": "absent",
+   "last_ok": null
+  },
+  "nightmedia/Qwen3.5-9B-TNG-PKD-Qwopus-Coder-Fable-Polaris-Writer-V4-ANDR2B": {
+   "arm": "unresolvable_head",
+   "verdict": "absent",
+   "last_ok": null
+  },
+  "ckpts_SFT/SFT_mistral7b_hh-rlhf-gpt3_epoch1-subset10000": {
+   "arm": "unresolvable_head",
+   "verdict": "absent",
+   "last_ok": null
+  },
+  "DavidAU/Qwen3.5-9B-Deckard-Uncensored-Heretic-Thinking": {
+   "arm": "unresolvable_head",
+   "verdict": "absent",
+   "last_ok": null
+  },
+  "Goekdeniz-Guelmez/Josiefied-Qwen3-4B-Instruct-2507-gabliterated-v1": {
+   "arm": "unresolvable_head",
+   "verdict": "archived",
+   "last_ok": "20260213130707"
+  },
+  "nightmedia/Qwen3.5-9B-TNG-PKD-Qwopus-Writer-Bradbury-F451-Orwell-1984": {
+   "arm": "unresolvable_head",
+   "verdict": "absent",
+   "last_ok": null
+  },
+  "nightmedia/Qwen3.6-27B-Architect-Polaris-Fable-F451": {
+   "arm": "unresolvable_head",
+   "verdict": "absent",
+   "last_ok": null
+  },
+  "DavidAU/Qwen3.5-9B-Haskell-Rust-Python": {
+   "arm": "unresolvable_head",
+   "verdict": "absent",
+   "last_ok": null
+  },
+  "openGPT-X/Teuken-7B-base-v0.4": {
+   "arm": "unresolvable_head",
+   "verdict": "absent",
+   "last_ok": null
+  },
+  "DavidAU/L3.2-8X4B-MOE-V2-Dark-Champion-Inst-21B-uncen-ablit": {
+   "arm": "unresolvable_head",
+   "verdict": "archived",
+   "last_ok": "20250806161639"
+  },
+  "Qwen/Qwen3-4B-Instruct": {
+   "arm": "unresolvable_head",
+   "verdict": "absent",
+   "last_ok": null
+  },
+  "Sao10K/Sensualize-Mixtral-bf16": {
+   "arm": "unresolvable_head",
+   "verdict": "archived",
+   "last_ok": "20240113095617"
+  },
+  "NovaCorp/RPG_System-3.2-1B": {
+   "arm": "unresolvable_head",
+   "verdict": "absent",
+   "last_ok": null
+  },
+  "kaist-ai/mpa-Mistral-7b-v0.2-hf-sft-66k": {
+   "arm": "unresolvable_head",
+   "verdict": "absent",
+   "last_ok": null
+  },
+  "CultriX/MergeTrix-7B-v2": {
+   "arm": "unresolvable_head",
+   "verdict": "absent",
+   "last_ok": null
+  },
+  "nightmedia/Qwen3.6-27B-Architect-Polaris2-Fable-B": {
+   "arm": "unresolvable_head",
+   "verdict": "absent",
+   "last_ok": null
+  },
+  "GestaltLabs/Ornstein-Hermes-3.6-27b-SABER": {
+   "arm": "unresolvable_head",
+   "verdict": "absent",
+   "last_ok": null
+  },
+  "v000000/L3-8B-Poppy-Sunspice": {
+   "arm": "unresolvable_head",
+   "verdict": "archived",
+   "last_ok": "20250807232608"
+  },
+  "Diamegs/PIT-4B": {
+   "arm": "unresolvable_head",
+   "verdict": "absent",
+   "last_ok": null
+  },
+  "DavidAU/Qwen3.5-9B-GBO-Fire-HERETIC-UNCENSORED-THINKING-X8": {
+   "arm": "unresolvable_head",
+   "verdict": "archived",
+   "last_ok": "20260511045945"
+  },
+  "Qwen/Qwen2.5-VL-7B": {
+   "arm": "unresolvable_head",
+   "verdict": "absent",
+   "last_ok": null
+  },
+  "Casual-Autopsy/Umbral-Mind-6": {
+   "arm": "unresolvable_head",
+   "verdict": "absent",
+   "last_ok": null
+  },
+  "Mantis2024/Dirty-Shirley-Writer-v2-9B-Uncensored": {
+   "arm": "unresolvable_head",
+   "verdict": "absent",
+   "last_ok": null
+  },
+  "deepseek-ai/deepseek-r1-14b": {
+   "arm": "unresolvable_head",
+   "verdict": "absent",
+   "last_ok": null
+  },
+  "BeaverAI/Gemmasutra-9B-v1a": {
+   "arm": "unresolvable_head",
+   "verdict": "error",
+   "last_ok": "URLError"
+  },
+  "BeaverAI/Gemmasutra-9B-v1b": {
+   "arm": "unresolvable_head",
+   "verdict": "absent",
+   "last_ok": null
+  },
+  "MaziyarPanahi/calme-3-selfmerge-qwen2-78b": {
+   "arm": "unresolvable_head",
+   "verdict": "absent",
+   "last_ok": null
+  },
+  "DavidAU/Qwen3.5-9B-Polaris-PolarisQwen-3NMDST2": {
+   "arm": "unresolvable_head",
+   "verdict": "error",
+   "last_ok": "URLError"
+  },
+  "GestaltLabs/Qwen3.6-35B-A3B-NSC-ACE-SABER": {
+   "arm": "unresolvable_head",
+   "verdict": "error",
+   "last_ok": "URLError"
+  },
+  "LeroyDyer/Mixtral_AI_Cyber_5.0": {
+   "arm": "unresolvable_head",
+   "verdict": "absent",
+   "last_ok": null
+  },
+  "Nitral-AI/Prima-LelantaclesV6.31-7b": {
+   "arm": "unresolvable_head",
+   "verdict": "error",
+   "last_ok": "URLError"
+  },
+  "google/gemma2-9b": {
+   "arm": "unresolvable_head",
+   "verdict": "absent",
+   "last_ok": null
+  },
+  "LeroyDyer/Mixtral_AI_CyberLAW": {
+   "arm": "unresolvable_head",
+   "verdict": "absent",
+   "last_ok": null
+  },
+  "nightmedia/Qwen3.5-9B-Claude-GBO-Fire-Deckard-Heretic-Thinking": {
+   "arm": "unresolvable_head",
+   "verdict": "error",
+   "last_ok": "URLError"
+  },
+  "perplexity-ai/r1-1776-distill-llama-70b": {
+   "arm": "unresolvable_head",
+   "verdict": "archived",
+   "last_ok": "20251221195326"
+  },
+  "nguyenkhoa/dinov2_Liveness_detection_v2.1": {
+   "arm": "unresolvable_head",
+   "verdict": "absent",
+   "last_ok": null
+  },
+  "Hcompany/Holo3.1-35B-A3B": {
+   "arm": "unresolvable_head",
+   "verdict": "absent",
+   "last_ok": null
+  },
+  "LeroyDyer/Mixtral_AI_CyberBrain_2.0": {
+   "arm": "unresolvable_head",
+   "verdict": "absent",
+   "last_ok": null
+  },
+  "ozayezerceli/BetterSaul-7B-slerp": {
+   "arm": "unresolvable_head",
+   "verdict": "absent",
+   "last_ok": null
+  },
+  "LeroyDyer/Mixtral_AI_Multi_TEST": {
+   "arm": "unresolvable_head",
+   "verdict": "absent",
+   "last_ok": null
+  },
+  "N-Bot-Int/OpenElla-NovelWriter-8B-Magnate-merged": {
+   "arm": "unresolvable_head",
+   "verdict": "absent",
+   "last_ok": null
+  },
+  "Qwen/Qwen2.5-VL-8B-Instruct": {
+   "arm": "unresolvable_head",
+   "verdict": "absent",
+   "last_ok": null
+  },
+  "LeroyDyer/Mixtral_AI_Cyber_Dolphin_2.0": {
+   "arm": "unresolvable_head",
+   "verdict": "absent",
+   "last_ok": null
+  },
+  "DavidAU/Qwen3.5-9B-Polaris-HighIQ-INSTRUCT": {
+   "arm": "unresolvable_head",
+   "verdict": "archived",
+   "last_ok": "20260427033549"
+  },
+  "Replete-AI/Replete-LLM-V2-Llama-3.1-8b": {
+   "arm": "unresolvable_head",
+   "verdict": "archived",
+   "last_ok": "20240919043104"
+  },
+  "Qwen/Qwen3.6-4B": {
+   "arm": "unresolvable_head",
+   "verdict": "absent",
+   "last_ok": null
+  },
+  "huihui-ai/Huihui-Qwen3-Next-80B-A3B-Instruct-abliterated": {
+   "arm": "unresolvable_head",
+   "verdict": "archived",
+   "last_ok": "20251215044623"
+  },
+  "huihui-ai/Llama-3.1-8B-Instruct-abliterated": {
+   "arm": "unresolvable_head",
+   "verdict": "absent",
+   "last_ok": null
+  },
+  "jeiku/Gnosis_StableLM": {
+   "arm": "unresolvable_head",
+   "verdict": "absent",
+   "last_ok": null
+  },
+  "DJLougen/Harmonic-Hermes-9B": {
+   "arm": "unresolvable_head",
+   "verdict": "error",
+   "last_ok": "timeout"
+  },
+  "snakers4/silero-vad": {
+   "arm": "unresolvable_head",
+   "verdict": "absent",
+   "last_ok": null
+  },
+  "DavidAU/L3.1-MOE-6X8B-Dark-Reasoning-Dantes-Peak-Hermes-R1-Uncensored-36B": {
+   "arm": "unresolvable_head",
+   "verdict": "archived",
+   "last_ok": "20250407101645"
+  },
+  "ToastyPigeon/Qwen3.5-27B-Marvin-V2": {
+   "arm": "unresolvable_head",
+   "verdict": "archived",
+   "last_ok": "20260422194035"
+  },
+  "thesby/Qwen2.5-VL-7B-NSFW-Caption-V3": {
+   "arm": "unresolvable_head",
+   "verdict": "archived",
+   "last_ok": "20251209154440"
+  },
+  "DavidAU/Qwen2.5-MOE-2X7B-DeepSeek-Abliterated-UNCensored-19B": {
+   "arm": "unresolvable_head",
+   "verdict": "archived",
+   "last_ok": "20250909230328"
+  },
+  "bardsai/jaskier-7b-dpo-v4.3": {
+   "arm": "unresolvable_head",
+   "verdict": "absent",
+   "last_ok": null
+  },
+  "DavidAU/Psyonic-Cetacean-V1-20B-Ultra-Quality-Float32": {
+   "arm": "unresolvable_head",
+   "verdict": "archived",
+   "last_ok": "20250617050721"
+  },
+  "DavidAU/Qwen3-DND-Darkest-BIG-Jan-Horror-v1-256k-ctx-8B": {
+   "arm": "unresolvable_head",
+   "verdict": "archived",
+   "last_ok": "20250910134156"
+  },
+  "VIDraft/Darwin-28B-Opus": {
+   "arm": "unresolvable_head",
+   "verdict": "absent",
+   "last_ok": null
+  },
+  "DavidAU/Qwen3-4B-Jan-v1-Heretic-Abliterated": {
+   "arm": "unresolvable_head",
+   "verdict": "archived",
+   "last_ok": "20251219014643"
+  },
+  "aisingapore/MERaLiON-AudioLLM-Whisper-SEA-LION-V3-10B": {
+   "arm": "unresolvable_head",
+   "verdict": "absent",
+   "last_ok": null
+  },
+  "aisingapore/MERaLiON-AudioLLM-Whisper-SEA-LION-V3-3B": {
+   "arm": "unresolvable_head",
+   "verdict": "absent",
+   "last_ok": null
+  },
+  "allknowingroger/MultiverseEx26-7B-slerp": {
+   "arm": "unresolvable_head",
+   "verdict": "archived",
+   "last_ok": "20250609032634"
+  },
+  "DavidAU/Qwen3.5-9B-Mark-Twain-Pro-Writer-Uncensored-Heretic": {
+   "arm": "unresolvable_head",
+   "verdict": "absent",
+   "last_ok": null
+  },
+  "coder3101/Qwen3.5-122B-A10B-heretic-v2": {
+   "arm": "unresolvable_head",
+   "verdict": "archived",
+   "last_ok": "20260420001454"
+  },
+  "ZERO-POINT-INTELLIGENCE-LTD/MARTHA-2B-Qwen3.5-Omni": {
+   "arm": "unresolvable_head",
+   "verdict": "absent",
+   "last_ok": null
+  },
+  "freecs/ThetaWave-7B": {
+   "arm": "unresolvable_head",
+   "verdict": "archived",
+   "last_ok": "20240121193357"
+  },
+  "huihui-ai/Huihui-Qwen3-Next-80B-A3B-Thinking-abliterated": {
+   "arm": "unresolvable_head",
+   "verdict": "archived",
+   "last_ok": "20260220170155"
+  },
+  "darkc0de/Qwen3.5-9B-heretic": {
+   "arm": "unresolvable_head",
+   "verdict": "archived",
+   "last_ok": "20260309174824"
+  },
+  "microsoft/Mage-Flow": {
+   "arm": "unresolvable_head",
+   "verdict": "error",
+   "last_ok": "URLError"
+  },
+  "DavidAU/Qwen3-32B-VL-Instruct-Polaris-HI16-Heretic-Uncensored": {
+   "arm": "unresolvable_head",
+   "verdict": "error",
+   "last_ok": "URLError"
+  },
+  "localfultonextractor/Erosumika-7B": {
+   "arm": "unresolvable_head",
+   "verdict": "archived",
+   "last_ok": "20240302093057"
+  },
+  "miromind-ai/MiroThinker-4B-DPO-v0.2": {
+   "arm": "unresolvable_head",
+   "verdict": "archived",
+   "last_ok": "20251115232319"
+  },
+  "nightmedia/Qwen3.5-9B-Claude-GBO-Fire-Deckard-Qwopus3.5-Coder-Heretic": {
+   "arm": "unresolvable_head",
+   "verdict": "error",
+   "last_ok": "URLError"
+  },
+  "perplexity-ai/r1-1776": {
+   "arm": "unresolvable_head",
+   "verdict": "error",
+   "last_ok": "URLError"
+  },
+  "nightmedia/Qwen3.5-9B-Claude-GBO-Fire-Deckard-Agent-Heretic": {
+   "arm": "unresolvable_head",
+   "verdict": "absent",
+   "last_ok": null
+  },
+  "huihui-ai/Huihui3.5-67B-A3B": {
+   "arm": "unresolvable_head",
+   "verdict": "archived",
+   "last_ok": "20260531183810"
+  },
+  "tencent/Hunyuan-Embodied-0.5": {
+   "arm": "unresolvable_head",
+   "verdict": "absent",
+   "last_ok": null
+  },
+  "0xA50C1A1/Ministral-3-14B-Instruct-2512-BF16-SOM-MPOA": {
+   "arm": "unresolvable_head",
+   "verdict": "absent",
+   "last_ok": null
+  },
+  "CultriX/NeuralTrix-V2": {
+   "arm": "unresolvable_head",
+   "verdict": "absent",
+   "last_ok": null
+  },
+  "DavidAU/Qwen3-53B-A3B-TOTAL-RECALL-MASTER-CODER-v1.4": {
+   "arm": "unresolvable_head",
+   "verdict": "archived",
+   "last_ok": "20251116110831"
+  },
+  "BasedBase/Qwen3-Coder-30B-A3B-Instruct-480B-Distill-V2-Fp32": {
+   "arm": "unresolvable_head",
+   "verdict": "archived",
+   "last_ok": "20250919212846"
+  },
+  "0x0dad0/nous_nous_v2_0": {
+   "arm": "unresolvable_head",
+   "verdict": "absent",
+   "last_ok": null
+  },
+  "LeroyDyer/Mixtral_AI_Cyber_2.0": {
+   "arm": "unresolvable_head",
+   "verdict": "archived",
+   "last_ok": "20250721225134"
+  },
+  "LeroyDyer/Mixtral_AI_Cyber_3.1_SFT": {
+   "arm": "unresolvable_head",
+   "verdict": "absent",
+   "last_ok": null
+  },
+  "MiniMaxAI/Minimax-M3-preview": {
+   "arm": "unresolvable_head",
+   "verdict": "absent",
+   "last_ok": null
+  },
+  "MultiverseComputing/LittleLamb-0.3B": {
+   "arm": "unresolvable_head",
+   "verdict": "absent",
+   "last_ok": null
+  },
+  "Nitral-AI/PP_0.71a": {
+   "arm": "unresolvable_head",
+   "verdict": "absent",
+   "last_ok": null
+  },
+  "Nitral-AI/PP_0.71b": {
+   "arm": "unresolvable_head",
+   "verdict": "absent",
+   "last_ok": null
+  },
+  "HuggingFaceH4/mistral-7b-cai": {
+   "arm": "unresolvable_head",
+   "verdict": "absent",
+   "last_ok": null
+  },
+  "Replete-AI/Replete-Coder-Qwen2-1.5b": {
+   "arm": "unresolvable_head",
+   "verdict": "archived",
+   "last_ok": "20240813082244"
+  },
+  "LeroyDyer/Mixtral_AI_Cyber_1.0": {
+   "arm": "unresolvable_head",
+   "verdict": "absent",
+   "last_ok": null
+  },
+  "Virt-io/FuseChat-Kunoichi-10.7B": {
+   "arm": "unresolvable_head",
+   "verdict": "absent",
+   "last_ok": null
+  },
+  "cstr/llama3.1-8b-spaetzle-v63": {
+   "arm": "unresolvable_head",
+   "verdict": "absent",
+   "last_ok": null
+  },
+  "ZhangShenao/SELM-Zephyr-7B-iter-3": {
+   "arm": "unresolvable_head",
+   "verdict": "archived",
+   "last_ok": "20250429221207"
+  },
+  "cstr/llama3.1-8b-spaetzle-v73": {
+   "arm": "unresolvable_head",
+   "verdict": "absent",
+   "last_ok": null
+  },
+  "DavidAU/Llama-3.2-8X3B-GATED-MOE-Reasoning-Dark-Champion-Instruct-uncensored-abliterated-18.4B": {
+   "arm": "unresolvable_head",
+   "verdict": "archived",
+   "last_ok": "20250519222647"
+  },
+  "diffusers/stable-diffusion-xl-base-1.0": {
+   "arm": "unresolvable_head",
+   "verdict": "absent",
+   "last_ok": null
+  },
+  "iteknium/CollectiveCognition-v1.1-Mistral-7B": {
+   "arm": "unresolvable_head",
+   "verdict": "absent",
+   "last_ok": null
+  },
+  "huihui-ai/Qwen2.5-7B-Instruct-abliterated-v3": {
+   "arm": "unresolvable_head",
+   "verdict": "archived",
+   "last_ok": "20260608142154"
+  },
+  "microsoft/WizardLM-2-7B": {
+   "arm": "unresolvable_head",
+   "verdict": "error",
+   "last_ok": "URLError"
+  },
+  "newsbang/Homer-v0.5-Qwen2.5-7B": {
+   "arm": "unresolvable_head",
+   "verdict": "absent",
+   "last_ok": null
+  },
+  "nightmedia/Qwen3.5-9B-Claude-GBO-Fire-Deckard-Agent-Qwopus3.5-Coder-Heretic": {
+   "arm": "unresolvable_head",
+   "verdict": "absent",
+   "last_ok": null
+  },
+  "aari1995/gbert-large-2": {
+   "arm": "unresolvable_head",
+   "verdict": "absent",
+   "last_ok": null
+  },
+  "nightmedia/Qwen3.5-9B-Claude-GBO-Fire-Heretic-Thinking": {
+   "arm": "unresolvable_head",
+   "verdict": "absent",
+   "last_ok": null
+  },
+  "nvidia/Nemotron-3-Super-120B-A12B": {
+   "arm": "unresolvable_head",
+   "verdict": "absent",
+   "last_ok": null
+  },
+  "Ba2han/random_model": {
+   "arm": "unresolvable_head",
+   "verdict": "absent",
+   "last_ok": null
+  },
+  "cstr/llama3.1-8b-spaetzle-v66": {
+   "arm": "unresolvable_head",
+   "verdict": "absent",
+   "last_ok": null
+  },
+  "DJLougen/Ornstein-27B": {
+   "arm": "unresolvable_head",
+   "verdict": "archived",
+   "last_ok": "20260411113344"
+  },
+  "Daemontatox/Zireal-R1": {
+   "arm": "unresolvable_head",
+   "verdict": "absent",
+   "last_ok": null
+  },
+  "llmfan46/Qwen3.5-9B-ultra-uncensored-heretic-v1": {
+   "arm": "unresolvable_head",
+   "verdict": "archived",
+   "last_ok": "20260422204221"
+  },
+  "sometimesanotion/Qwenvergence-14B-v11": {
+   "arm": "unresolvable_head",
+   "verdict": "absent",
+   "last_ok": null
+  },
+  "DavidAU/DeepThought-MOE-8X3B-R1-Llama-3.2-Reasoning-18B": {
+   "arm": "unresolvable_head",
+   "verdict": "archived",
+   "last_ok": "20250903231024"
+  },
+  "DavidAU/L3.2-Rogue-Creative-Instruct-Uncensored-7B": {
+   "arm": "unresolvable_head",
+   "verdict": "archived",
+   "last_ok": "20250916124758"
+  },
+  "DavidAU/Qwen3-32B-VL-GLM-4.7-Flash-HI16-Heretic-Uncensored-Thinking": {
+   "arm": "unresolvable_head",
+   "verdict": "archived",
+   "last_ok": "20260327043157"
+  },
+  "CultriX/Lama-DPOlphin-8B": {
+   "arm": "unresolvable_head",
+   "verdict": "archived",
+   "last_ok": "20250217183615"
+  },
+  "DavidAU/Qwen2.5-MOE-2X1.5B-DeepSeek-Uncensored-Censored-4B": {
+   "arm": "unresolvable_head",
+   "verdict": "archived",
+   "last_ok": "20250904064929"
+  },
+  "DavidAU/L3.1-Dark-Reasoning-Dark-Planet-Hermes-R1-Uncensored-8B": {
+   "arm": "unresolvable_head",
+   "verdict": "archived",
+   "last_ok": "20250915013321"
+  },
+  "DavidAU/Qwen3-Esper3-Reasoning-CODER-Instruct-12B-Brainstorm20x": {
+   "arm": "unresolvable_head",
+   "verdict": "archived",
+   "last_ok": "20260623140339"
+  },
+  "MrRobotoAI/Freyja-v4.95-New-writer7-7b-NON-FICTION": {
+   "arm": "unresolvable_tail",
+   "verdict": "absent",
+   "last_ok": null
+  },
+  "mlfoundations-dev/oh-dcft-v1.3_no-curation_gpt-4o-mini_scale_0.125x": {
+   "arm": "unresolvable_tail",
+   "verdict": "absent",
+   "last_ok": null
+  },
+  "HeAAAAA/story_generation_Llama3.1_8B_SFT_RL": {
+   "arm": "unresolvable_tail",
+   "verdict": "absent",
+   "last_ok": null
+  },
+  "TifinLab/wav2vec2-berber": {
+   "arm": "unresolvable_tail",
+   "verdict": "error",
+   "last_ok": "URLError"
+  },
+  "AIvel/Regicide-21B-Theia-Mell-v2": {
+   "arm": "unresolvable_tail",
+   "verdict": "error",
+   "last_ok": "URLError"
+  },
+  "tacodevs/Behemoth-OpusX-123B": {
+   "arm": "unresolvable_tail",
+   "verdict": "error",
+   "last_ok": "URLError"
+  },
+  "rityak/MS-Conflux-24B": {
+   "arm": "unresolvable_tail",
+   "verdict": "absent",
+   "last_ok": null
+  },
+  "beyoru/MCQ-head-16": {
+   "arm": "unresolvable_tail",
+   "verdict": "error",
+   "last_ok": "URLError"
+  },
+  "qingy2024/UIGEN-LoRA-X-4B": {
+   "arm": "unresolvable_tail",
+   "verdict": "absent",
+   "last_ok": null
+  },
+  "manthilaffs/Gamunu-4b-Chat-It-V1": {
+   "arm": "unresolvable_tail",
+   "verdict": "absent",
+   "last_ok": null
+  },
+  "yhavinga/Boreas-7B-chat": {
+   "arm": "unresolvable_tail",
+   "verdict": "archived",
+   "last_ok": "20241223033936"
+  },
+  "King3Djbl/FableForge-1.5B-v2": {
+   "arm": "unresolvable_tail",
+   "verdict": "absent",
+   "last_ok": null
+  },
+  "allknowingroger/Rogermerge2-12B-MoE": {
+   "arm": "unresolvable_tail",
+   "verdict": "absent",
+   "last_ok": null
+  },
+  "mlfoundations-dev/stackexchange_graphicdesign": {
+   "arm": "unresolvable_tail",
+   "verdict": "absent",
+   "last_ok": null
+  },
+  "Aleteian/Hello-Darkness-My-Old-Friend-2-MN-12B": {
+   "arm": "unresolvable_tail",
+   "verdict": "error",
+   "last_ok": "URLError"
+  },
+  "huihui-ai/Llama-3.1-Tulu-3-70B-abliterated": {
+   "arm": "unresolvable_tail",
+   "verdict": "archived",
+   "last_ok": "20250711135036"
+  },
+  "AmberYifan/Mistral-7B-v0.3-sft-ultrachat-safeRLHF": {
+   "arm": "unresolvable_tail",
+   "verdict": "absent",
+   "last_ok": null
+  },
+  "mlfoundations-dev/Light-R1-SFTData": {
+   "arm": "unresolvable_tail",
+   "verdict": "absent",
+   "last_ok": null
+  },
+  "DeepFilterNet/DeepFilterNet3": {
+   "arm": "unresolvable_tail",
+   "verdict": "absent",
+   "last_ok": null
+  },
+  "CultriX/Wernicke-7B-v7": {
+   "arm": "unresolvable_tail",
+   "verdict": "absent",
+   "last_ok": null
+  },
+  "mlfoundations-dev/stackexchange_literature": {
+   "arm": "unresolvable_tail",
+   "verdict": "absent",
+   "last_ok": null
+  },
+  "Mantis2024/dirty-shirley-lorablated-erotica-advanced-v1-NSFW": {
+   "arm": "unresolvable_tail",
+   "verdict": "absent",
+   "last_ok": null
+  },
+  "twosmoothslateslabs/Flora-Mistral-7B-v1.0": {
+   "arm": "unresolvable_tail",
+   "verdict": "absent",
+   "last_ok": null
+  },
+  "ByteCompany/LITTLEBIT-7.8B-Summary-v1.1": {
+   "arm": "unresolvable_tail",
+   "verdict": "absent",
+   "last_ok": null
+  },
+  "TOTORONG/Solon_Athens_v2": {
+   "arm": "unresolvable_tail",
+   "verdict": "absent",
+   "last_ok": null
+  },
+  "CultriX/CultMerge-7B-v1": {
+   "arm": "unresolvable_tail",
+   "verdict": "absent",
+   "last_ok": null
+  },
+  "Kenan023214/PyroNet-v2": {
+   "arm": "unresolvable_tail",
+   "verdict": "absent",
+   "last_ok": null
+  },
+  "hamzah0asadullah/TinyRP2": {
+   "arm": "unresolvable_tail",
+   "verdict": "error",
+   "last_ok": "URLError"
+  },
+  "Neelectric/OLMo-2-1124-7B-Instruct_GRPOv01.10": {
+   "arm": "unresolvable_tail",
+   "verdict": "absent",
+   "last_ok": null
+  },
+  "s3nh/gpt2-open-instruct-v1-polish": {
+   "arm": "unresolvable_tail",
+   "verdict": "archived",
+   "last_ok": "20250704024156"
+  },
+  "voidful/Qwen3.5-27B-earica": {
+   "arm": "unresolvable_tail",
+   "verdict": "error",
+   "last_ok": "URLError"
+  },
+  "WizardLM/WizardLM-7B-V1.0": {
+   "arm": "unresolvable_tail",
+   "verdict": "archived",
+   "last_ok": "20240324124203"
+  },
+  "odyssey-labs/Hercules-3-3B": {
+   "arm": "unresolvable_tail",
+   "verdict": "absent",
+   "last_ok": null
+  },
+  "mesolitica/meta-llama-Llama-3.2-3B-Instruct-qlora-malaysian-16k": {
+   "arm": "unresolvable_tail",
+   "verdict": "absent",
+   "last_ok": null
+  },
+  "Sao10K/JanniesBasedLigma-L2-13B": {
+   "arm": "unresolvable_tail",
+   "verdict": "absent",
+   "last_ok": null
+  },
+  "sometimesanotion/AgoraMix-14B-v0.2": {
+   "arm": "unresolvable_tail",
+   "verdict": "error",
+   "last_ok": "URLError"
+  },
+  "mlfoundations-dev/nemo_nano_1000k": {
+   "arm": "unresolvable_tail",
+   "verdict": "error",
+   "last_ok": "URLError"
+  },
+  "Zaynoid/jsl-glm-32b": {
+   "arm": "unresolvable_tail",
+   "verdict": "error",
+   "last_ok": "URLError"
+  },
+  "saridormi/OpenCodeInterpreter-DS-1.3B": {
+   "arm": "unresolvable_tail",
+   "verdict": "error",
+   "last_ok": "URLError"
+  },
+  "veerpareek1/TQL-Coder-Qwen3.5-9B-thinking": {
+   "arm": "unresolvable_tail",
+   "verdict": "absent",
+   "last_ok": null
+  },
+  "Ahmednull/L2CS-Net": {
+   "arm": "unresolvable_tail",
+   "verdict": "absent",
+   "last_ok": null
+  },
+  "Project44/BioMistral-7B-0.1-PubMed-V2": {
+   "arm": "unresolvable_tail",
+   "verdict": "absent",
+   "last_ok": null
+  },
+  "slm-research-vn/EdgeRunner-Command-AgentF-phi4": {
+   "arm": "unresolvable_tail",
+   "verdict": "absent",
+   "last_ok": null
+  },
+  "vidore/colmodernvbert-base": {
+   "arm": "unresolvable_tail",
+   "verdict": "error",
+   "last_ok": "URLError"
+  },
+  "miromind-ai/MiroThinker-14B-DPO-v0.1": {
+   "arm": "unresolvable_tail",
+   "verdict": "archived",
+   "last_ok": "20251115232320"
+  },
+  "lwoollett/AskJ-3-14B": {
+   "arm": "unresolvable_tail",
+   "verdict": "absent",
+   "last_ok": null
+  },
+  "ParasiticRogue/Magnum-Instruct-12B": {
+   "arm": "unresolvable_tail",
+   "verdict": "absent",
+   "last_ok": null
+  },
+  "huihui-ai/AM-Thinking-v1-abliterated": {
+   "arm": "unresolvable_tail",
+   "verdict": "archived",
+   "last_ok": "20251129154210"
+  },
+  "GreenNode/GreenNodeLM-7B-v4leo": {
+   "arm": "unresolvable_tail",
+   "verdict": "absent",
+   "last_ok": null
+  },
+  "Ahmadsameh8/lyrics_generator_llama3.2_1B": {
+   "arm": "unresolvable_tail",
+   "verdict": "absent",
+   "last_ok": null
+  },
+  "VAGOsolutions/SauerkrautLM-7b-v1": {
+   "arm": "unresolvable_tail",
+   "verdict": "archived",
+   "last_ok": "20231015195249"
+  },
+  "candenizkocak/CoderLlama-3.1-8B": {
+   "arm": "unresolvable_tail",
+   "verdict": "archived",
+   "last_ok": "20240811032448"
+  },
+  "DavidAU/Qwen3-22B-A3B-The-Harley-Quinn": {
+   "arm": "unresolvable_tail",
+   "verdict": "archived",
+   "last_ok": "20250624152604"
+  },
+  "AINovice2005/LeEmpereur": {
+   "arm": "unresolvable_tail",
+   "verdict": "absent",
+   "last_ok": null
+  },
+  "zJuu/Qwen-Qwen2-0.5B-1718016303": {
+   "arm": "unresolvable_tail",
+   "verdict": "absent",
+   "last_ok": null
+  },
+  "databricks/dbrx-instruct": {
+   "arm": "unresolvable_tail",
+   "verdict": "archived",
+   "last_ok": "20251114060836"
+  },
+  "krzonkalla/rio-2-video-vl": {
+   "arm": "unresolvable_tail",
+   "verdict": "absent",
+   "last_ok": null
+  },
+  "0xA50C1A1/L3-3.3-8B-Stheno-Maid-Mahou-Heretic": {
+   "arm": "unresolvable_tail",
+   "verdict": "absent",
+   "last_ok": null
+  },
+  "monology/mixtral-expert3": {
+   "arm": "unresolvable_tail",
+   "verdict": "absent",
+   "last_ok": null
+  },
+  "HarethahMo/llama2-7b-extended-refusal-abliterated": {
+   "arm": "unresolvable_tail",
+   "verdict": "error",
+   "last_ok": "URLError"
+  },
+  "psyonp/Final-Qwen-Engineering-1L": {
+   "arm": "unresolvable_tail",
+   "verdict": "absent",
+   "last_ok": null
+  },
+  "silx-ai/Quasar-3.3-Max": {
+   "arm": "unresolvable_tail",
+   "verdict": "error",
+   "last_ok": "URLError"
+  },
+  "Virt-io/Irene-RP-v4-7B": {
+   "arm": "unresolvable_tail",
+   "verdict": "absent",
+   "last_ok": null
+  },
+  "Ajayk/therapist": {
+   "arm": "unresolvable_tail",
+   "verdict": "error",
+   "last_ok": "URLError"
+  },
+  "QuantumIntelligence/QI-neural-chat-7B-ko-DPO": {
+   "arm": "unresolvable_tail",
+   "verdict": "archived",
+   "last_ok": "20250126064227"
+  },
+  "Zhao-Ching/TWLLM-Llama2-Extend": {
+   "arm": "unresolvable_tail",
+   "verdict": "error",
+   "last_ok": "URLError"
+  },
+  "theprint/Multimoph-7B": {
+   "arm": "unresolvable_tail",
+   "verdict": "absent",
+   "last_ok": null
+  },
+  "ACE-Step/ACE-Step-v1-5-XL-DiT-Turbo": {
+   "arm": "unresolvable_tail",
+   "verdict": "absent",
+   "last_ok": null
+  },
+  "ontocord/phi-3-22b-128k": {
+   "arm": "unresolvable_tail",
+   "verdict": "archived",
+   "last_ok": "20240921122501"
+  },
+  "MostafaHanafy/Phoenix-Llama32-3B-Merged": {
+   "arm": "unresolvable_tail",
+   "verdict": "error",
+   "last_ok": "URLError"
+  },
+  "360kaUser/Sanad-1.0": {
+   "arm": "unresolvable_tail",
+   "verdict": "absent",
+   "last_ok": null
+  },
+  "Replete-AI/Llama3-8B-Instruct-Replete-Adapted": {
+   "arm": "unresolvable_tail",
+   "verdict": "archived",
+   "last_ok": "20240815185647"
+  },
+  "neuralcrew/neutrino": {
+   "arm": "unresolvable_tail",
+   "verdict": "error",
+   "last_ok": "URLError"
+  },
+  "DavidAU/Qwen3-33B-A3B-Stranger-Thoughts-IPONDER-Abliterated-Uncensored": {
+   "arm": "unresolvable_tail",
+   "verdict": "archived",
+   "last_ok": "20251008155026"
+  },
+  "mistralai/Ministral-3B-Instruct-2412": {
+   "arm": "unresolvable_tail",
+   "verdict": "absent",
+   "last_ok": null
+  },
+  "AmberYifan/Qwen3-4B-Thinking-2507-OpenR1Math-MARL-embgraph": {
+   "arm": "unresolvable_tail",
+   "verdict": "error",
+   "last_ok": "URLError"
+  },
+  "MBZUAI-Paris/Frugal-Math-30B-A3B-stage-1-GSPO": {
+   "arm": "unresolvable_tail",
+   "verdict": "absent",
+   "last_ok": null
+  },
+  "DavidAU/Qwen3-21B-QiMing-V1.0-TOTAL-RECALL": {
+   "arm": "unresolvable_tail",
+   "verdict": "archived",
+   "last_ok": "20251102010433"
+  },
+  "Svngoku/Faya-Expanse-8B": {
+   "arm": "unresolvable_tail",
+   "verdict": "absent",
+   "last_ok": null
+  },
+  "darkc0de/BuddyGlassUncensored2025.6": {
+   "arm": "unresolvable_tail",
+   "verdict": "absent",
+   "last_ok": null
+  },
+  "Nichonauta/pepita-2-2b-it-v5": {
+   "arm": "unresolvable_tail",
+   "verdict": "absent",
+   "last_ok": null
+  },
+  "DavidAU/Qwen3.5-4B-TNG-DS9-HERETIC-UNCENSORED-Thinking": {
+   "arm": "unresolvable_tail",
+   "verdict": "archived",
+   "last_ok": "20260327215444"
+  },
+  "Inv/Exponenta-Alpha-7B": {
+   "arm": "unresolvable_tail",
+   "verdict": "absent",
+   "last_ok": null
+  },
+  "bibidentuhanoi/BMO-7B-Instruct_3": {
+   "arm": "unresolvable_tail",
+   "verdict": "absent",
+   "last_ok": null
+  },
+  "LeroyDyer/Mixtral_AI_PsycoTron": {
+   "arm": "unresolvable_tail",
+   "verdict": "absent",
+   "last_ok": null
+  },
+  "anish12/Msii_Llama-3.2-1B-Instruct": {
+   "arm": "unresolvable_tail",
+   "verdict": "error",
+   "last_ok": "URLError"
+  },
+  "Alsebay/test-model": {
+   "arm": "unresolvable_tail",
+   "verdict": "absent",
+   "last_ok": null
+  },
+  "marcuscedricridia/etr1o-explicit-v1.2": {
+   "arm": "unresolvable_tail",
+   "verdict": "absent",
+   "last_ok": null
+  },
+  "mlfoundations-dev/stackexchange_chemistry": {
+   "arm": "unresolvable_tail",
+   "verdict": "absent",
+   "last_ok": null
+  },
+  "Qwen/Qwen-1_8B-Chat": {
+   "arm": "unresolvable_tail",
+   "verdict": "archived",
+   "last_ok": "20260511003521"
+  },
+  "Nabbers1999/Llama-3.1-11B-Scarred": {
+   "arm": "unresolvable_tail",
+   "verdict": "absent",
+   "last_ok": null
+  },
+  "hamzah0asadullah/TinyRP-0.3B": {
+   "arm": "unresolvable_tail",
+   "verdict": "absent",
+   "last_ok": null
+  },
+  "SecGPT/SecGPT-1.5B-GGUF": {
+   "arm": "unresolvable_tail",
+   "verdict": "absent",
+   "last_ok": null
+  },
+  "vizgg32dx/abyss-tiny-4b": {
+   "arm": "unresolvable_tail",
+   "verdict": "absent",
+   "last_ok": null
+  },
+  "CultriX/Qwen2.5-14B-FinalMergev2": {
+   "arm": "unresolvable_tail",
+   "verdict": "absent",
+   "last_ok": null
+  },
+  "oddadmix/whisper-large-v3-tunisian-codeswitch-asr-v2": {
+   "arm": "unresolvable_tail",
+   "verdict": "absent",
+   "last_ok": null
+  },
+  "huihui-ai/Huihui-Ling-mini-2.0-abliterated": {
+   "arm": "unresolvable_tail",
+   "verdict": "error",
+   "last_ok": "timeout"
+  },
+  "Ali-Yaser/Llama-3.3-krix-v2": {
+   "arm": "unresolvable_tail",
+   "verdict": "archived",
+   "last_ok": "20251116023457"
+  },
+  "HarethahMo/qwen2.5-1.5B-extended-refusal-2-0-abliterated": {
+   "arm": "unresolvable_tail",
+   "verdict": "absent",
+   "last_ok": null
+  },
+  "cyberdelia/latest_sdxl_models": {
+   "arm": "unresolvable_tail",
+   "verdict": "archived",
+   "last_ok": "20251119195933"
+  },
+  "MrRobotoAI/SuryaNarayanan-BUSINESS-LAW-MATH": {
+   "arm": "unresolvable_tail",
+   "verdict": "absent",
+   "last_ok": null
+  },
+  "DavidAU/Qwen3-ST-The-Next-Generation-32B": {
+   "arm": "unresolvable_tail",
+   "verdict": "archived",
+   "last_ok": "20251121171428"
+  },
+  "TETO101/AIRI-8B-V3": {
+   "arm": "unresolvable_tail",
+   "verdict": "absent",
+   "last_ok": null
+  },
+  "allknowingroger/Gemmaslerp2-9B": {
+   "arm": "unresolvable_tail",
+   "verdict": "archived",
+   "last_ok": "20250616072436"
+  },
+  "meshllm/GLM-5.1-Q3_K_M-plus-GGUF": {
+   "arm": "unresolvable_tail",
+   "verdict": "absent",
+   "last_ok": null
+  },
+  "google/Gemma3-Embedding-300M": {
+   "arm": "unresolvable_tail",
+   "verdict": "error",
+   "last_ok": "URLError"
+  },
+  "Casual-Autopsy/Llama-3-VNTL-Yollow-8B": {
+   "arm": "unresolvable_tail",
+   "verdict": "absent",
+   "last_ok": null
+  },
+  "Yuma42/KangalKhan-Beta-Ruby-7B": {
+   "arm": "unresolvable_tail",
+   "verdict": "absent",
+   "last_ok": null
+  },
+  "Triangle104/Rocinante-Prism_V1.0": {
+   "arm": "unresolvable_tail",
+   "verdict": "absent",
+   "last_ok": null
+  },
+  "appvoid/graphite-004": {
+   "arm": "unresolvable_tail",
+   "verdict": "absent",
+   "last_ok": null
+  },
+  "allknowingroger/Marco-01-slerp2-7B": {
+   "arm": "unresolvable_tail",
+   "verdict": "error",
+   "last_ok": "URLError"
+  },
+  "yiksiu/EuroLLM-1.7B-DPO": {
+   "arm": "unresolvable_tail",
+   "verdict": "absent",
+   "last_ok": null
+  },
+  "fraQtl/Qwen2.5-3B-fraQtl-kv": {
+   "arm": "unresolvable_tail",
+   "verdict": "error",
+   "last_ok": "URLError"
+  },
+  "FunAudioLLM/InspireMusic-1.5B": {
+   "arm": "unresolvable_tail",
+   "verdict": "archived",
+   "last_ok": "20260312035427"
+  },
+  "rpDungeon/Qwen3-32B-Instruct-TextOnly": {
+   "arm": "unresolvable_tail",
+   "verdict": "absent",
+   "last_ok": null
+  },
+  "Trendyol/Trendyol-LLM-7b-base-v1.1": {
+   "arm": "unresolvable_tail",
+   "verdict": "error",
+   "last_ok": "URLError"
+  },
+  "llmfan46/Qwen3.5-9B-ultra-heretic": {
+   "arm": "unresolvable_tail",
+   "verdict": "error",
+   "last_ok": "URLError"
+  },
+  "mlfoundations-dev/stackexchange_gardening": {
+   "arm": "unresolvable_tail",
+   "verdict": "absent",
+   "last_ok": null
+  },
+  "zzzmahesh/Flowable-Docs-Llama-3.2-1B-Instruct": {
+   "arm": "unresolvable_tail",
+   "verdict": "absent",
+   "last_ok": null
+  },
+  "DreadPoor/VENN_1.2-8B-Model_Stock": {
+   "arm": "unresolvable_tail",
+   "verdict": "absent",
+   "last_ok": null
+  },
+  "Eric3200/DentalGPT-7B-1026": {
+   "arm": "unresolvable_tail",
+   "verdict": "absent",
+   "last_ok": null
+  },
+  "ibrahimkettaneh/Qwen2.5-0.5B-Instruct-abliterated": {
+   "arm": "unresolvable_tail",
+   "verdict": "error",
+   "last_ok": "URLError"
+  },
+  "Papuguinho/aac-pictogram-retriever-ptbr": {
+   "arm": "unresolvable_tail",
+   "verdict": "absent",
+   "last_ok": null
+  },
+  "spacematt/Qwen2.5-Casual-Coder-14B-Instruct": {
+   "arm": "unresolvable_tail",
+   "verdict": "error",
+   "last_ok": "URLError"
+  },
+  "mesolitica/malaysian-mistral-1.1B-4096": {
+   "arm": "unresolvable_tail",
+   "verdict": "absent",
+   "last_ok": null
+  },
+  "Nexesenex/Qwen_2.5_32B_SkyQwQ_R1": {
+   "arm": "unresolvable_tail",
+   "verdict": "absent",
+   "last_ok": null
+  },
+  "NotAiLOL/Boundary-Solar-Chat-2x10.7B-MoE": {
+   "arm": "unresolvable_tail",
+   "verdict": "absent",
+   "last_ok": null
+  },
+  "AIGym/Llama-3-8B-Instruct-Gradient-1048k-Agent": {
+   "arm": "unresolvable_tail",
+   "verdict": "absent",
+   "last_ok": null
+  },
+  "toilaluan/Image-Caption-Completion-Long": {
+   "arm": "unresolvable_tail",
+   "verdict": "absent",
+   "last_ok": null
+  },
+  "Triangle104/Chronos-Prism_V1.0": {
+   "arm": "unresolvable_tail",
+   "verdict": "archived",
+   "last_ok": "20250622141602"
+  },
+  "regia-ai/llama-ragia-8b-dpo": {
+   "arm": "unresolvable_tail",
+   "verdict": "absent",
+   "last_ok": null
+  },
+  "LeroyDyer/Mixtral_AI_CyberCoder_7b": {
+   "arm": "unresolvable_tail",
+   "verdict": "absent",
+   "last_ok": null
+  },
+  "open-chess/Caissa-Chess-M1": {
+   "arm": "unresolvable_tail",
+   "verdict": "absent",
+   "last_ok": null
+  },
+  "MrRobotoAI/Llama-3-8B-Uncensored-0.6": {
+   "arm": "unresolvable_tail",
+   "verdict": "error",
+   "last_ok": "URLError"
+  },
+  "mesolitica/Malaysian-TTS-0.6B-Husein": {
+   "arm": "unresolvable_tail",
+   "verdict": "error",
+   "last_ok": "timeout"
+  },
+  "c4tdr0ut/Khaosara-7B-Instruct": {
+   "arm": "unresolvable_tail",
+   "verdict": "absent",
+   "last_ok": null
+  },
+  "user192874562/echo-72b-v1": {
+   "arm": "unresolvable_tail",
+   "verdict": "absent",
+   "last_ok": null
+  },
+  "Samreth/SFT-GRPO-Qwen-1.7B-2CoT": {
+   "arm": "unresolvable_tail",
+   "verdict": "absent",
+   "last_ok": null
+  },
+  "TheDrummer/GLM-Steam-106B-A12B-v1e-FIXED": {
+   "arm": "unresolvable_tail",
+   "verdict": "absent",
+   "last_ok": null
+  },
+  "Test157t/Prima-LelantaclesV3-7b": {
+   "arm": "unresolvable_tail",
+   "verdict": "absent",
+   "last_ok": null
+  },
+  "NESPED-GEN/StableCode-text2SQL-withoutquantization-2epoch": {
+   "arm": "unresolvable_tail",
+   "verdict": "absent",
+   "last_ok": null
+  },
+  "Yuma42/KangalKhan-Alpha-Sapphiroid-7B": {
+   "arm": "unresolvable_tail",
+   "verdict": "absent",
+   "last_ok": null
+  },
+  "GestaltLabs/Gemma-4-E4B-SABER": {
+   "arm": "unresolvable_tail",
+   "verdict": "error",
+   "last_ok": "timeout"
+  },
+  "karrelin/L3Mix": {
+   "arm": "unresolvable_tail",
+   "verdict": "absent",
+   "last_ok": null
+  },
+  "Darkhn-Graveyard/Story-Unhinged-Base-V1-Llama-3.3-70B": {
+   "arm": "unresolvable_tail",
+   "verdict": "absent",
+   "last_ok": null
+  },
+  "beyoru/ThinkAgain1.5_R0": {
+   "arm": "unresolvable_tail",
+   "verdict": "absent",
+   "last_ok": null
+  },
+  "xellDart13/NebuIAExtract": {
+   "arm": "unresolvable_tail",
+   "verdict": "absent",
+   "last_ok": null
+  },
+  "yuntaeyang/Llama-2-ko-instruct-13B-kor-orca-lora": {
+   "arm": "unresolvable_tail",
+   "verdict": "absent",
+   "last_ok": null
+  },
+  "0xA50C1A1/Lumimaid-v0.2-8B-Heretic": {
+   "arm": "unresolvable_tail",
+   "verdict": "archived",
+   "last_ok": "20260311070920"
+  },
+  "Smilyai-labs/Sam-reason-v3": {
+   "arm": "unresolvable_tail",
+   "verdict": "absent",
+   "last_ok": null
+  },
+  "CultriX/Qwen2.5-14B-SuperNova-Medius_r128": {
+   "arm": "unresolvable_tail",
+   "verdict": "absent",
+   "last_ok": null
+  },
+  "DreadPoor/Egglet-2B-Model_Stock": {
+   "arm": "unresolvable_tail",
+   "verdict": "archived",
+   "last_ok": "20250720010549"
+  },
+  "themex1380/Llama-3-Lumimaid-AVA-8B": {
+   "arm": "unresolvable_tail",
+   "verdict": "error",
+   "last_ok": "URLError"
+  },
+  "MrRobotoAI/Epic_Fiction-8b": {
+   "arm": "unresolvable_tail",
+   "verdict": "error",
+   "last_ok": "URLError"
+  },
+  "ryota39/compact-coder-3b": {
+   "arm": "unresolvable_tail",
+   "verdict": "error",
+   "last_ok": "URLError"
+  },
+  "Gems234/Alisia-7B-it": {
+   "arm": "unresolvable_tail",
+   "verdict": "archived",
+   "last_ok": "20260201205933"
+  },
+  "MinaMila/gemma_unlearned_unbalance_gender_1e-6_1.0_0.75_0.75_epoch2": {
+   "arm": "unresolvable_tail",
+   "verdict": "error",
+   "last_ok": "URLError"
+  },
+  "Lunzima/NQLSG-Qwen2.5-14B-MegaFusion-v6-cpt": {
+   "arm": "unresolvable_tail",
+   "verdict": "error",
+   "last_ok": "URLError"
+  },
+  "nightmedia/Qwen3.6-27B-Architect-DS9": {
+   "arm": "unresolvable_tail",
+   "verdict": "error",
+   "last_ok": "URLError"
+  },
+  "tokyotech-llm/tokyotech-llm-Llama-3.3-Swallow-70B-Instruct-v0.4": {
+   "arm": "unresolvable_tail",
+   "verdict": "error",
+   "last_ok": "URLError"
+  },
+  "AmberYifan/Llama-3.1-8B-Instruct-wildfeedback-DRIFT-iter2-re": {
+   "arm": "unresolvable_tail",
+   "verdict": "absent",
+   "last_ok": null
+  },
+  "huihui-ai/Homunculus-abliterated": {
+   "arm": "unresolvable_tail",
+   "verdict": "archived",
+   "last_ok": "20250713032143"
+  },
+  "DavidAU/Qwen3-Esper3-Reasoning-CODER-Instruct-21B-Brainstorm20x-128k-ctx": {
+   "arm": "unresolvable_tail",
+   "verdict": "archived",
+   "last_ok": "20251008155026"
+  },
+  "cstr/llama3.1-8b-spaetzle-v86": {
+   "arm": "unresolvable_tail",
+   "verdict": "absent",
+   "last_ok": null
+  },
+  "second-state/moxin-reasoning-7b": {
+   "arm": "unresolvable_tail",
+   "verdict": "absent",
+   "last_ok": null
+  },
+  "Divyansh008/Tiny-Urvashi-v1-Tinyllama": {
+   "arm": "unresolvable_tail",
+   "verdict": "absent",
+   "last_ok": null
+  },
+  "XzyanQi/SanAi-3b": {
+   "arm": "unresolvable_tail",
+   "verdict": "absent",
+   "last_ok": null
+  },
+  "TheMindExpansionNetwork/M1NDB0T-0M3G4-23B-Mistral-Small-2504": {
+   "arm": "unresolvable_tail",
+   "verdict": "archived",
+   "last_ok": "20250326195315"
+  },
+  "t2ance/CodeRM-SFT-Haiku500-4B": {
+   "arm": "unresolvable_tail",
+   "verdict": "absent",
+   "last_ok": null
+  },
+  "MinaMila/gemma_unlearned_unbalance_gender_1e-7_1.0_0.25_0.5_epoch2": {
+   "arm": "unresolvable_tail",
+   "verdict": "absent",
+   "last_ok": null
+  },
+  "OmnicromsBrain/Eros_Scribe-10.7b": {
+   "arm": "unresolvable_tail",
+   "verdict": "absent",
+   "last_ok": null
+  },
+  "allknowingroger/Experimentmultiverse-7B-slerp": {
+   "arm": "unresolvable_tail",
+   "verdict": "absent",
+   "last_ok": null
+  },
+  "Magpie-Align/Llama-3-8B-Instruct-UltraDPO3": {
+   "arm": "unresolvable_tail",
+   "verdict": "absent",
+   "last_ok": null
+  },
+  "mlfoundations-dev/stackexchange_photo": {
+   "arm": "unresolvable_tail",
+   "verdict": "absent",
+   "last_ok": null
+  },
+  "kromvault/L3-Himerus-Basis.C-13B": {
+   "arm": "unresolvable_tail",
+   "verdict": "archived",
+   "last_ok": "20240810060705"
+  },
+  "open-neo/Kyro-n1.1-3B": {
+   "arm": "unresolvable_tail",
+   "verdict": "absent",
+   "last_ok": null
+  },
+  "yongchao98/Dpsk-7B-RCI-SFT": {
+   "arm": "unresolvable_tail",
+   "verdict": "absent",
+   "last_ok": null
+  },
+  "huihui-ai/s1-32B-abliterated": {
+   "arm": "unresolvable_tail",
+   "verdict": "archived",
+   "last_ok": "20250818161054"
+  },
+  "DiscoResearch/Llama3-DiscoLeo-Instruct-8B-32k-v0.1b": {
+   "arm": "unresolvable_tail",
+   "verdict": "error",
+   "last_ok": "URLError"
+  },
+  "CultriX/NeMoTrix-v2": {
+   "arm": "unresolvable_tail",
+   "verdict": "absent",
+   "last_ok": null
+  },
+  "beyoru/MCQ-o64": {
+   "arm": "unresolvable_tail",
+   "verdict": "error",
+   "last_ok": "URLError"
+  },
+  "DavidAU/Llama-3.2-9B-Uncensored-Brainstorm-Alpha": {
+   "arm": "unresolvable_tail",
+   "verdict": "error",
+   "last_ok": "URLError"
+  },
+  "arcars/reactor-mk1-I1": {
+   "arm": "unresolvable_tail",
+   "verdict": "error",
+   "last_ok": "URLError"
+  },
+  "momergul/babylm-student-gpt2-0": {
+   "arm": "unresolvable_tail",
+   "verdict": "archived",
+   "last_ok": "20250120100918"
+  },
+  "taharmasmaliyev07/Mirza-Qwen3-4B-Editor-E3-BF16": {
+   "arm": "unresolvable_tail",
+   "verdict": "error",
+   "last_ok": "URLError"
+  },
+  "Alsebay/HyouKan-3x7B": {
+   "arm": "unresolvable_tail",
+   "verdict": "absent",
+   "last_ok": null
+  },
+  "Inevitablevalor/MindCube-Qwen2.5VL-base-sft": {
+   "arm": "unresolvable_tail",
+   "verdict": "absent",
+   "last_ok": null
+  },
+  "medcoterie/medical-qa-anatomy-v5": {
+   "arm": "unresolvable_tail",
+   "verdict": "absent",
+   "last_ok": null
+  },
+  "MRAIRR/hubsalmon_tra": {
+   "arm": "unresolvable_tail",
+   "verdict": "error",
+   "last_ok": "URLError"
+  },
+  "alibidaran/Therapist_AI": {
+   "arm": "unresolvable_tail",
+   "verdict": "error",
+   "last_ok": "URLError"
+  },
+  "zypchn/MedQwen3-8B-SFT-v2": {
+   "arm": "unresolvable_tail",
+   "verdict": "absent",
+   "last_ok": null
+  },
+  "jpacifico/Chocolatine-DPO-7B-v0.26": {
+   "arm": "unresolvable_tail",
+   "verdict": "absent",
+   "last_ok": null
+  },
+  "mosaicml/mpt-7b-storywriter": {
+   "arm": "unresolvable_tail",
+   "verdict": "archived",
+   "last_ok": "20251130193414"
+  },
+  "Deltaloss/NieR-Automata-Chatbot-int4-V1-1-0": {
+   "arm": "unresolvable_tail",
+   "verdict": "absent",
+   "last_ok": null
+  },
+  "THUDM/GLM-4.7-Flash": {
+   "arm": "unresolvable_tail",
+   "verdict": "absent",
+   "last_ok": null
+  },
+  "hotmailuser/FalconSlerp5-7B": {
+   "arm": "unresolvable_tail",
+   "verdict": "absent",
+   "last_ok": null
+  },
+  "Alsebay/Nutopia-7B": {
+   "arm": "unresolvable_tail",
+   "verdict": "absent",
+   "last_ok": null
+  },
+  "Ammartatox/sentientscribe": {
+   "arm": "unresolvable_tail",
+   "verdict": "absent",
+   "last_ok": null
+  },
+  "Qwen/Qwen3.6-27B-MTP": {
+   "arm": "unresolvable_tail",
+   "verdict": "absent",
+   "last_ok": null
+  },
+  "DavidAU/Qwen3-RA-TNG-1809-6B": {
+   "arm": "unresolvable_tail",
+   "verdict": "absent",
+   "last_ok": null
+  },
+  "Qwen/Qwen2.5-VL": {
+   "arm": "unresolvable_tail",
+   "verdict": "absent",
+   "last_ok": null
+  },
+  "Shengkun/DarwinLM-4.6B-Llama3.1-8B-Pruned-Masked": {
+   "arm": "unresolvable_tail",
+   "verdict": "absent",
+   "last_ok": null
+  },
+  "jan-hq/Qwen3-14B-v0.2-deepresearch-no-think-300-step": {
+   "arm": "unresolvable_tail",
+   "verdict": "absent",
+   "last_ok": null
+  },
+  "SNUH-HARI/DeepSeek-llama3.1-HARI-8B": {
+   "arm": "unresolvable_tail",
+   "verdict": "absent",
+   "last_ok": null
+  },
+  "Triangle104/RomboHermes3-R1-Llama3.2-3b": {
+   "arm": "unresolvable_tail",
+   "verdict": "error",
+   "last_ok": "URLError"
+  },
+  "enosislabs/aether-0.8b-cyber": {
+   "arm": "unresolvable_tail",
+   "verdict": "error",
+   "last_ok": "URLError"
+  },
+  "DavidAU/L3.1-DeepHermes-8b-1million": {
+   "arm": "unresolvable_tail",
+   "verdict": "error",
+   "last_ok": "URLError"
+  },
+  "AmberYifan/Mistral-7B-v0.1-sft-SPIN-Mistral-8x7B-Instruct-v0.1-rm": {
+   "arm": "unresolvable_tail",
+   "verdict": "absent",
+   "last_ok": null
+  },
+  "straikerinc/Llama-3.2-3B-Instruct-argus-v2": {
+   "arm": "unresolvable_tail",
+   "verdict": "absent",
+   "last_ok": null
+  },
+  "jukofyork/DeepSeek-V3-0324-CODER-DRAFT-0.6B-v1.1": {
+   "arm": "unresolvable_tail",
+   "verdict": "absent",
+   "last_ok": null
+  },
+  "Qwen/Qwen3-VL-32B": {
+   "arm": "unresolvable_tail",
+   "verdict": "absent",
+   "last_ok": null
+  },
+  "think-a-tron/raman-01-1.7B-sft": {
+   "arm": "unresolvable_tail",
+   "verdict": "archived",
+   "last_ok": "20250611001155"
+  },
+  "MinaMila/gemma_unlearned_unbalance_gender_1e-7_1.0_0.75_0.75_epoch1": {
+   "arm": "unresolvable_tail",
+   "verdict": "absent",
+   "last_ok": null
+  },
+  "DavidAU/Qwen2.5-4x7B-Quad-Coder-Instruct-30B": {
+   "arm": "unresolvable_tail",
+   "verdict": "error",
+   "last_ok": "URLError"
+  },
+  "KnutJaegersberg/Llama3-Deita-8b": {
+   "arm": "unresolvable_tail",
+   "verdict": "error",
+   "last_ok": "URLError"
+  },
+  "DavidAU/D_AU-Multi-Verse-RP-Yarn-Mistral-7b-128k-DPO": {
+   "arm": "unresolvable_tail",
+   "verdict": "error",
+   "last_ok": "URLError"
+  },
+  "NetEase/Polyphonic-TrOMR": {
+   "arm": "unresolvable_tail",
+   "verdict": "absent",
+   "last_ok": null
+  },
+  "refine-ai/Power-WizardLM-2-13b": {
+   "arm": "unresolvable_tail",
+   "verdict": "error",
+   "last_ok": "URLError"
+  },
+  "zachaman/phi3-finedragon1-merged": {
+   "arm": "unresolvable_tail",
+   "verdict": "absent",
+   "last_ok": null
+  },
+  "MrRobotoAI/Freyja-v4.95-New-writer-7b-NON-FICTION": {
+   "arm": "unresolvable_tail",
+   "verdict": "absent",
+   "last_ok": null
+  },
+  "InfiniAILab/S1.1-100-7B": {
+   "arm": "unresolvable_tail",
+   "verdict": "absent",
+   "last_ok": null
+  },
+  "ResplendentAI/Asherah_Multimodal_7B": {
+   "arm": "unresolvable_tail",
+   "verdict": "absent",
+   "last_ok": null
+  },
+  "DavidAU/Qwen3-Instruct-F16-6B-Brainstorm20x-128k-ctx": {
+   "arm": "unresolvable_tail",
+   "verdict": "archived",
+   "last_ok": "20250916015853"
+  },
+  "lurf21/Qwen2.5-Coder-7B-NES-full": {
+   "arm": "unresolvable_tail",
+   "verdict": "absent",
+   "last_ok": null
+  },
+  "quanliang/X1-Qwen3vl-LoRA": {
+   "arm": "unresolvable_tail",
+   "verdict": "absent",
+   "last_ok": null
+  },
+  "cemig-ceia/guara-29k": {
+   "arm": "unresolvable_tail",
+   "verdict": "absent",
+   "last_ok": null
+  },
+  "Onkarn/POC_MultiLng-V5": {
+   "arm": "unresolvable_tail",
+   "verdict": "absent",
+   "last_ok": null
+  },
+  "Zaynoid/Qwen2.5-VL-7B-V1": {
+   "arm": "unresolvable_tail",
+   "verdict": "archived",
+   "last_ok": "20251229220452"
+  },
+  "MrRobotoAI/RP-Naughty-v1.0c-8b": {
+   "arm": "unresolvable_tail",
+   "verdict": "absent",
+   "last_ok": null
+  },
+  "indicinaaa/Qwen3-finNER-8B-fp16": {
+   "arm": "unresolvable_tail",
+   "verdict": "absent",
+   "last_ok": null
+  },
+  "mosaicml/mpt-7b-chat": {
+   "arm": "unresolvable_tail",
+   "verdict": "error",
+   "last_ok": "URLError"
+  },
+  "Darkhn-Graveyard/Story-Abliterated-Base-V1-Llama-3.3-70B": {
+   "arm": "unresolvable_tail",
+   "verdict": "absent",
+   "last_ok": null
+  },
+  "qingy2024/Fusion2-14B-Instruct": {
+   "arm": "unresolvable_tail",
+   "verdict": "archived",
+   "last_ok": "20250628224119"
+  },
+  "zenlm/zen-nano-4b-instruct": {
+   "arm": "unresolvable_tail",
+   "verdict": "absent",
+   "last_ok": null
+  },
+  "CultriX/ACultriX-7B": {
+   "arm": "unresolvable_tail",
+   "verdict": "error",
+   "last_ok": "URLError"
+  },
+  "Daemontatox/ImmyV2.7": {
+   "arm": "unresolvable_tail",
+   "verdict": "absent",
+   "last_ok": null
+  },
+  "hai2131/cpt-sailor2-1B": {
+   "arm": "unresolvable_tail",
+   "verdict": "absent",
+   "last_ok": null
+  },
+  "DavidAU/D_AU-Tiefighter-Giraffe-13B-32k-slerp": {
+   "arm": "unresolvable_tail",
+   "verdict": "absent",
+   "last_ok": null
+  },
+  "MC7ever/MiniCPM5-1B-Agent-abliterated": {
+   "arm": "unresolvable_tail",
+   "verdict": "error",
+   "last_ok": "URLError"
+  },
+  "Assaoka/Tucano2-qwen-0.5B-Brighter": {
+   "arm": "unresolvable_tail",
+   "verdict": "error",
+   "last_ok": "URLError"
+  },
+  "DavidLanz/Llama2-tw-13B-v2.0-chat": {
+   "arm": "unresolvable_tail",
+   "verdict": "error",
+   "last_ok": "URLError"
+  },
+  "DavidAU/LFM2.5-1.2B-Polaris-Alpha-Thinking-DISTILL": {
+   "arm": "unresolvable_tail",
+   "verdict": "archived",
+   "last_ok": "20260330200007"
+  },
+  "themex1380/Aya-Expanse-8B-Storywriter-Exp-5": {
+   "arm": "unresolvable_tail",
+   "verdict": "archived",
+   "last_ok": "20250524031416"
+  },
+  "AmberYifan/Qwen3-1.7B-Polaris-MARL-mysw-relative": {
+   "arm": "unresolvable_tail",
+   "verdict": "error",
+   "last_ok": "URLError"
+  },
+  "huihui-ai/Llama-3.3-70B-Instruct-abliterated-finetuned": {
+   "arm": "unresolvable_tail",
+   "verdict": "error",
+   "last_ok": "URLError"
+  },
+  "czlonkowski/sundae-v4-instruct": {
+   "arm": "unresolvable_tail",
+   "verdict": "error",
+   "last_ok": "URLError"
+  },
+  "mlfoundations-dev/openthoughts_plus_glaive_reasoning_100k": {
+   "arm": "unresolvable_tail",
+   "verdict": "absent",
+   "last_ok": null
+  },
+  "avemio-digital/GRAG-BGE-M3-Pairs-Hessian-AI": {
+   "arm": "unresolvable_tail",
+   "verdict": "absent",
+   "last_ok": null
+  },
+  "allknowingroger/GemmaSlerp5-10B": {
+   "arm": "unresolvable_tail",
+   "verdict": "archived",
+   "last_ok": "20250415131503"
+  },
+  "shahink/arvox-turn-1.7B": {
+   "arm": "unresolvable_tail",
+   "verdict": "absent",
+   "last_ok": null
+  },
+  "Darkknight6742/CeleMo-Instruct-128k": {
+   "arm": "unresolvable_tail",
+   "verdict": "absent",
+   "last_ok": null
+  },
+  "ThanhTranVisma/Llama-3.1-8B-blueVi-v02": {
+   "arm": "unresolvable_tail",
+   "verdict": "absent",
+   "last_ok": null
+  },
+  "SecGPT/SecGPT-1.5B": {
+   "arm": "unresolvable_tail",
+   "verdict": "absent",
+   "last_ok": null
+  },
+  "surya-narayanan/physics_non_masked": {
+   "arm": "unresolvable_tail",
+   "verdict": "archived",
+   "last_ok": "20250605014237"
+  },
+  "ChickenMcSwag/opensearch-query-generator-32b": {
+   "arm": "unresolvable_tail",
+   "verdict": "absent",
+   "last_ok": null
+  },
+  "google/flat-ul2": {
+   "arm": "unresolvable_tail",
+   "verdict": "absent",
+   "last_ok": null
+  },
+  "cgato/TheSalt-RP-L3-8b-DPO-v0.3.2-e0.4.2": {
+   "arm": "unresolvable_tail",
+   "verdict": "absent",
+   "last_ok": null
+  },
+  "lufercho/ArxBert-MLM": {
+   "arm": "unresolvable_tail",
+   "verdict": "absent",
+   "last_ok": null
+  },
+  "allknowingroger/DeepthoughtSlerp1-8B": {
+   "arm": "unresolvable_tail",
+   "verdict": "absent",
+   "last_ok": null
+  },
+  "DavidAU/Qwen3-33B-A3B-Stranger-Thoughts-IPONDER": {
+   "arm": "unresolvable_tail",
+   "verdict": "archived",
+   "last_ok": "20251116115623"
+  },
+  "ftamas/Capt-Eris-420-Dark-Science-12B": {
+   "arm": "unresolvable_tail",
+   "verdict": "absent",
+   "last_ok": null
+  },
+  "joseph-ai/Aris-363M": {
+   "arm": "unresolvable_tail",
+   "verdict": "absent",
+   "last_ok": null
+  },
+  "MrRobotoAI/Loki-v2.75a-8b-EROTICA-1024k": {
+   "arm": "unresolvable_tail",
+   "verdict": "absent",
+   "last_ok": null
+  },
+  "Tuwhy/Qwen3-VL-8B-SCPO": {
+   "arm": "unresolvable_tail",
+   "verdict": "archived",
+   "last_ok": "20251203022312"
+  },
+  "linglongOCR-group/DocExpert-1.2B": {
+   "arm": "unresolvable_tail",
+   "verdict": "error",
+   "last_ok": "URLError"
+  },
+  "p-e-w/Qwen3-4B-Instruct-2507-heretic-v3-quantized-processing": {
+   "arm": "unresolvable_tail",
+   "verdict": "absent",
+   "last_ok": null
+  },
+  "LinjieMu/PathVLM-v1": {
+   "arm": "unresolvable_tail",
+   "verdict": "absent",
+   "last_ok": null
+  },
+  "EganAI/gemma-4-31B-Claude-4.6-Opus-Reasoning-Distilled": {
+   "arm": "unresolvable_tail",
+   "verdict": "error",
+   "last_ok": "URLError"
+  },
+  "ftamas/Wayfarer_Eris_Noctis-Science-Magnolia-12B": {
+   "arm": "unresolvable_tail",
+   "verdict": "archived",
+   "last_ok": "20250208233406"
+  },
+  "monology/mixtral-expert5": {
+   "arm": "unresolvable_tail",
+   "verdict": "error",
+   "last_ok": "URLError"
+  },
+  "hamzah0asadullah/TinyRP-0.8B": {
+   "arm": "unresolvable_tail",
+   "verdict": "error",
+   "last_ok": "URLError"
+  },
+  "Panchovix/airoboros-33b-gpt4-1.4-SuperHOT-8k": {
+   "arm": "unresolvable_tail",
+   "verdict": "archived",
+   "last_ok": "20250702190359"
+  },
+  "Daemontatox/PathfinderAI": {
+   "arm": "unresolvable_tail",
+   "verdict": "archived",
+   "last_ok": "20241225225650"
+  },
+  "Na0s/Qwen1.5-MoE-A2.7B-20-experts-SFT-trained": {
+   "arm": "unresolvable_tail",
+   "verdict": "absent",
+   "last_ok": null
+  },
+  "TuKoResearch/WavCochCausalV8192-vocoder": {
+   "arm": "unresolvable_tail",
+   "verdict": "error",
+   "last_ok": "URLError"
+  },
+  "huihui-ai/Llama-3.1-Tulu-3-8B-abliterated": {
+   "arm": "unresolvable_tail",
+   "verdict": "archived",
+   "last_ok": "20251102103422"
+  },
+  "rityak/MS-Abliteron-22B": {
+   "arm": "unresolvable_tail",
+   "verdict": "absent",
+   "last_ok": null
+  },
+  "jukofyork/creative-writer-v0.2-delta-35b": {
+   "arm": "unresolvable_tail",
+   "verdict": "absent",
+   "last_ok": null
+  },
+  "abcorrea/p1-v1-t2": {
+   "arm": "unresolvable_tail",
+   "verdict": "absent",
+   "last_ok": null
+  },
+  "NurtureAI/Meta-Llama-3-70B-Instruct-64k": {
+   "arm": "unresolvable_tail",
+   "verdict": "error",
+   "last_ok": "URLError"
+  },
+  "huihui-ai/Falcon3-3B-Instruct-abliterated": {
+   "arm": "unresolvable_tail",
+   "verdict": "error",
+   "last_ok": "URLError"
+  },
+  "Qwen/Qwen3.5-VL-4B-Instruct": {
+   "arm": "unresolvable_tail",
+   "verdict": "error",
+   "last_ok": "URLError"
+  },
+  "NESPED-GEN/CodeS-3B-schemaLinking-min": {
+   "arm": "unresolvable_tail",
+   "verdict": "absent",
+   "last_ok": null
+  },
+  "DavidAU/Qwen2.5-Microsoft-NextCoder-Brainstorm20x-20B": {
+   "arm": "unresolvable_tail",
+   "verdict": "archived",
+   "last_ok": "20251008155026"
+  },
+  "Neelectric/OLMo-2-1124-7B-Instruct_GRPOv00.10": {
+   "arm": "unresolvable_tail",
+   "verdict": "archived",
+   "last_ok": "20250822165246"
+  },
+  "mwalol/loutish-dalmatian": {
+   "arm": "unresolvable_tail",
+   "verdict": "absent",
+   "last_ok": null
+  },
+  "Deepnoid/deep-solar-Rev-v2.0.4": {
+   "arm": "unresolvable_tail",
+   "verdict": "absent",
+   "last_ok": null
+  },
+  "Triangle104/DS-R1-Distill-Q2.5-7B-RP": {
+   "arm": "unresolvable_tail",
+   "verdict": "archived",
+   "last_ok": "20251219212547"
+  },
+  "MrRobotoAI/Llama-3-8B-Uncensored-0.3b": {
+   "arm": "unresolvable_tail",
+   "verdict": "absent",
+   "last_ok": null
+  },
+  "LeroyDyer/SpydazWeb_AI_HumanAI_011_INSTRUCT_MT": {
+   "arm": "unresolvable_tail",
+   "verdict": "absent",
+   "last_ok": null
+  },
+  "LeroyDyer/SpydazWeb_AI_HumanAGI_004": {
+   "arm": "unresolvable_tail",
+   "verdict": "error",
+   "last_ok": "URLError"
+  },
+  "arianraje/mimo-7b-gdn-hybrid-stage2b-kd": {
+   "arm": "unresolvable_tail",
+   "verdict": "absent",
+   "last_ok": null
+  },
+  "CultriX/Qwen2.5-14B-BrocaV8": {
+   "arm": "unresolvable_tail",
+   "verdict": "absent",
+   "last_ok": null
+  },
+  "johnsnowlabs/PhigRange-2.7B-slerp": {
+   "arm": "unresolvable_tail",
+   "verdict": "error",
+   "last_ok": "URLError"
+  },
+  "AmberYifan/Qwen2-7B-sft-dpo-10k": {
+   "arm": "unresolvable_tail",
+   "verdict": "absent",
+   "last_ok": null
+  },
+  "yeontaek/llama-2-70B-ensemble-v5": {
+   "arm": "unresolvable_tail",
+   "verdict": "error",
+   "last_ok": "URLError"
+  },
+  "Nitral-Archive/Irix_MemecapSlerp-12B": {
+   "arm": "unresolvable_tail",
+   "verdict": "archived",
+   "last_ok": "20250616104125"
+  },
+  "Zaynoid/Qwen3.5-4b-EBOS-GRPO-v1": {
+   "arm": "unresolvable_tail",
+   "verdict": "error",
+   "last_ok": "URLError"
+  },
+  "pltops/gemma-3-12b-it-banglaprotha-v1": {
+   "arm": "unresolvable_tail",
+   "verdict": "absent",
+   "last_ok": null
+  },
+  "ZERO-POINT-AI/MR_MARTIN_31b_V1.0_Gemma-4-base-ftp": {
+   "arm": "unresolvable_tail",
+   "verdict": "absent",
+   "last_ok": null
+  },
+  "goldfish-models/dan_latn_10mb": {
+   "arm": "resolving_head",
+   "verdict": "absent",
+   "last_ok": null
+  },
+  "flammenai/Mahou-1.2-llama3-8B": {
+   "arm": "resolving_head",
+   "verdict": "archived",
+   "last_ok": "20260309222022"
+  },
+  "Novaciano/EMO_SEX_V2-3.2-1B": {
+   "arm": "resolving_head",
+   "verdict": "archived",
+   "last_ok": "20250826114247"
+  },
+  "unsloth/qwen2.5-7b-unsloth-bnb-4bit": {
+   "arm": "resolving_head",
+   "verdict": "archived",
+   "last_ok": "20250507085028"
+  },
+  "cognitivecomputations/Dolphin3.0-Mistral-24B": {
+   "arm": "resolving_head",
+   "verdict": "archived",
+   "last_ok": "20250701184818"
+  },
+  "maldv/Qwentile2.5-32B-Instruct": {
+   "arm": "resolving_head",
+   "verdict": "error",
+   "last_ok": "URLError"
+  },
+  "virtuous7373/Gemma-4-Harmonia-31B": {
+   "arm": "resolving_head",
+   "verdict": "archived",
+   "last_ok": "20260601205102"
+  },
+  "sophosympatheia/Magistry-24B-v1.0": {
+   "arm": "resolving_head",
+   "verdict": "archived",
+   "last_ok": "20260803000839"
+  },
+  "TheDrummer/Anubis-70B-v1": {
+   "arm": "resolving_head",
+   "verdict": "archived",
+   "last_ok": "20260507112220"
+  },
+  "cognitivecomputations/Dolphin-Mistral-24B-Venice-Edition": {
+   "arm": "resolving_head",
+   "verdict": "archived",
+   "last_ok": "20250711170548"
+  },
+  "kromeurus/L3.1-Aglow-Vulca-v0.1-8B": {
+   "arm": "resolving_head",
+   "verdict": "archived",
+   "last_ok": "20250403232336"
+  },
+  "DreadPoor/Aspire-8B-model_stock": {
+   "arm": "resolving_head",
+   "verdict": "archived",
+   "last_ok": "20250708061910"
+  },
+  "SpaceTimee/Suri-Qwen-3.1-4B-Uncensored-Preview": {
+   "arm": "resolving_head",
+   "verdict": "absent",
+   "last_ok": null
+  },
+  "MRockatansky/Cogidonia-v2-24B": {
+   "arm": "resolving_head",
+   "verdict": "error",
+   "last_ok": "URLError"
+  },
+  "KoboldAI/Mistral-7B-Erebus-v3": {
+   "arm": "resolving_head",
+   "verdict": "archived",
+   "last_ok": "20251223004659"
+  },
+  "NaniDAO/Llama-3.3-70B-Instruct-ablated": {
+   "arm": "resolving_head",
+   "verdict": "archived",
+   "last_ok": "20260308035829"
+  },
+  "unsloth/llama-3.2-3b-instruct-bnb-4bit": {
+   "arm": "resolving_head",
+   "verdict": "archived",
+   "last_ok": "20260807123738"
+  },
+  "MuXodious/gemma-4-E4B-it-SOMPOA-heresy": {
+   "arm": "resolving_head",
+   "verdict": "archived",
+   "last_ok": "20260708121751"
+  },
+  "SupraLabs/Supra-1.5-50M-Base-exp": {
+   "arm": "resolving_head",
+   "verdict": "error",
+   "last_ok": "URLError"
+  },
+  "DoppelReflEx/L3-8B-R1-WolfCore": {
+   "arm": "resolving_head",
+   "verdict": "error",
+   "last_ok": "URLError"
+  },
+  "allura-org/Bigger-Body-8b": {
+   "arm": "resolving_head",
+   "verdict": "error",
+   "last_ok": "URLError"
+  },
+  "coder3101/gemma-4-26B-A4B-it-qat-q4_0-unquantized-heretic": {
+   "arm": "resolving_head",
+   "verdict": "archived",
+   "last_ok": "20260810110953"
+  },
+  "HelpingAI/HelpingAI2.5-10B": {
+   "arm": "resolving_head",
+   "verdict": "archived",
+   "last_ok": "20250930201123"
+  },
+  "samuelcardillo/Carnice-Qwen3.6-MoE-35B-A3B": {
+   "arm": "resolving_head",
+   "verdict": "archived",
+   "last_ok": "20260603033204"
+  },
+  "jeiku/Alpaca_128_StableLM": {
+   "arm": "resolving_head",
+   "verdict": "archived",
+   "last_ok": "20241222135147"
+  },
+  "goldfish-models/nld_latn_10mb": {
+   "arm": "resolving_head",
+   "verdict": "absent",
+   "last_ok": null
+  },
+  "BeaverAI/Artemis-31B-v1h-GGUF": {
+   "arm": "resolving_head",
+   "verdict": "archived",
+   "last_ok": "20260805030250"
+  },
+  "arcee-ai/Arcee-SuperNova-v1": {
+   "arm": "resolving_head",
+   "verdict": "archived",
+   "last_ok": "20251002152918"
+  },
+  "Naphula/GhostFace-24B-v1": {
+   "arm": "resolving_head",
+   "verdict": "archived",
+   "last_ok": "20260723052854"
+  },
+  "Aimin12/Qwen2.5-Coder-3B-Instruct-Distill-Qwen3-Coder-Next-abliterated": {
+   "arm": "resolving_head",
+   "verdict": "absent",
+   "last_ok": null
+  },
+  "CrucibleLab/L3.3-70B-Loki-V2.0": {
+   "arm": "resolving_head",
+   "verdict": "archived",
+   "last_ok": "20260401053628"
+  },
+  "goldfish-models/hin_deva_100mb": {
+   "arm": "resolving_head",
+   "verdict": "absent",
+   "last_ok": null
+  },
+  "yasserrmd/MedScholar-1.5B": {
+   "arm": "resolving_head",
+   "verdict": "archived",
+   "last_ok": "20250801041509"
+  },
+  "bunnycore/Phi-4-Model-Stock-v4": {
+   "arm": "resolving_head",
+   "verdict": "error",
+   "last_ok": "URLError"
+  },
+  "CodeAtCMU/Llama-3.2-1B-GenerativePerturbations_full_sft_code_data_120K_imaginary": {
+   "arm": "resolving_head",
+   "verdict": "absent",
+   "last_ok": null
+  },
+  "THUDM/glm-4-9b-chat": {
+   "arm": "resolving_head",
+   "verdict": "archived",
+   "last_ok": "20250727012816"
+  },
+  "bunnycore/HyperLlama-3.1-8B": {
+   "arm": "resolving_head",
+   "verdict": "error",
+   "last_ok": "URLError"
+  },
+  "goldfish-models/dan_latn_100mb": {
+   "arm": "resolving_head",
+   "verdict": "absent",
+   "last_ok": null
+  },
+  "nbeerbower/bophades-mistral-truthy-DPO-7B": {
+   "arm": "resolving_head",
+   "verdict": "error",
+   "last_ok": "URLError"
+  },
+  "Qwen/Qwen3-4b-Instruct-2507": {
+   "arm": "resolving_head",
+   "verdict": "archived",
+   "last_ok": "20260722163226"
+  },
+  "mlabonne/gemma-3-12b-it-qat-abliterated": {
+   "arm": "resolving_head",
+   "verdict": "archived",
+   "last_ok": "20260529001021"
+  },
+  "OpenBuddy/openbuddy-qwen1.5-32b-v21.1-32k": {
+   "arm": "resolving_head",
+   "verdict": "archived",
+   "last_ok": "20250523154633"
+  },
+  "Goekdeniz-Guelmez/Qwen3-4B-Instruct-2507-gabliterated": {
+   "arm": "resolving_head",
+   "verdict": "archived",
+   "last_ok": "20260630233423"
+  },
+  "atenareply/gemma-4-12b-asterion": {
+   "arm": "resolving_head",
+   "verdict": "absent",
+   "last_ok": null
+  },
+  "udkai/Turdus": {
+   "arm": "resolving_head",
+   "verdict": "archived",
+   "last_ok": "20251129184651"
+  },
+  "ChaoticNeutrals/Domain-Fusion-L3-8B": {
+   "arm": "resolving_head",
+   "verdict": "archived",
+   "last_ok": "20250521122722"
+  },
+  "FPHam/Karen_theEditor_13b_HF": {
+   "arm": "resolving_head",
+   "verdict": "archived",
+   "last_ok": "20250719112404"
+  },
+  "Vortex5/Shining-Seraph-12B": {
+   "arm": "resolving_head",
+   "verdict": "archived",
+   "last_ok": "20260312044411"
+  },
+  "alpindale/Mistral-7B-v0.2-hf": {
+   "arm": "resolving_head",
+   "verdict": "archived",
+   "last_ok": "20240330053126"
+  },
+  "inference-net/OSSAS-Qwen3-14B": {
+   "arm": "resolving_head",
+   "verdict": "error",
+   "last_ok": "timeout"
+  },
+  "Kukedlc/MyModelsMerge-7b": {
+   "arm": "resolving_head",
+   "verdict": "absent",
+   "last_ok": null
+  },
+  "yasserrmd/GLM4.7-Distill-LFM2.5-1.2B": {
+   "arm": "resolving_head",
+   "verdict": "archived",
+   "last_ok": "20260622054305"
+  },
+  "ChaoticNeutrals/Templar_v1_8B": {
+   "arm": "resolving_head",
+   "verdict": "error",
+   "last_ok": "timeout"
+  },
+  "Lambent/Fabled-Gemma4-31B-Adapter": {
+   "arm": "resolving_head",
+   "verdict": "archived",
+   "last_ok": "20260521082135"
+  },
+  "goldfish-models/nld_latn_100mb": {
+   "arm": "resolving_head",
+   "verdict": "absent",
+   "last_ok": null
+  },
+  "OwenArli/Llama-3-8B-ArliAI-Formax-v1.0": {
+   "arm": "resolving_head",
+   "verdict": "absent",
+   "last_ok": null
+  },
+  "gplsi/Aitana-7B-S-base": {
+   "arm": "resolving_head",
+   "verdict": "absent",
+   "last_ok": null
+  },
+  "sillykiwi/Nano_Imp_1B-heretic": {
+   "arm": "resolving_head",
+   "verdict": "absent",
+   "last_ok": null
+  },
+  "cognitivecomputations/samantha-mistral-7b": {
+   "arm": "resolving_head",
+   "verdict": "archived",
+   "last_ok": "20250507203213"
+  },
+  "unsloth/deepseek-r1-distill-qwen-1.5b-unsloth-bnb-4bit": {
+   "arm": "resolving_head",
+   "verdict": "archived",
+   "last_ok": "20260715163455"
+  },
+  "unsloth/qwen2.5-1.5b-instruct-unsloth-bnb-4bit": {
+   "arm": "resolving_head",
+   "verdict": "archived",
+   "last_ok": "20251203162622"
+  },
+  "sophosympatheia/Strawberrylemonade-L3-70B-v1.2": {
+   "arm": "resolving_head",
+   "verdict": "error",
+   "last_ok": "URLError"
+  },
+  "facebook/llm-compiler-13b-ftd": {
+   "arm": "resolving_head",
+   "verdict": "archived",
+   "last_ok": "20260324135819"
+  },
+  "prithivMLmods/Qwen3-VL-8B-Thinking-abliterated-v1": {
+   "arm": "resolving_head",
+   "verdict": "archived",
+   "last_ok": "20260220061425"
+  },
+  "jtatman/llama-3.2-1b-lewd-mental-occult": {
+   "arm": "resolving_head",
+   "verdict": "archived",
+   "last_ok": "20260422023910"
+  },
+  "louisgrc/Marengo_7B_SLERP": {
+   "arm": "resolving_head",
+   "verdict": "error",
+   "last_ok": "URLError"
+  },
+  "facebook/llm-compiler-7b": {
+   "arm": "resolving_head",
+   "verdict": "archived",
+   "last_ok": "20260414160526"
+  },
+  "google/gemma-3-12B-it": {
+   "arm": "resolving_head",
+   "verdict": "error",
+   "last_ok": "URLError"
+  },
+  "RLHFlow/LLaMA3-iterative-DPO-final": {
+   "arm": "resolving_head",
+   "verdict": "archived",
+   "last_ok": "20260201224243"
+  },
+  "Keynote-Technology/KAI-7B-Instruct-v0.1": {
+   "arm": "resolving_head",
+   "verdict": "archived",
+   "last_ok": "20251127084659"
+  },
+  "attn-signs/GPTR-8b-v1": {
+   "arm": "resolving_head",
+   "verdict": "archived",
+   "last_ok": "20250525154722"
+  },
+  "TheDrummer/Behemoth-X-123B-v2.1": {
+   "arm": "resolving_head",
+   "verdict": "error",
+   "last_ok": "URLError"
+  },
+  "EpistemeAI2/Fireball-Alpaca-Llama3.1-8B-Philos": {
+   "arm": "resolving_head",
+   "verdict": "archived",
+   "last_ok": "20260210030010"
+  },
+  "trohrbaugh/gemma-4-26B-A4B-it-heretic-ara": {
+   "arm": "resolving_head",
+   "verdict": "error",
+   "last_ok": "URLError"
+  },
+  "avemio/German-RAG-PHI-3.5-MINI-4B-MERGED-HESSIAN-AI": {
+   "arm": "resolving_head",
+   "verdict": "error",
+   "last_ok": "URLError"
+  },
+  "migtissera/Tess-3-Mistral-Nemo-12B": {
+   "arm": "resolving_head",
+   "verdict": "archived",
+   "last_ok": "20250918220713"
+  },
+  "malteos/hermeo-7b": {
+   "arm": "resolving_head",
+   "verdict": "archived",
+   "last_ok": "20251214084441"
+  },
+  "mergekit-community/Deepseek-R1-Distill-NSFW-RPv1": {
+   "arm": "resolving_head",
+   "verdict": "archived",
+   "last_ok": "20260403143013"
+  },
+  "TheDrummer/Tiger-Gemma-9B-v1": {
+   "arm": "resolving_head",
+   "verdict": "archived",
+   "last_ok": "20260403011118"
+  },
+  "EpistemeAI/VibeCoder-20b-0.02-Debugger": {
+   "arm": "resolving_head",
+   "verdict": "absent",
+   "last_ok": null
+  },
+  "Sao10K/14B-Qwen2.5-Freya-x1": {
+   "arm": "resolving_head",
+   "verdict": "archived",
+   "last_ok": "20260716044808"
+  },
+  "unsloth/llama-3.2-3b-instruct": {
+   "arm": "resolving_head",
+   "verdict": "archived",
+   "last_ok": "20260805161836"
+  },
+  "YanLabs/Llama-3.3-8B-Instruct-MPOA": {
+   "arm": "resolving_head",
+   "verdict": "archived",
+   "last_ok": "20260808030703"
+  },
+  "prithivMLmods/Gliese-CUA-Tool-Call-8B": {
+   "arm": "resolving_head",
+   "verdict": "archived",
+   "last_ok": "20260305002751"
+  },
+  "TroyDoesAI/Phi-3-Context-Obedient-RAG": {
+   "arm": "resolving_head",
+   "verdict": "archived",
+   "last_ok": "20250822214541"
+  },
+  "Retreatcost/Forgotten-directive-Neon-stock": {
+   "arm": "resolving_head",
+   "verdict": "archived",
+   "last_ok": "20260410030343"
+  },
+  "nbeerbower/Huihui-Qwen3.6-27B-abliterated-Athanorlite-ORPO": {
+   "arm": "resolving_head",
+   "verdict": "absent",
+   "last_ok": null
+  },
+  "Anannta/DeepSeek-R1-STEM-Coder-7B": {
+   "arm": "resolving_head",
+   "verdict": "absent",
+   "last_ok": null
+  },
+  "unsloth/qwen3-4b-instruct-2507-unsloth-bnb-4bit": {
+   "arm": "resolving_head",
+   "verdict": "archived",
+   "last_ok": "20260728052457"
+  },
+  "HuggingFaceH4/starchat2-15b-sft-v0.1": {
+   "arm": "resolving_head",
+   "verdict": "archived",
+   "last_ok": "20260608142154"
+  },
+  "rhaymison/phi-3-portuguese-tom-cat-4k-instruct": {
+   "arm": "resolving_head",
+   "verdict": "archived",
+   "last_ok": "20251215123257"
+  },
+  "Novaciano/NSFW-3.2-1B": {
+   "arm": "resolving_head",
+   "verdict": "archived",
+   "last_ok": "20260223180825"
+  },
+  "bunnycore/Phi-4-RR-Shoup": {
+   "arm": "resolving_head",
+   "verdict": "archived",
+   "last_ok": "20250530120157"
+  },
+  "CohereForAI/aya-23-35B": {
+   "arm": "resolving_head",
+   "verdict": "error",
+   "last_ok": "URLError"
+  },
+  "unsloth/mistral-nemo-instruct-2407-bnb-4bit": {
+   "arm": "resolving_head",
+   "verdict": "archived",
+   "last_ok": "20260516182134"
+  },
+  "bunnycore/HyperLexi-8B-breadcrumbs": {
+   "arm": "resolving_head",
+   "verdict": "error",
+   "last_ok": "URLError"
+  },
+  "LatitudeGames/Wayfarer-Large-70B-Llama-3.3": {
+   "arm": "resolving_head",
+   "verdict": "archived",
+   "last_ok": "20260714045237"
+  },
+  "goldfish-models/zho_hans_10mb": {
+   "arm": "resolving_head",
+   "verdict": "archived",
+   "last_ok": "20260213172749"
+  },
+  "xdrshjr/llama3.2_1b_uncensored_5000_8epoch_lora": {
+   "arm": "resolving_head",
+   "verdict": "error",
+   "last_ok": "URLError"
+  },
+  "miromind-ai/MiroThinker-v1.0-72B": {
+   "arm": "resolving_head",
+   "verdict": "archived",
+   "last_ok": "20260607083914"
+  },
+  "AetherResearch/Cerebrum-1.0-8x7b": {
+   "arm": "resolving_head",
+   "verdict": "archived",
+   "last_ok": "20241208061604"
+  },
+  "DavidAU/MN-Dark-Planet-TITAN-12B": {
+   "arm": "resolving_head",
+   "verdict": "archived",
+   "last_ok": "20251216131017"
+  },
+  "MuXodious/gemma-4-E2B-it-ARA-heresy": {
+   "arm": "resolving_head",
+   "verdict": "archived",
+   "last_ok": "20260427050412"
+  },
+  "Delta-Vector/Rei-12B": {
+   "arm": "resolving_head",
+   "verdict": "archived",
+   "last_ok": "20260720032100"
+  },
+  "google/gemma-4-12b-it-qat-q4_0-unquantized": {
+   "arm": "resolving_head",
+   "verdict": "archived",
+   "last_ok": "20260805221016"
+  },
+  "shadowml/BeagleSempra-7B": {
+   "arm": "resolving_head",
+   "verdict": "absent",
+   "last_ok": null
+  },
+  "Compumacy/Psych_Qwen_32B": {
+   "arm": "resolving_head",
+   "verdict": "error",
+   "last_ok": "URLError"
+  },
+  "aaditya/OpenBioLLM-Llama3-8B": {
+   "arm": "resolving_head",
+   "verdict": "archived",
+   "last_ok": "20240427130630"
+  },
+  "cgato/L3-TheSpice-8b-v0.8.3": {
+   "arm": "resolving_head",
+   "verdict": "archived",
+   "last_ok": "20250525175217"
+  },
+  "Phr00t/WAN2.2-14B-Rapid-AllInOne": {
+   "arm": "resolving_head",
+   "verdict": "error",
+   "last_ok": "URLError"
+  },
+  "romaingrx/red-teamer-mistral-nemo": {
+   "arm": "resolving_head",
+   "verdict": "archived",
+   "last_ok": "20260221093658"
+  },
+  "nicoboss/Qwen3-14B-Uncensored": {
+   "arm": "resolving_head",
+   "verdict": "archived",
+   "last_ok": "20260705021932"
+  },
+  "qingy2024/UwU-14B-Math-v0.2": {
+   "arm": "resolving_head",
+   "verdict": "archived",
+   "last_ok": "20251026004254"
+  },
+  "SpaceTimee/Suri-Qwen-3.5-4B-Uncensored-Preview": {
+   "arm": "resolving_head",
+   "verdict": "archived",
+   "last_ok": "20260705212255"
+  },
+  "MathGenie/MathCoder2-Llama-3-8B": {
+   "arm": "resolving_head",
+   "verdict": "archived",
+   "last_ok": "20241204134109"
+  },
+  "Laxhar/sdxl_noob": {
+   "arm": "resolving_head",
+   "verdict": "archived",
+   "last_ok": "20241113121341"
+  },
+  "BirdToast/Gemma-4-31B-glimmer-rp-v0.1": {
+   "arm": "resolving_head",
+   "verdict": "error",
+   "last_ok": "URLError"
+  },
+  "ModelSpace/GemmaX2-28-2B-Pretrain": {
+   "arm": "resolving_head",
+   "verdict": "archived",
+   "last_ok": "20260415231317"
+  },
+  "huizimao/gpt-oss-20b-uncensored-bf16": {
+   "arm": "resolving_head",
+   "verdict": "error",
+   "last_ok": "URLError"
+  },
+  "nightmedia/Qwen3.6-35B-A3B-Holo3-Qwopus-BF16": {
+   "arm": "resolving_head",
+   "verdict": "error",
+   "last_ok": "URLError"
+  },
+  "jondurbin/airoboros-l2-70b-2.1-creative": {
+   "arm": "resolving_head",
+   "verdict": "error",
+   "last_ok": "URLError"
+  },
+  "cjvt/GaMS-9B": {
+   "arm": "resolving_head",
+   "verdict": "archived",
+   "last_ok": "20250616104937"
+  },
+  "jeiku/Humiliation_StableLM": {
+   "arm": "resolving_head",
+   "verdict": "archived",
+   "last_ok": "20241222135244"
+  },
+  "maldv/badger-lambda-llama-3-8b": {
+   "arm": "resolving_head",
+   "verdict": "archived",
+   "last_ok": "20240922052629"
+  },
+  "ReadyArt/MS3.2-The-Omega-Directive-24B-Unslop-v2.1": {
+   "arm": "resolving_head",
+   "verdict": "error",
+   "last_ok": "URLError"
+  },
+  "alamios/Qwenstral-Small-3.1-0.5B": {
+   "arm": "resolving_head",
+   "verdict": "archived",
+   "last_ok": "20250521022550"
+  },
+  "unsloth/gemma-4-26b-a4b-it": {
+   "arm": "resolving_head",
+   "verdict": "archived",
+   "last_ok": "20260729092226"
+  },
+  "cognitivecomputations/dolphin-2.9.1-yi-1.5-9b": {
+   "arm": "resolving_head",
+   "verdict": "archived",
+   "last_ok": "20250612130236"
+  },
+  "goldfish-models/rus_cyrl_100mb": {
+   "arm": "resolving_head",
+   "verdict": "error",
+   "last_ok": "URLError"
+  },
+  "NovaSky-AI/Sky-T1-32B-Flash": {
+   "arm": "resolving_head",
+   "verdict": "archived",
+   "last_ok": "20251211054228"
+  },
+  "ehartford/Wizard-Vicuna-13B-Uncensored": {
+   "arm": "resolving_head",
+   "verdict": "archived",
+   "last_ok": "20231001103106"
+  },
+  "unsloth/qwen2.5-coder-14b-instruct-bnb-4bit": {
+   "arm": "resolving_head",
+   "verdict": "archived",
+   "last_ok": "20260318023202"
+  },
+  "OddTheGreat/Nomad_12B_V6": {
+   "arm": "resolving_head",
+   "verdict": "error",
+   "last_ok": "URLError"
+  },
+  "unsloth/qwen2.5-7b-instruct-bnb-4bit": {
+   "arm": "resolving_head",
+   "verdict": "archived",
+   "last_ok": "20260729044106"
+  },
+  "ZERO-POINT-INTELLIGENCE-LTD/MARTHA-9B-Qwen3.5-Omni": {
+   "arm": "resolving_head",
+   "verdict": "absent",
+   "last_ok": null
+  },
+  "DRXD1000/Phoenix-7B": {
+   "arm": "resolving_head",
+   "verdict": "error",
+   "last_ok": "URLError"
+  },
+  "HachiML/Mistral-7B-v0.3-m3-lora": {
+   "arm": "resolving_head",
+   "verdict": "absent",
+   "last_ok": null
+  },
+  "DavidAU/MN-GRAND-Gutenberg-Lyra4-Lyra-12B-MADNESS": {
+   "arm": "resolving_head",
+   "verdict": "error",
+   "last_ok": "URLError"
+  },
+  "JetBrains/CodeLlama-7B-KStack": {
+   "arm": "resolving_head",
+   "verdict": "archived",
+   "last_ok": "20260308044706"
+  },
+  "DarkArtsForge/Raven-8B-v1": {
+   "arm": "resolving_head",
+   "verdict": "archived",
+   "last_ok": "20260311141522"
+  },
+  "summerstars/SolaraV2-coder-0517": {
+   "arm": "resolving_head",
+   "verdict": "error",
+   "last_ok": "URLError"
+  },
+  "Aleteian/Sexpedition-MS3.2-24B": {
+   "arm": "resolving_head",
+   "verdict": "archived",
+   "last_ok": "20250916100248"
+  },
+  "jeiku/FloraBase": {
+   "arm": "resolving_head",
+   "verdict": "absent",
+   "last_ok": null
+  },
+  "knifeayumu/Cydonia-v4.1-MS3.2-Magnum-Diamond-24B": {
+   "arm": "resolving_head",
+   "verdict": "archived",
+   "last_ok": "20260218141559"
+  },
+  "XGenerationLab/XiYanSQL-QwenCoder-14B-2502": {
+   "arm": "resolving_head",
+   "verdict": "absent",
+   "last_ok": null
+  },
+  "zerofata/MS3.2-PaintedFantasy-v3-24B": {
+   "arm": "resolving_head",
+   "verdict": "archived",
+   "last_ok": "20260617052645"
+  },
+  "Joseph717171/Llama-3.1-SuperNova-8B-Lite_TIES_with_Base": {
+   "arm": "resolving_head",
+   "verdict": "archived",
+   "last_ok": "20260109233108"
+  },
+  "CrucibleLab/M3.2-24B-Loki-V1.3": {
+   "arm": "resolving_head",
+   "verdict": "archived",
+   "last_ok": "20260507090011"
+  },
+  "Delta-Vector/MS3.2-Austral-24B-KTO": {
+   "arm": "resolving_head",
+   "verdict": "archived",
+   "last_ok": "20260429021231"
+  },
+  "EldritchLabs/Cthulhu-8B-v1.4": {
+   "arm": "resolving_head",
+   "verdict": "archived",
+   "last_ok": "20260312023718"
+  },
+  "XueyingJia/pythia-1b-sft-SG-merge": {
+   "arm": "resolving_tail",
+   "verdict": "absent",
+   "last_ok": null
+  },
+  "hereticness/Heretic-Mimma-3-1b": {
+   "arm": "resolving_tail",
+   "verdict": "archived",
+   "last_ok": "20260103215101"
+  },
+  "Vortex5/NovaSage-24B": {
+   "arm": "resolving_tail",
+   "verdict": "archived",
+   "last_ok": "20260208142506"
+  },
+  "bdeepakreddy/creativity-slm": {
+   "arm": "resolving_tail",
+   "verdict": "absent",
+   "last_ok": null
+  },
+  "lyn22333/Policy-Qwen3-8B-R-Align-14B": {
+   "arm": "resolving_tail",
+   "verdict": "absent",
+   "last_ok": null
+  },
+  "hirundo-io/llama-3.3-70b-hallucinations-reduced": {
+   "arm": "resolving_tail",
+   "verdict": "absent",
+   "last_ok": null
+  },
+  "alexwirrell/Qwen2.5-7B-Instruct-jailbreak-EN": {
+   "arm": "resolving_tail",
+   "verdict": "absent",
+   "last_ok": null
+  },
+  "Alkamal01/oribai-14b-hausa-yoruba-v1": {
+   "arm": "resolving_tail",
+   "verdict": "absent",
+   "last_ok": null
+  },
+  "blascotobasco/Paladino-3B-Ministral": {
+   "arm": "resolving_tail",
+   "verdict": "error",
+   "last_ok": "URLError"
+  },
+  "janhq/supermario-v2": {
+   "arm": "resolving_tail",
+   "verdict": "absent",
+   "last_ok": null
+  },
+  "zelk12/MT3-BMMGMU-gemma-2-9B": {
+   "arm": "resolving_tail",
+   "verdict": "error",
+   "last_ok": "URLError"
+  },
+  "Magpie-Align/Llama-3-8B-ShareGPT-112K": {
+   "arm": "resolving_tail",
+   "verdict": "absent",
+   "last_ok": null
+  },
+  "MMAgent-RL/MMEE-3B": {
+   "arm": "resolving_tail",
+   "verdict": "error",
+   "last_ok": "URLError"
+  },
+  "nagohachi/tiny-lm-japanese-500m-sft-v1": {
+   "arm": "resolving_tail",
+   "verdict": "absent",
+   "last_ok": null
+  },
+  "automerger/Neuralsirkrishnaexperiment26Experiment24-7B": {
+   "arm": "resolving_tail",
+   "verdict": "error",
+   "last_ok": "URLError"
+  },
+  "deltanym/llama3.1-base-instruct-gradient-1": {
+   "arm": "resolving_tail",
+   "verdict": "archived",
+   "last_ok": "20260211151138"
+  },
+  "johnpaulbin/meme-titles": {
+   "arm": "resolving_tail",
+   "verdict": "error",
+   "last_ok": "URLError"
+  },
+  "opencsg/OpenCSG-Qwen2.5-7B-GUI": {
+   "arm": "resolving_tail",
+   "verdict": "error",
+   "last_ok": "URLError"
+  },
+  "LMIS-ORG/AgentFlow_Slime_Agentic_Qwen2.5_7B": {
+   "arm": "resolving_tail",
+   "verdict": "absent",
+   "last_ok": null
+  },
+  "Smuggling1710/An4-7Bv2.1": {
+   "arm": "resolving_tail",
+   "verdict": "error",
+   "last_ok": "URLError"
+  },
+  "psmathur/orca_mini_v3_70b": {
+   "arm": "resolving_tail",
+   "verdict": "absent",
+   "last_ok": null
+  },
+  "arcee-ai/Llama-3-Base-Instruct-Slerp": {
+   "arm": "resolving_tail",
+   "verdict": "absent",
+   "last_ok": null
+  },
+  "ermiaazarkhalili/Qwen3-8B-SFT-Claude-Opus-Reasoning-Unsloth": {
+   "arm": "resolving_tail",
+   "verdict": "absent",
+   "last_ok": null
+  },
+  "MaziyarPanahi/mistralopithecus-v1-dpo-7b-Mistral-7B-Instruct-v0.1": {
+   "arm": "resolving_tail",
+   "verdict": "absent",
+   "last_ok": null
+  },
+  "prithivMLmods/Lynx-TinySync-0.6B": {
+   "arm": "resolving_tail",
+   "verdict": "archived",
+   "last_ok": "20250527195834"
+  },
+  "maheshrawat18/Qwen3-8B-dpo-final-merged": {
+   "arm": "resolving_tail",
+   "verdict": "absent",
+   "last_ok": null
+  },
+  "AlSamCur123/Nemo-InstructContinuedFine": {
+   "arm": "resolving_tail",
+   "verdict": "absent",
+   "last_ok": null
+  },
+  "Kukedlc/Qwen2-1.5B-Spanish-1.0": {
+   "arm": "resolving_tail",
+   "verdict": "absent",
+   "last_ok": null
+  },
+  "trituenhantaoio/llm-vn-1-7b": {
+   "arm": "resolving_tail",
+   "verdict": "absent",
+   "last_ok": null
+  },
+  "allura-org/G2-9B-Sugarquill-v0": {
+   "arm": "resolving_tail",
+   "verdict": "archived",
+   "last_ok": "20250528171007"
+  },
+  "burak/Turkish-9b-merged": {
+   "arm": "resolving_tail",
+   "verdict": "absent",
+   "last_ok": null
+  },
+  "CerebrumTech/cere-llama-3-8b-tr": {
+   "arm": "resolving_tail",
+   "verdict": "archived",
+   "last_ok": "20260123044132"
+  },
+  "UmbrellaInc/Parasite.NE-Alpha-1B": {
+   "arm": "resolving_tail",
+   "verdict": "absent",
+   "last_ok": null
+  },
+  "bunnycore/Qwen2.5-3B-Model-Stock-v3.2": {
+   "arm": "resolving_tail",
+   "verdict": "absent",
+   "last_ok": null
+  },
+  "thu-coai/CharacterJudge": {
+   "arm": "resolving_tail",
+   "verdict": "error",
+   "last_ok": "URLError"
+  },
+  "LLM360/K2-V2": {
+   "arm": "resolving_tail",
+   "verdict": "archived",
+   "last_ok": "20260209003353"
+  },
+  "TareksGraveyard/Ethos-Alpha-LLaMa-70B": {
+   "arm": "resolving_tail",
+   "verdict": "archived",
+   "last_ok": "20260215181418"
+  },
+  "marcuscedricridia/Springer1.0-32B-Qwen2.5-Extra": {
+   "arm": "resolving_tail",
+   "verdict": "error",
+   "last_ok": "URLError"
+  },
+  "soumitsr/llama-v3p2-article-digestor": {
+   "arm": "resolving_tail",
+   "verdict": "absent",
+   "last_ok": null
+  },
+  "aifeifei798/QiMing-Holos-Plus-Qwen3-8B": {
+   "arm": "resolving_tail",
+   "verdict": "error",
+   "last_ok": "URLError"
+  },
+  "Sakalti/SJT-2B": {
+   "arm": "resolving_tail",
+   "verdict": "error",
+   "last_ok": "URLError"
+  },
+  "MaziyarPanahi/Dans-07YahooAnswers-7b-Mistral-7B-Instruct-v0.2-slerp": {
+   "arm": "resolving_tail",
+   "verdict": "absent",
+   "last_ok": null
+  },
+  "zhangchenxu/TinyV-Qwen3-1.7B-Think": {
+   "arm": "resolving_tail",
+   "verdict": "absent",
+   "last_ok": null
+  },
+  "MaziyarPanahi/M7Yamshadowexperiment28_Inex12Neural": {
+   "arm": "resolving_tail",
+   "verdict": "error",
+   "last_ok": "URLError"
+  },
+  "tvist1988/happynable-8b-rp-nsfw-ru-qwen-v0.1": {
+   "arm": "resolving_tail",
+   "verdict": "error",
+   "last_ok": "URLError"
+  },
+  "xinyu1205/recognize-anything-plus-model": {
+   "arm": "resolving_tail",
+   "verdict": "archived",
+   "last_ok": "20260131021618"
+  },
+  "adarksky/biden-gpt2": {
+   "arm": "resolving_tail",
+   "verdict": "error",
+   "last_ok": "URLError"
+  },
+  "OpenBuddy/openbuddy-llama3.2-3b-v23.1-131k": {
+   "arm": "resolving_tail",
+   "verdict": "archived",
+   "last_ok": "20250806062625"
+  },
+  "allura-org/Koto-22B-PT": {
+   "arm": "resolving_tail",
+   "verdict": "archived",
+   "last_ok": "20250910092512"
+  },
+  "WangResearchLab/Yarn-Llama-2-7b-128k": {
+   "arm": "resolving_tail",
+   "verdict": "absent",
+   "last_ok": null
+  },
+  "mrcuddle/NemoMix-Magcap-12B": {
+   "arm": "resolving_tail",
+   "verdict": "absent",
+   "last_ok": null
+  },
+  "neifuisan/Fimbulvetr-11B-v2-Neuro-sama": {
+   "arm": "resolving_tail",
+   "verdict": "archived",
+   "last_ok": "20241209073527"
+  },
+  "KenanKoiushov/Ken1.0-67B": {
+   "arm": "resolving_tail",
+   "verdict": "archived",
+   "last_ok": "20260226012056"
+  },
+  "appvoid/arco-reasoner": {
+   "arm": "resolving_tail",
+   "verdict": "absent",
+   "last_ok": null
+  },
+  "kiyoonyoo/ko-platypus-13b-control": {
+   "arm": "resolving_tail",
+   "verdict": "absent",
+   "last_ok": null
+  },
+  "zichao22/SI-FT-CL-7B-Python": {
+   "arm": "resolving_tail",
+   "verdict": "absent",
+   "last_ok": null
+  },
+  "fpadovani/ita-latn-100mb-ppt-shuff-dyck-100mb_seed3407": {
+   "arm": "resolving_tail",
+   "verdict": "absent",
+   "last_ok": null
+  },
+  "pladee42/Vicuna-7B-Email-DPO-Hybrid": {
+   "arm": "resolving_tail",
+   "verdict": "absent",
+   "last_ok": null
+  },
+  "zelk12/MT-Gen5-gemma-2-9B": {
+   "arm": "resolving_tail",
+   "verdict": "absent",
+   "last_ok": null
+  },
+  "automerger/Inex12Experiment28-7B": {
+   "arm": "resolving_tail",
+   "verdict": "absent",
+   "last_ok": null
+  },
+  "Konthee/Llama-3.1-8B-ThaiInstruct": {
+   "arm": "resolving_tail",
+   "verdict": "archived",
+   "last_ok": "20250714201541"
+  },
+  "elisaazureen/FoxAIChatbot_23092025": {
+   "arm": "resolving_tail",
+   "verdict": "absent",
+   "last_ok": null
+  },
+  "the-hir0/ILM-lean-prover": {
+   "arm": "resolving_tail",
+   "verdict": "absent",
+   "last_ok": null
+  },
+  "devJy/nekollama": {
+   "arm": "resolving_tail",
+   "verdict": "absent",
+   "last_ok": null
+  },
+  "Transluce/llama_8b_simulator": {
+   "arm": "resolving_tail",
+   "verdict": "absent",
+   "last_ok": null
+  },
+  "sauce1337/berrySauce-L2-13b": {
+   "arm": "resolving_tail",
+   "verdict": "error",
+   "last_ok": "URLError"
+  },
+  "DavidAU/Qwen3-4B-Thinking-2507-Thinking-2507-Gemini-2.5-Flash-Lite-Preview-Distill-Heretic-Abliterated": {
+   "arm": "resolving_tail",
+   "verdict": "archived",
+   "last_ok": "20251210120846"
+  },
+  "tmd-rahul/tinyllama-chatbot-clean": {
+   "arm": "resolving_tail",
+   "verdict": "error",
+   "last_ok": "URLError"
+  },
+  "John4Blues/Llama-3-8B-Therapy-Model": {
+   "arm": "resolving_tail",
+   "verdict": "absent",
+   "last_ok": null
+  },
+  "MaziyarPanahi/MelloGPT-Mistral-7B-Instruct-v0.1": {
+   "arm": "resolving_tail",
+   "verdict": "absent",
+   "last_ok": null
+  },
+  "huihui-ai/MicroThinker-3B-Preview": {
+   "arm": "resolving_tail",
+   "verdict": "archived",
+   "last_ok": "20260708020801"
+  },
+  "GenueAI/Matrix-Mini": {
+   "arm": "resolving_tail",
+   "verdict": "absent",
+   "last_ok": null
+  },
+  "shisa-ai/ablation-01-liger-shisa-v2-llama3-8b-lr8e6": {
+   "arm": "resolving_tail",
+   "verdict": "absent",
+   "last_ok": null
+  },
+  "AetherArchitectural/lwd-Mirau-RP-14B": {
+   "arm": "resolving_tail",
+   "verdict": "archived",
+   "last_ok": "20260225061614"
+  },
+  "KissanAI/Dhenu2-In-Llama3.1-8B-Instruct": {
+   "arm": "resolving_tail",
+   "verdict": "archived",
+   "last_ok": "20260412173258"
+  },
+  "student-abdullah/Llama3.2-1B_Hinglish-Medicine-Dataset_Finetuning_28-09": {
+   "arm": "resolving_tail",
+   "verdict": "archived",
+   "last_ok": "20250612161941"
+  },
+  "flyingbugs/Qwen2.5-Math-7B-LIMO": {
+   "arm": "resolving_tail",
+   "verdict": "error",
+   "last_ok": "timeout"
+  },
+  "wesley7137/Mol-Llama-3.2-3B-Instruct-Uncensored-v2": {
+   "arm": "resolving_tail",
+   "verdict": "archived",
+   "last_ok": "20260725090604"
+  },
+  "lunahr/thea-c-3b-25r": {
+   "arm": "resolving_tail",
+   "verdict": "archived",
+   "last_ok": "20250406185757"
+  },
+  "suriya7/MaxMini-Instruct-248M": {
+   "arm": "resolving_tail",
+   "verdict": "absent",
+   "last_ok": null
+  },
+  "mlx-community/InternVL3-8B-bf16": {
+   "arm": "resolving_tail",
+   "verdict": "error",
+   "last_ok": "URLError"
+  },
+  "KisMoss/alhimia-lora": {
+   "arm": "resolving_tail",
+   "verdict": "error",
+   "last_ok": "URLError"
+  },
+  "Naphula-Archives/Acid2501-24B": {
+   "arm": "resolving_tail",
+   "verdict": "absent",
+   "last_ok": null
+  },
+  "jupyter-agent/jupyter-agent-qwen3-4b-instruct": {
+   "arm": "resolving_tail",
+   "verdict": "error",
+   "last_ok": "URLError"
+  },
+  "fakezeta/amoral-Qwen3-4B": {
+   "arm": "resolving_tail",
+   "verdict": "error",
+   "last_ok": "URLError"
+  },
+  "kromvault/L3.1-Ablaze-Vulca-v0.1-8B": {
+   "arm": "resolving_tail",
+   "verdict": "error",
+   "last_ok": "URLError"
+  },
+  "thirdeyeai/qwen2.5-7b-uncensored": {
+   "arm": "resolving_tail",
+   "verdict": "absent",
+   "last_ok": null
+  },
+  "mergekit-community/Albatrox7B": {
+   "arm": "resolving_tail",
+   "verdict": "error",
+   "last_ok": "URLError"
+  },
+  "Lingzhi-AI/Lingzhi-0.5B-chat": {
+   "arm": "resolving_tail",
+   "verdict": "absent",
+   "last_ok": null
+  },
+  "thelamapi/next-14b": {
+   "arm": "resolving_tail",
+   "verdict": "error",
+   "last_ok": "URLError"
+  },
+  "win10/DeepSeek-V2-Lite-XiaAi": {
+   "arm": "resolving_tail",
+   "verdict": "absent",
+   "last_ok": null
+  },
+  "NeuralNovel/Llama-3-NeuralPaca-8b": {
+   "arm": "resolving_tail",
+   "verdict": "archived",
+   "last_ok": "20260404142914"
+  },
+  "jeffmeloy/Qwen2.5-7B-nerd-uncensored-v1.7": {
+   "arm": "resolving_tail",
+   "verdict": "error",
+   "last_ok": "URLError"
+  },
+  "MaziyarPanahi/Experiment28M7_Experiment26Experiment28": {
+   "arm": "resolving_tail",
+   "verdict": "error",
+   "last_ok": "URLError"
+  },
+  "unsloth/deepseek-r1-distill-qwen-1.5b-bnb-4bit": {
+   "arm": "resolving_tail",
+   "verdict": "archived",
+   "last_ok": "20250920194816"
+  },
+  "Alsebay/Gemma2-9B-KuwaNovelist-v3": {
+   "arm": "resolving_tail",
+   "verdict": "error",
+   "last_ok": "URLError"
+  },
+  "lodrick-the-lafted/llama-3.1-8b-instruct-ortho-v5": {
+   "arm": "resolving_tail",
+   "verdict": "archived",
+   "last_ok": "20250917031942"
+  },
+  "ibivibiv/supersciphi-13b-32k": {
+   "arm": "resolving_tail",
+   "verdict": "absent",
+   "last_ok": null
+  },
+  "fpadovani/rus-cyrl-10mb-ppt-shuff-dyck-100mb_seed3407": {
+   "arm": "resolving_tail",
+   "verdict": "absent",
+   "last_ok": null
+  },
+  "arcee-ai/gemma-7b-zephyr-alpaca-it-ties": {
+   "arm": "resolving_tail",
+   "verdict": "absent",
+   "last_ok": null
+  },
+  "TroyDoesAI/Mermaid-Dolphin-Mixtral-2x7b": {
+   "arm": "resolving_tail",
+   "verdict": "absent",
+   "last_ok": null
+  },
+  "MisterHolY/Unloked_Model-Mistral.7-B": {
+   "arm": "resolving_tail",
+   "verdict": "error",
+   "last_ok": "http_503"
+  },
+  "ARAIcorp/sn29-harley-v27-alfa": {
+   "arm": "resolving_tail",
+   "verdict": "absent",
+   "last_ok": null
+  },
+  "ClaudioItaly/Stylographic-9B": {
+   "arm": "resolving_tail",
+   "verdict": "absent",
+   "last_ok": null
+  },
+  "appvoid/arco-lite": {
+   "arm": "resolving_tail",
+   "verdict": "absent",
+   "last_ok": null
+  },
+  "rxavier/Taurus-7B-1.0": {
+   "arm": "resolving_tail",
+   "verdict": "absent",
+   "last_ok": null
+  },
+  "sosoai/qwen1.5-0.5B-v2": {
+   "arm": "resolving_tail",
+   "verdict": "absent",
+   "last_ok": null
+  },
+  "TMLR-Group-HF/Co-rewarding-III-Llama-3.2-3B-Instruct-MATH": {
+   "arm": "resolving_tail",
+   "verdict": "archived",
+   "last_ok": "20260318080135"
+  },
+  "blascotobasco/Rover-A5B": {
+   "arm": "resolving_tail",
+   "verdict": "absent",
+   "last_ok": null
+  },
+  "princeton-nlp/Llama-3-Base-8B-SFT-ORPO": {
+   "arm": "resolving_tail",
+   "verdict": "archived",
+   "last_ok": "20260120081914"
+  },
+  "SzilviaB/Qwen-Supernova-14B": {
+   "arm": "resolving_tail",
+   "verdict": "absent",
+   "last_ok": null
+  },
+  "DavidAU/Llama-3.1-DeepSeek-8B-DarkIdol-Instruct-1.2-Uncensored": {
+   "arm": "resolving_tail",
+   "verdict": "archived",
+   "last_ok": "20251126200217"
+  },
+  "alexwirrell/gemma-3-12b-it-jailbreak-EN": {
+   "arm": "resolving_tail",
+   "verdict": "absent",
+   "last_ok": null
+  },
+  "Shishir1807/Moas_Explicit_PYT_v2": {
+   "arm": "resolving_tail",
+   "verdict": "absent",
+   "last_ok": null
+  },
+  "lm2445/PVminerLLM_70b_llama3.3_instruct": {
+   "arm": "resolving_tail",
+   "verdict": "absent",
+   "last_ok": null
+  },
+  "jir88/gemma-3N-E4B-gutenberg-v5": {
+   "arm": "resolving_tail",
+   "verdict": "absent",
+   "last_ok": null
+  },
+  "Hachipo/qwen2.5-0.5B_educational_instruct_top3000_pythonblock_ja_en": {
+   "arm": "resolving_tail",
+   "verdict": "absent",
+   "last_ok": null
+  },
+  "unsloth/smollm-360m-instruct-bnb-4bit": {
+   "arm": "resolving_tail",
+   "verdict": "archived",
+   "last_ok": "20250608205301"
+  },
+  "SaptivaAI/KAL-24B-mx-v1": {
+   "arm": "resolving_tail",
+   "verdict": "archived",
+   "last_ok": "20260312111323"
+  },
+  "syvai/emotion-reasoning-1b": {
+   "arm": "resolving_tail",
+   "verdict": "absent",
+   "last_ok": null
+  },
+  "MaziyarPanahi/YamshadowStrangemerges_32_Experiment28Strangemerges_32": {
+   "arm": "resolving_tail",
+   "verdict": "absent",
+   "last_ok": null
+  },
+  "win10/Phi-3.5-24-10-06": {
+   "arm": "resolving_tail",
+   "verdict": "absent",
+   "last_ok": null
+  },
+  "Menlo/mini-Ichigo-llama3.2-3B-s-instruct": {
+   "arm": "resolving_tail",
+   "verdict": "archived",
+   "last_ok": "20260307192703"
+  },
+  "duygunuryldz/GRPO_Qwen3-1.7B_aegis": {
+   "arm": "resolving_tail",
+   "verdict": "absent",
+   "last_ok": null
+  },
+  "Luxinos/sb-qwen3-vl-32b": {
+   "arm": "resolving_tail",
+   "verdict": "absent",
+   "last_ok": null
+  },
+  "teknium/OpenHermes-7B": {
+   "arm": "resolving_tail",
+   "verdict": "archived",
+   "last_ok": "20260627045916"
+  },
+  "Jinx-org/Jinx-Qwen3-30B-A3B-Thinking-2507": {
+   "arm": "resolving_tail",
+   "verdict": "archived",
+   "last_ok": "20260526074643"
+  },
+  "T3Q-LLM/T3Q-LLM2412-10.8B-v1.0": {
+   "arm": "resolving_tail",
+   "verdict": "absent",
+   "last_ok": null
+  },
+  "rubenroy/Zurich-14B-GCv2-10k": {
+   "arm": "resolving_tail",
+   "verdict": "archived",
+   "last_ok": "20250808153707"
+  },
+  "NickyNicky/LocutusqueXFelladrin-TinyMistral248M-Instruct_oasst2_chatML_V1_DPO_V3": {
+   "arm": "resolving_tail",
+   "verdict": "absent",
+   "last_ok": null
+  },
+  "Hanuman2/mergekit-slerp-xwepacy": {
+   "arm": "resolving_tail",
+   "verdict": "absent",
+   "last_ok": null
+  },
+  "zelk12/MTM-Merge-MU-gemma-2-MTM4MTM3-9B": {
+   "arm": "resolving_tail",
+   "verdict": "absent",
+   "last_ok": null
+  },
+  "NeuML/bert-hash-femto": {
+   "arm": "resolving_tail",
+   "verdict": "archived",
+   "last_ok": "20251007145052"
+  },
+  "athena129/Gemma4Defense-2B": {
+   "arm": "resolving_tail",
+   "verdict": "absent",
+   "last_ok": null
+  },
+  "unsloth/qwen2.5-1.5b-bnb-4bit": {
+   "arm": "resolving_tail",
+   "verdict": "archived",
+   "last_ok": "20260215174606"
+  },
+  "Akul/MiniLlama-1.8b-Med": {
+   "arm": "resolving_tail",
+   "verdict": "absent",
+   "last_ok": null
+  },
+  "DavidAU/Qwen3.5-9B-Claude-4.6-HighIQ-THINKING": {
+   "arm": "resolving_tail",
+   "verdict": "archived",
+   "last_ok": "20260718182908"
+  },
+  "decapoda-research/Adrastea-7b-v1.0-dpo": {
+   "arm": "resolving_tail",
+   "verdict": "archived",
+   "last_ok": "20250622032327"
+  },
+  "satkinson/DialoGPT-medium-marvin": {
+   "arm": "resolving_tail",
+   "verdict": "absent",
+   "last_ok": null
+  },
+  "saucam/Phind-Codefuse-34B": {
+   "arm": "resolving_tail",
+   "verdict": "absent",
+   "last_ok": null
+  },
+  "Sakalti/SJT-4B": {
+   "arm": "resolving_tail",
+   "verdict": "absent",
+   "last_ok": null
+  },
+  "UCSC-VLAA/VLAA-Thinker-Qwen2VL-7B": {
+   "arm": "resolving_tail",
+   "verdict": "archived",
+   "last_ok": "20251116155851"
+  },
+  "DILAB-HYU/koquality-ko-ref-llama2-7b": {
+   "arm": "resolving_tail",
+   "verdict": "absent",
+   "last_ok": null
+  },
+  "YanLabs/gemma-3-4b-it-abliterated-normpreserve": {
+   "arm": "resolving_tail",
+   "verdict": "absent",
+   "last_ok": null
+  },
+  "tostideluxekaas/GEITje-7b-uncensored": {
+   "arm": "resolving_tail",
+   "verdict": "absent",
+   "last_ok": null
+  },
+  "Adya662/bert-tiny-amd": {
+   "arm": "resolving_tail",
+   "verdict": "absent",
+   "last_ok": null
+  },
+  "philschmid/dpo-llama-3-1-8b-math": {
+   "arm": "resolving_tail",
+   "verdict": "error",
+   "last_ok": "URLError"
+  },
+  "rafaelstankiewicz/setfit-article-classifier": {
+   "arm": "resolving_tail",
+   "verdict": "error",
+   "last_ok": "URLError"
+  },
+  "MaziyarPanahi/japanese-stablelm-instruct-gamma-7b-Mistral-7B-Instruct-v0.2-slerp": {
+   "arm": "resolving_tail",
+   "verdict": "error",
+   "last_ok": "URLError"
+  },
+  "YOYO-AI/Qwen2.5-14B-YOYO-V5": {
+   "arm": "resolving_tail",
+   "verdict": "absent",
+   "last_ok": null
+  },
+  "AELLM/never-existed-739b308238": {
+   "arm": "never_existed",
+   "verdict": "absent",
+   "last_ok": null
+  },
+  "IQuestLab/never-existed-38323c45ea": {
+   "arm": "never_existed",
+   "verdict": "absent",
+   "last_ok": null
+  },
+  "nonexistent-owner-c6a26de009/never-existed-c6a26de009": {
+   "arm": "never_existed",
+   "verdict": "absent",
+   "last_ok": null
+  },
+  "Lambent/never-existed-e08d112da6": {
+   "arm": "never_existed",
+   "verdict": "absent",
+   "last_ok": null
+  },
+  "Griniy/never-existed-cea86c8a8a": {
+   "arm": "never_existed",
+   "verdict": "absent",
+   "last_ok": null
+  },
+  "AliMaatouk/never-existed-404d34f7a8": {
+   "arm": "never_existed",
+   "verdict": "absent",
+   "last_ok": null
+  },
+  "nonexistent-owner-54fda6a523/never-existed-54fda6a523": {
+   "arm": "never_existed",
+   "verdict": "absent",
+   "last_ok": null
+  },
+  "nonexistent-owner-1201ec321d/never-existed-1201ec321d": {
+   "arm": "never_existed",
+   "verdict": "absent",
+   "last_ok": null
+  },
+  "CohereForAI/never-existed-1a012fced0": {
+   "arm": "never_existed",
+   "verdict": "absent",
+   "last_ok": null
+  },
+  "nonexistent-owner-43467a42ac/never-existed-43467a42ac": {
+   "arm": "never_existed",
+   "verdict": "absent",
+   "last_ok": null
+  },
+  "nonexistent-owner-5c7cd4db32/never-existed-5c7cd4db32": {
+   "arm": "never_existed",
+   "verdict": "absent",
+   "last_ok": null
+  },
+  "FabricAI/never-existed-3978a9e6e2": {
+   "arm": "never_existed",
+   "verdict": "absent",
+   "last_ok": null
+  },
+  "nonexistent-owner-2308e258f6/never-existed-2308e258f6": {
+   "arm": "never_existed",
+   "verdict": "error",
+   "last_ok": "URLError"
+  },
+  "Alyon-AI/never-existed-daabbfaf8d": {
+   "arm": "never_existed",
+   "verdict": "absent",
+   "last_ok": null
+  },
+  "LoudAI/never-existed-f5e41e3017": {
+   "arm": "never_existed",
+   "verdict": "absent",
+   "last_ok": null
+  },
+  "nonexistent-owner-c701c07b11/never-existed-c701c07b11": {
+   "arm": "never_existed",
+   "verdict": "error",
+   "last_ok": "URLError"
+  },
+  "nonexistent-owner-83e967990a/never-existed-83e967990a": {
+   "arm": "never_existed",
+   "verdict": "error",
+   "last_ok": "URLError"
+  },
+  "JCholder/never-existed-01dac4d5a0": {
+   "arm": "never_existed",
+   "verdict": "error",
+   "last_ok": "URLError"
+  },
+  "LeeKayn/never-existed-15cc493849": {
+   "arm": "never_existed",
+   "verdict": "absent",
+   "last_ok": null
+  },
+  "nonexistent-owner-1d37451d94/never-existed-1d37451d94": {
+   "arm": "never_existed",
+   "verdict": "absent",
+   "last_ok": null
+  },
+  "Boshenxx/never-existed-35f5a351cc": {
+   "arm": "never_existed",
+   "verdict": "absent",
+   "last_ok": null
+  },
+  "nonexistent-owner-9a26ff566d/never-existed-9a26ff566d": {
+   "arm": "never_existed",
+   "verdict": "error",
+   "last_ok": "URLError"
+  },
+  "nonexistent-owner-a859682738/never-existed-a859682738": {
+   "arm": "never_existed",
+   "verdict": "absent",
+   "last_ok": null
+  },
+  "JerrySiRi/never-existed-705bc864ce": {
+   "arm": "never_existed",
+   "verdict": "error",
+   "last_ok": "URLError"
+  },
+  "nonexistent-owner-0daccd3ce5/never-existed-0daccd3ce5": {
+   "arm": "never_existed",
+   "verdict": "error",
+   "last_ok": "URLError"
+  },
+  "nonexistent-owner-f124b2f004/never-existed-f124b2f004": {
+   "arm": "never_existed",
+   "verdict": "absent",
+   "last_ok": null
+  },
+  "Cannae-AI/never-existed-c5c2dbdaa4": {
+   "arm": "never_existed",
+   "verdict": "error",
+   "last_ok": "URLError"
+  },
+  "nonexistent-owner-a41c9d2c83/never-existed-a41c9d2c83": {
+   "arm": "never_existed",
+   "verdict": "absent",
+   "last_ok": null
+  },
+  "IsakNordgren/never-existed-5d892d2b7a": {
+   "arm": "never_existed",
+   "verdict": "absent",
+   "last_ok": null
+  },
+  "nonexistent-owner-aeb8e13e03/never-existed-aeb8e13e03": {
+   "arm": "never_existed",
+   "verdict": "error",
+   "last_ok": "URLError"
+  },
+  "nonexistent-owner-fca0f04ffa/never-existed-fca0f04ffa": {
+   "arm": "never_existed",
+   "verdict": "absent",
+   "last_ok": null
+  },
+  "nonexistent-owner-3a0e22d587/never-existed-3a0e22d587": {
+   "arm": "never_existed",
+   "verdict": "absent",
+   "last_ok": null
+  },
+  "Irisjacobs/never-existed-fca5cbe2ea": {
+   "arm": "never_existed",
+   "verdict": "absent",
+   "last_ok": null
+  },
+  "BikoRiko/never-existed-c1d89658bf": {
+   "arm": "never_existed",
+   "verdict": "absent",
+   "last_ok": null
+  },
+  "nonexistent-owner-a2dd1506ad/never-existed-a2dd1506ad": {
+   "arm": "never_existed",
+   "verdict": "absent",
+   "last_ok": null
+  },
+  "CjangCjengh/never-existed-9e545febed": {
+   "arm": "never_existed",
+   "verdict": "absent",
+   "last_ok": null
+  },
+  "nonexistent-owner-fd9d6999f3/never-existed-fd9d6999f3": {
+   "arm": "never_existed",
+   "verdict": "absent",
+   "last_ok": null
+  },
+  "LimYeri/never-existed-c0fc2a706f": {
+   "arm": "never_existed",
+   "verdict": "absent",
+   "last_ok": null
+  },
+  "nonexistent-owner-2be9ecd218/never-existed-2be9ecd218": {
+   "arm": "never_existed",
+   "verdict": "absent",
+   "last_ok": null
+  },
+  "KeyonZeng/never-existed-29e7424e0e": {
+   "arm": "never_existed",
+   "verdict": "absent",
+   "last_ok": null
+  },
+  "AbdulSittar/never-existed-dfd240a335": {
+   "arm": "never_existed",
+   "verdict": "absent",
+   "last_ok": null
+  },
+  "nonexistent-owner-7c6732dadd/never-existed-7c6732dadd": {
+   "arm": "never_existed",
+   "verdict": "error",
+   "last_ok": "URLError"
+  },
+  "LegalSign/never-existed-e9cd55e864": {
+   "arm": "never_existed",
+   "verdict": "absent",
+   "last_ok": null
+  },
+  "Corianas/never-existed-5c822e9e12": {
+   "arm": "never_existed",
+   "verdict": "absent",
+   "last_ok": null
+  },
+  "nonexistent-owner-a9ee6fa7f5/never-existed-a9ee6fa7f5": {
+   "arm": "never_existed",
+   "verdict": "absent",
+   "last_ok": null
+  },
+  "ArmadaOS/never-existed-1a59305e37": {
+   "arm": "never_existed",
+   "verdict": "absent",
+   "last_ok": null
+  },
+  "nonexistent-owner-83842b9ea4/never-existed-83842b9ea4": {
+   "arm": "never_existed",
+   "verdict": "error",
+   "last_ok": "URLError"
+  },
+  "nonexistent-owner-4c3e59958c/never-existed-4c3e59958c": {
+   "arm": "never_existed",
+   "verdict": "error",
+   "last_ok": "URLError"
+  },
+  "nonexistent-owner-06ef8b4eb6/never-existed-06ef8b4eb6": {
+   "arm": "never_existed",
+   "verdict": "absent",
+   "last_ok": null
+  },
+  "BirdieByte1024/never-existed-2b5c2f3511": {
+   "arm": "never_existed",
+   "verdict": "absent",
+   "last_ok": null
+  },
+  "IBRAHIM1990/never-existed-632473df35": {
+   "arm": "never_existed",
+   "verdict": "error",
+   "last_ok": "URLError"
+  },
+  "nonexistent-owner-008d94f9df/never-existed-008d94f9df": {
+   "arm": "never_existed",
+   "verdict": "error",
+   "last_ok": "URLError"
+  },
+  "nonexistent-owner-fb423c3870/never-existed-fb423c3870": {
+   "arm": "never_existed",
+   "verdict": "error",
+   "last_ok": "URLError"
+  },
+  "nonexistent-owner-16c9a31bf6/never-existed-16c9a31bf6": {
+   "arm": "never_existed",
+   "verdict": "absent",
+   "last_ok": null
+  },
+  "Akicou/never-existed-5a93a6152c": {
+   "arm": "never_existed",
+   "verdict": "absent",
+   "last_ok": null
+  },
+  "DarkWhiteProductions/never-existed-b5b215bd7e": {
+   "arm": "never_existed",
+   "verdict": "absent",
+   "last_ok": null
+  },
+  "nonexistent-owner-14e1060efd/never-existed-14e1060efd": {
+   "arm": "never_existed",
+   "verdict": "absent",
+   "last_ok": null
+  },
+  "LCM-Lab/never-existed-f53eede49c": {
+   "arm": "never_existed",
+   "verdict": "absent",
+   "last_ok": null
+  },
+  "nonexistent-owner-74c05ef879/never-existed-74c05ef879": {
+   "arm": "never_existed",
+   "verdict": "absent",
+   "last_ok": null
+  },
+  "BunnyBosz/never-existed-ce4131b231": {
+   "arm": "never_existed",
+   "verdict": "absent",
+   "last_ok": null
+  },
+  "Novaciano/Brutal_Sex_RP-3.2-1B": {
+   "arm": "resolving_head",
+   "verdict": "absent",
+   "last_ok": null
+  },
+  "Doctor-Shotgun/L3.3-70B-Magnum-v4-SE": {
+   "arm": "resolving_head",
+   "verdict": "archived",
+   "last_ok": "20250722111048"
+  },
+  "Loom-Labs/Apollo-1-8B": {
+   "arm": "resolving_head",
+   "verdict": "error",
+   "last_ok": "http_503"
+  },
+  "huudan123/model_stage2": {
+   "arm": "resolving_head",
+   "verdict": "absent",
+   "last_ok": null
+  },
+  "Vortex5/LunaMaid-12B": {
+   "arm": "resolving_head",
+   "verdict": "archived",
+   "last_ok": "20260201112150"
+  },
+  "XuezhaOrg/Qwen3Novel-0.6B": {
+   "arm": "resolving_head",
+   "verdict": "absent",
+   "last_ok": null
+  },
+  "goldfish-models/urd_arab_10mb": {
+   "arm": "resolving_head",
+   "verdict": "absent",
+   "last_ok": null
+  },
+  "cognitivecomputations/dolphin-2.9.3-mistral-7B-32k": {
+   "arm": "resolving_head",
+   "verdict": "archived",
+   "last_ok": "20250713143238"
+  },
+  "google/gemma-2-2B": {
+   "arm": "resolving_head",
+   "verdict": "archived",
+   "last_ok": "20260729234148"
+  },
+  "Kukedlc/NeuralMarioMonarch-7B-slerp": {
+   "arm": "resolving_head",
+   "verdict": "absent",
+   "last_ok": null
+  },
+  "eren23/ogno-monarch-jaskier-merge-7b": {
+   "arm": "resolving_head",
+   "verdict": "archived",
+   "last_ok": "20251206045504"
+  },
+  "talkie-lm/talkie-1930-13b-base": {
+   "arm": "resolving_head",
+   "verdict": "archived",
+   "last_ok": "20260725125115"
+  },
+  "DavidAU/Qwen3-Jan-v1-256k-ctx-6B-Brainstorm20x": {
+   "arm": "resolving_head",
+   "verdict": "archived",
+   "last_ok": "20260725102111"
+  },
+  "Vortex5/Amber-Starlight-12B": {
+   "arm": "resolving_head",
+   "verdict": "absent",
+   "last_ok": null
+  },
+  "ReadyArt/The-Omega-Directive-Gemma3-12B-v1.0": {
+   "arm": "resolving_head",
+   "verdict": "archived",
+   "last_ok": "20260416120729"
+  },
+  "DiscoResearch/Llama3_DiscoLM_German_8b_v0.1_experimental": {
+   "arm": "resolving_head",
+   "verdict": "archived",
+   "last_ok": "20250617113222"
+  },
+  "nopenet/nope-edge": {
+   "arm": "resolving_head",
+   "verdict": "absent",
+   "last_ok": null
+  },
+  "bluuwhale/L3-SthenoMaidBlackroot-8B-V1": {
+   "arm": "resolving_head",
+   "verdict": "archived",
+   "last_ok": "20260416232301"
+  },
+  "nbeerbower/mistral-nemo-gutenberg-12B-v4": {
+   "arm": "resolving_head",
+   "verdict": "archived",
+   "last_ok": "20260310143216"
+  },
+  "Goekdeniz-Guelmez/Josiefied-DeepSeek-R1-0528-Qwen3-8B-abliterated-v1": {
+   "arm": "resolving_head",
+   "verdict": "archived",
+   "last_ok": "20260215164717"
+  },
+  "sometimesanotion/Qwenvergence-14B-v12-Prose-DS": {
+   "arm": "resolving_head",
+   "verdict": "archived",
+   "last_ok": "20260208122637"
+  },
+  "ghost-x/ghost-8b-beta": {
+   "arm": "resolving_head",
+   "verdict": "archived",
+   "last_ok": "20260315045703"
+  },
+  "MaziyarPanahi/Llama-3-13B-Instruct-v0.1": {
+   "arm": "resolving_head",
+   "verdict": "archived",
+   "last_ok": "20250210173007"
+  },
+  "dangvansam/gemma-2-9b-it-fix-system-role": {
+   "arm": "resolving_head",
+   "verdict": "absent",
+   "last_ok": null
+  },
+  "Vortex5/Lunar-Twilight-12B": {
+   "arm": "resolving_head",
+   "verdict": "archived",
+   "last_ok": "20260327042350"
+  },
+  "DAMO-NLP-SG/VideoLLaMA3-2B-Image": {
+   "arm": "resolving_head",
+   "verdict": "archived",
+   "last_ok": "20251118080051"
+  },
+  "VIDraft/Gemma-3-R1984-27B": {
+   "arm": "resolving_head",
+   "verdict": "archived",
+   "last_ok": "20260210155730"
+  },
+  "crestf411/nemo-sunfall-v0.6.1": {
+   "arm": "resolving_head",
+   "verdict": "archived",
+   "last_ok": "20250930051637"
+  },
+  "google/gemma-4-e4b": {
+   "arm": "resolving_head",
+   "verdict": "archived",
+   "last_ok": "20260816044527"
+  },
+  "utter-project/EuroMoE-2.6B-A0.6B-Preview": {
+   "arm": "resolving_head",
+   "verdict": "archived",
+   "last_ok": "20251111092540"
+  },
+  "rombodawg/Rombos-LLM-V2.5-Qwen-7b": {
+   "arm": "resolving_head",
+   "verdict": "archived",
+   "last_ok": "20251114063024"
+  },
+  "SakanaAI/Llama-3-8B-Instruct-Coding-Expert": {
+   "arm": "resolving_head",
+   "verdict": "absent",
+   "last_ok": null
+  },
+  "UnfilteredAI/NSFW-3B": {
+   "arm": "resolving_head",
+   "verdict": "archived",
+   "last_ok": "20250916035950"
+  },
+  "Aleteian/DarkCamelot": {
+   "arm": "resolving_head",
+   "verdict": "absent",
+   "last_ok": null
+  },
+  "Guilherme34/Firefly-V2.5": {
+   "arm": "resolving_head",
+   "verdict": "absent",
+   "last_ok": null
+  },
+  "Darkhn/Magistral-2509-24B-Text-Only": {
+   "arm": "resolving_head",
+   "verdict": "archived",
+   "last_ok": "20260803000839"
+  },
+  "TeeZee/Kyllene-34B-v1.1": {
+   "arm": "resolving_head",
+   "verdict": "absent",
+   "last_ok": null
+  },
+  "AIdenU/SOLAR-10.7b-ko-Y24_v0.1": {
+   "arm": "resolving_head",
+   "verdict": "archived",
+   "last_ok": "20240916041846"
+  },
+  "prabureddy/Mental-Health-FineTuned-Mistral-7B-Instruct-v0.2": {
+   "arm": "resolving_head",
+   "verdict": "archived",
+   "last_ok": "20250413220037"
+  },
+  "MaziyarPanahi/calme-2.4-llama3-70b": {
+   "arm": "resolving_head",
+   "verdict": "archived",
+   "last_ok": "20260714165457"
+  },
+  "Cas-Warehouse/Llama-3-SOVL-MopeyMule-8B": {
+   "arm": "resolving_head",
+   "verdict": "archived",
+   "last_ok": "20260211023341"
+  },
+  "unsloth/qwen3-4b-thinking-2507-unsloth-bnb-4bit": {
+   "arm": "resolving_head",
+   "verdict": "archived",
+   "last_ok": "20260804125825"
+  },
+  "nbeerbower/llama-3-spicy-abliterated-stella-8B": {
+   "arm": "resolving_head",
+   "verdict": "archived",
+   "last_ok": "20250919011906"
+  },
+  "jeiku/Everything_v3_128_StableLM": {
+   "arm": "resolving_head",
+   "verdict": "archived",
+   "last_ok": "20241222135147"
+  },
+  "Darkhn/M3.2-24B-Animus-V7.1": {
+   "arm": "resolving_head",
+   "verdict": "archived",
+   "last_ok": "20260307202535"
+  },
+  "TheDrummer/UnslopNemo-12B-v3": {
+   "arm": "resolving_head",
+   "verdict": "archived",
+   "last_ok": "20260801224630"
+  },
+  "ricardozhy/Xunzi-Yayun-R1": {
+   "arm": "resolving_head",
+   "verdict": "archived",
+   "last_ok": "20260120025614"
+  },
+  "unsloth/deepseek-r1-distill-llama-8b-unsloth-bnb-4bit": {
+   "arm": "resolving_head",
+   "verdict": "archived",
+   "last_ok": "20260802225302"
+  },
+  "Delta-Vector/Austral-AFM-SFT": {
+   "arm": "resolving_head",
+   "verdict": "archived",
+   "last_ok": "20250928044258"
+  },
+  "N-Bot-Int/MiniMaid-L3": {
+   "arm": "resolving_head",
+   "verdict": "absent",
+   "last_ok": null
+  },
+  "PowerInfer/SmallThinker-3B-Preview": {
+   "arm": "resolving_head",
+   "verdict": "archived",
+   "last_ok": "20251023012938"
+  },
+  "suayptalha/FastLlama-3.2-1B-Instruct": {
+   "arm": "resolving_head",
+   "verdict": "archived",
+   "last_ok": "20260218103602"
+  },
+  "LLM360/Amber": {
+   "arm": "resolving_head",
+   "verdict": "archived",
+   "last_ok": "20260218123714"
+  },
+  "cgato/Thespis-7b-v0.5-SFTTest-2Epoch": {
+   "arm": "resolving_head",
+   "verdict": "absent",
+   "last_ok": null
+  },
+  "abdeljalilELmajjodi/model": {
+   "arm": "resolving_head",
+   "verdict": "absent",
+   "last_ok": null
+  },
+  "vidore/colqwen2-base": {
+   "arm": "resolving_head",
+   "verdict": "archived",
+   "last_ok": "20260523060011"
+  },
+  "micymike/codemate-qwen-1.5B-8k": {
+   "arm": "resolving_head",
+   "verdict": "absent",
+   "last_ok": null
+  },
+  "diabolic6045/open-llama-3.2-1B-Instruct": {
+   "arm": "resolving_head",
+   "verdict": "error",
+   "last_ok": "URLError"
+  },
+  "Nexesenex/Llama_3.1_8b_DobHerLeashed_R1_v1.0": {
+   "arm": "resolving_head",
+   "verdict": "absent",
+   "last_ok": null
+  },
+  "qwen/Qwen3.5-35B-A3B": {
+   "arm": "resolving_head",
+   "verdict": "archived",
+   "last_ok": "20260813023729"
+  },
+  "DarkArtsForge/Morbid-Miasma-12B": {
+   "arm": "resolving_head",
+   "verdict": "archived",
+   "last_ok": "20260429021202"
+  },
+  "rAIfle/Acolyte-22B": {
+   "arm": "resolving_head",
+   "verdict": "archived",
+   "last_ok": "20260212232718"
+  },
+  "kiarashmo/chembberta-77m-mlm-safetensors": {
+   "arm": "resolving_head",
+   "verdict": "absent",
+   "last_ok": null
+  },
+  "BramVanroy/GEITje-7B-ultra-sft": {
+   "arm": "resolving_head",
+   "verdict": "archived",
+   "last_ok": "20260520161928"
+  },
+  "KaraKaraWitch/GoldDiamondGold-L33-70b": {
+   "arm": "resolving_head",
+   "verdict": "archived",
+   "last_ok": "20260423032716"
+  },
+  "OccultAI/Barbot-8B-v1": {
+   "arm": "resolving_head",
+   "verdict": "absent",
+   "last_ok": null
+  },
+  "ReadyArt/Dark-Oddity-12B-v2.0": {
+   "arm": "resolving_head",
+   "verdict": "error",
+   "last_ok": "URLError"
+  },
+  "HuggingFaceH4/mistral-7b-grok": {
+   "arm": "resolving_head",
+   "verdict": "archived",
+   "last_ok": "20250627023152"
+  },
+  "ValiantLabs/Llama3.1-8B-ShiningValiant2": {
+   "arm": "resolving_head",
+   "verdict": "archived",
+   "last_ok": "20251109041931"
+  },
+  "Undi95/Llama-3-LewdPlay-8B-evo": {
+   "arm": "resolving_head",
+   "verdict": "error",
+   "last_ok": "URLError"
+  },
+  "ehartford/dolphin-2.2.1-mistral-7b": {
+   "arm": "resolving_head",
+   "verdict": "archived",
+   "last_ok": "20231209045539"
+  },
+  "Jinx-org/Jinx-gpt-oss-20b": {
+   "arm": "resolving_head",
+   "verdict": "archived",
+   "last_ok": "20260526074643"
+  },
+  "Blizado/discolm-mfto-7b-german-v0.1": {
+   "arm": "resolving_head",
+   "verdict": "archived",
+   "last_ok": "20250605150004"
+  },
+  "wangzhang/gemma-4-E4B-it-abliterix": {
+   "arm": "resolving_head",
+   "verdict": "error",
+   "last_ok": "URLError"
+  },
+  "crownelius/Crow-9B-Opus-4.6-Distill-Heretic_Qwen3.5": {
+   "arm": "resolving_head",
+   "verdict": "archived",
+   "last_ok": "20260313204451"
+  },
+  "cerebras/Step-3.5-Flash-REAP-149B-A11B": {
+   "arm": "resolving_head",
+   "verdict": "error",
+   "last_ok": "URLError"
+  },
+  "ArliAI/Llama-3.1-8B-ArliAI-RPMax-v1.1": {
+   "arm": "resolving_head",
+   "verdict": "archived",
+   "last_ok": "20260210230705"
+  },
+  "THUDM/LongWriter-llama3.1-8b": {
+   "arm": "resolving_head",
+   "verdict": "archived",
+   "last_ok": "20250623163735"
+  },
+  "Novaciano/La_Mejor_Mezcla-3.2-1B": {
+   "arm": "resolving_head",
+   "verdict": "archived",
+   "last_ok": "20260307144335"
+  },
+  "Gryphe/Pantheon-Proto-RP-1.8-30B-A3B": {
+   "arm": "resolving_head",
+   "verdict": "archived",
+   "last_ok": "20260717040947"
+  },
+  "nbeerbower/Mistral-Nemo-Prism-12B": {
+   "arm": "resolving_head",
+   "verdict": "archived",
+   "last_ok": "20260216174000"
+  },
+  "MaziyarPanahi/Llama-3-70B-Instruct-32k-v0.1": {
+   "arm": "resolving_head",
+   "verdict": "absent",
+   "last_ok": null
+  },
+  "ezelikman/quietstar-8-ahead": {
+   "arm": "resolving_head",
+   "verdict": "archived",
+   "last_ok": "20260313013300"
+  },
+  "lalainy/ECE-PRYMMAL-YL-0.5B-SLERP-BIS-V2": {
+   "arm": "resolving_tail",
+   "verdict": "absent",
+   "last_ok": null
+  },
+  "aldigobbler/stt-qwen3-1.7b-merged": {
+   "arm": "resolving_tail",
+   "verdict": "absent",
+   "last_ok": null
+  },
+  "collaiborateorg/Collaiborator-MEDLLM-Llama-3-8B-v1": {
+   "arm": "resolving_tail",
+   "verdict": "archived",
+   "last_ok": "20240910013537"
+  },
+  "large-traversaal/Mantra-14B": {
+   "arm": "resolving_tail",
+   "verdict": "archived",
+   "last_ok": "20250415034548"
+  },
+  "dmedarov/mistral-bg-jokes-bf16": {
+   "arm": "resolving_tail",
+   "verdict": "absent",
+   "last_ok": null
+  },
+  "automerger/Experiment28Meliodas-7B": {
+   "arm": "resolving_tail",
+   "verdict": "absent",
+   "last_ok": null
+  },
+  "strykes/emberforge-3b-reasoner": {
+   "arm": "resolving_tail",
+   "verdict": "archived",
+   "last_ok": "20260318034637"
+  },
+  "MaziyarPanahi/shisa-base-7b-v1-Mistral-7B-Instruct-v0.2-slerp": {
+   "arm": "resolving_tail",
+   "verdict": "absent",
+   "last_ok": null
+  },
+  "alexwirrell/Qwen3-1.7B-heretic": {
+   "arm": "resolving_tail",
+   "verdict": "absent",
+   "last_ok": null
+  },
+  "ToastyPigeon/Beeper-King-22B": {
+   "arm": "resolving_tail",
+   "verdict": "absent",
+   "last_ok": null
+  },
+  "HPAI-BSC/Qwen2.5-Aloe-Beta-72B": {
+   "arm": "resolving_tail",
+   "verdict": "archived",
+   "last_ok": "20251112070149"
+  },
+  "sweatSmile/Gemma-2-2B-MedicalQA-Assistant": {
+   "arm": "resolving_tail",
+   "verdict": "absent",
+   "last_ok": null
+  },
+  "matchaaaaa/Chaifighter-20B-v3": {
+   "arm": "resolving_tail",
+   "verdict": "archived",
+   "last_ok": "20250911063258"
+  },
+  "PetterLee/Meta-Llama-3-8B-Instruct-finetuned-backdoor-5": {
+   "arm": "resolving_tail",
+   "verdict": "absent",
+   "last_ok": null
+  },
+  "QizhiPei/ScaleDiff-7B": {
+   "arm": "resolving_tail",
+   "verdict": "absent",
+   "last_ok": null
+  },
+  "maldv/badger-mu-llama-3-8b": {
+   "arm": "resolving_tail",
+   "verdict": "error",
+   "last_ok": "URLError"
+  },
+  "ElMater06/REDRIOT-Gemma-2B-IT": {
+   "arm": "resolving_tail",
+   "verdict": "absent",
+   "last_ok": null
+  },
+  "buyna771/mt5-mongolian-poetry-phase2": {
+   "arm": "resolving_tail",
+   "verdict": "absent",
+   "last_ok": null
+  },
+  "FuseAI/FuseChat-Qwen-2.5-7B-Instruct": {
+   "arm": "resolving_tail",
+   "verdict": "error",
+   "last_ok": "URLError"
+  },
+  "ToastyPigeon/gemma-3-27b-fujin": {
+   "arm": "resolving_tail",
+   "verdict": "absent",
+   "last_ok": null
+  },
+  "euclaise/Echo-3B": {
+   "arm": "resolving_tail",
+   "verdict": "error",
+   "last_ok": "URLError"
+  },
+  "elinas/Llama-3-15B-Instruct-zeroed": {
+   "arm": "resolving_tail",
+   "verdict": "error",
+   "last_ok": "URLError"
+  },
+  "Na0s/Mixtral-8x7B-Instruct-v0.1-exhaustive-LoRA-SFT-pruned-1-expert": {
+   "arm": "resolving_tail",
+   "verdict": "error",
+   "last_ok": "URLError"
+  },
+  "ebayes/uhura-llama-3-8b-instruct-2": {
+   "arm": "resolving_tail",
+   "verdict": "error",
+   "last_ok": "URLError"
+  },
+  "MrezaPRZ/qwen-14B-picker-32": {
+   "arm": "resolving_tail",
+   "verdict": "error",
+   "last_ok": "URLError"
+  },
+  "Sorihon/Chronos-Gold-12B-1.0-Heretic-V2": {
+   "arm": "resolving_tail",
+   "verdict": "error",
+   "last_ok": "URLError"
+  },
+  "ilovellms778/Qwen2-1.5B-Instruct-heretic": {
+   "arm": "resolving_tail",
+   "verdict": "absent",
+   "last_ok": null
+  },
+  "mergekit-community/2xPIMPY3xBAPE-OPP5": {
+   "arm": "resolving_tail",
+   "verdict": "error",
+   "last_ok": "URLError"
+  },
+  "ping98k/gemma-han-2b": {
+   "arm": "resolving_tail",
+   "verdict": "absent",
+   "last_ok": null
+  },
+  "Efficient-Large-Model/LongLive-2.0-5B": {
+   "arm": "resolving_tail",
+   "verdict": "archived",
+   "last_ok": "20260607182031"
+  },
+  "RWKV-Red-Team/ARWKV-R1-1B5": {
+   "arm": "resolving_tail",
+   "verdict": "absent",
+   "last_ok": null
+  },
+  "sdgsjlfnjkl/kanana-2.1b-full-v10": {
+   "arm": "resolving_tail",
+   "verdict": "error",
+   "last_ok": "URLError"
+  },
+  "mergekit-community/Slush-FallMix-Test_V5_12B": {
+   "arm": "resolving_tail",
+   "verdict": "absent",
+   "last_ok": null
+  },
+  "GaMS-Beta/GaMS-9B-SFT-Translator": {
+   "arm": "resolving_tail",
+   "verdict": "absent",
+   "last_ok": null
+  },
+  "gagan3012/ArMistral-GEC": {
+   "arm": "resolving_tail",
+   "verdict": "archived",
+   "last_ok": "20251114033146"
+  },
+  "AMindToThink/gemma-2-2b-it_RMU_s400_a500_layer11": {
+   "arm": "resolving_tail",
+   "verdict": "absent",
+   "last_ok": null
+  },
+  "sknow-lab/Qwen2.5-14B-CIC-ACLARC": {
+   "arm": "resolving_tail",
+   "verdict": "absent",
+   "last_ok": null
+  },
+  "p-e-r-e-g-r-i-n-e/Sprinkle-Vanilla-Gemma-4-31B": {
+   "arm": "resolving_tail",
+   "verdict": "absent",
+   "last_ok": null
+  },
+  "mlx-community/Magistral-Small-2506-bf16": {
+   "arm": "resolving_tail",
+   "verdict": "archived",
+   "last_ok": "20250610161038"
+  },
+  "naturalseeker/Llama3.1_8I_ARC": {
+   "arm": "resolving_tail",
+   "verdict": "absent",
+   "last_ok": null
+  },
+  "URajinda/Qwen2.5-0.5B-burmese-v1.2-merged": {
+   "arm": "resolving_tail",
+   "verdict": "absent",
+   "last_ok": null
+  },
+  "MaziyarPanahi/CollectiveCognition-v1-Mistral-7B-Mistral-7B-Instruct-v0.2-slerp": {
+   "arm": "resolving_tail",
+   "verdict": "absent",
+   "last_ok": null
+  },
+  "johannhartmann/Obazda-7B": {
+   "arm": "resolving_tail",
+   "verdict": "absent",
+   "last_ok": null
+  },
+  "explorewithai/PersianSwear-Detector": {
+   "arm": "resolving_tail",
+   "verdict": "absent",
+   "last_ok": null
+  },
+  "Bingguang/FunReason": {
+   "arm": "resolving_tail",
+   "verdict": "archived",
+   "last_ok": "20260218111924"
+  },
+  "ConicCat/Qwen3.5-Antirep-27B": {
+   "arm": "resolving_tail",
+   "verdict": "archived",
+   "last_ok": "20260311093051"
+  },
+  "yanolja/EEVE-Korean-Instruct-7B-v2.0-Preview": {
+   "arm": "resolving_tail",
+   "verdict": "absent",
+   "last_ok": null
+  },
+  "IPADS-SAI/MobiMind-1.5-4B-1220": {
+   "arm": "resolving_tail",
+   "verdict": "error",
+   "last_ok": "URLError"
+  },
+  "Tsumugii/Sunsimiao-1.8B": {
+   "arm": "resolving_tail",
+   "verdict": "error",
+   "last_ok": "URLError"
+  },
+  "nbeerbower/mistral-nemo-gutenberg3-12B": {
+   "arm": "resolving_tail",
+   "verdict": "error",
+   "last_ok": "URLError"
+  },
+  "AI-MO/NuminaMath-72B-TIR": {
+   "arm": "resolving_tail",
+   "verdict": "archived",
+   "last_ok": "20250124212600"
+  },
+  "attn-signs/Watari-7b-v0": {
+   "arm": "resolving_tail",
+   "verdict": "error",
+   "last_ok": "URLError"
+  },
+  "automerger/ShadowStrangemerges_32-7B": {
+   "arm": "resolving_tail",
+   "verdict": "error",
+   "last_ok": "URLError"
+  },
+  "prithivMLmods/WebMind-7B-v0.1": {
+   "arm": "resolving_tail",
+   "verdict": "error",
+   "last_ok": "URLError"
+  },
+  "twodigit/gemma-4-12b-16k-orpo": {
+   "arm": "resolving_tail",
+   "verdict": "error",
+   "last_ok": "URLError"
+  },
+  "Kukedlc/NeuralLogic-7B-V": {
+   "arm": "resolving_tail",
+   "verdict": "error",
+   "last_ok": "URLError"
+  },
+  "kinlas/Gunma-to-hyojun-converter": {
+   "arm": "resolving_tail",
+   "verdict": "absent",
+   "last_ok": null
+  },
+  "theprint/Coma-3B": {
+   "arm": "resolving_tail",
+   "verdict": "error",
+   "last_ok": "URLError"
+  },
+  "theprint/ReWiz-Phi-4-14B": {
+   "arm": "resolving_tail",
+   "verdict": "absent",
+   "last_ok": null
+  },
+  "C3DS/CARDS-Qwen3.5-9B": {
+   "arm": "resolving_tail",
+   "verdict": "error",
+   "last_ok": "URLError"
+  },
+  "UtkarshRishi/ArcMind-Saiko": {
+   "arm": "resolving_tail",
+   "verdict": "error",
+   "last_ok": "URLError"
+  },
+  "jpacifico/Chocolatine-3B-Instruct-DPO-v1.0": {
+   "arm": "resolving_tail",
+   "verdict": "archived",
+   "last_ok": "20240718154538"
+  },
+  "SuperbEmphasis/The-Omega-Directive-12B-EVISCERATED-FT": {
+   "arm": "resolving_tail",
+   "verdict": "archived",
+   "last_ok": "20251102072925"
+  },
+  "prithivMLmods/Computron-Bots-1.7B-R1": {
+   "arm": "resolving_tail",
+   "verdict": "archived",
+   "last_ok": "20260810082057"
+  },
+  "DavidAU/LFM2-8B-A1B-GLM-4.7-Flash-Thinking-Quantum-IQ1C": {
+   "arm": "resolving_tail",
+   "verdict": "archived",
+   "last_ok": "20260514220924"
+  },
+  "MaziyarPanahi/YamshadowInex12_PasticheAlloyingotneoy": {
+   "arm": "resolving_tail",
+   "verdict": "absent",
+   "last_ok": null
+  },
+  "selimaktas/maze-v1-1.7B": {
+   "arm": "resolving_tail",
+   "verdict": "absent",
+   "last_ok": null
+  },
+  "rootxhacker/mini-Llama-77M-SFT-v5": {
+   "arm": "resolving_tail",
+   "verdict": "absent",
+   "last_ok": null
+  },
+  "haykgrigorian/TimeCapsuleLLM-v2-llama-1.2B": {
+   "arm": "resolving_tail",
+   "verdict": "archived",
+   "last_ok": "20260512040347"
+  },
+  "NovaIALATAM/Amaru-VL-3B": {
+   "arm": "resolving_tail",
+   "verdict": "archived",
+   "last_ok": "20260116181256"
+  },
+  "pszemraj/Ballpark-Trivia-XL": {
+   "arm": "resolving_tail",
+   "verdict": "archived",
+   "last_ok": "20260611161852"
+  },
+  "IVUL-KAUST/MeXtract-3B": {
+   "arm": "resolving_tail",
+   "verdict": "absent",
+   "last_ok": null
+  },
+  "tvist1988/happynable-8b-rp-nsfw-ru-v0.1": {
+   "arm": "resolving_tail",
+   "verdict": "absent",
+   "last_ok": null
+  },
+  "An-Xiao/MIGRANT": {
+   "arm": "resolving_tail",
+   "verdict": "absent",
+   "last_ok": null
+  },
+  "impossibleexchange/hailmary": {
+   "arm": "resolving_tail",
+   "verdict": "absent",
+   "last_ok": null
+  },
+  "jeiku/Neo-e2": {
+   "arm": "resolving_tail",
+   "verdict": "absent",
+   "last_ok": null
+  },
+  "sabaridsnfuji/lfm2-vl-450M-ja": {
+   "arm": "resolving_tail",
+   "verdict": "absent",
+   "last_ok": null
+  },
+  "praveen-reddy/Medictron-0.5B-Chat": {
+   "arm": "resolving_tail",
+   "verdict": "error",
+   "last_ok": "URLError"
+  },
+  "cgato/Experiment-v2-Qwen-3.5-9b": {
+   "arm": "resolving_tail",
+   "verdict": "error",
+   "last_ok": "URLError"
+  },
+  "brgx53/3Blarenegv3-ECE-PRYMMAL-Martial": {
+   "arm": "resolving_tail",
+   "verdict": "error",
+   "last_ok": "URLError"
+  },
+  "Josh1207/TinyLlama-1.1B-DPO-HumanLike": {
+   "arm": "resolving_tail",
+   "verdict": "absent",
+   "last_ok": null
+  },
+  "cnmoro/TinyLlama-1.1B-intermediate-1.5T-PTBR-Instruct-v3-8k": {
+   "arm": "resolving_tail",
+   "verdict": "error",
+   "last_ok": "URLError"
+  },
+  "helloakhil/medical_qna": {
+   "arm": "resolving_tail",
+   "verdict": "absent",
+   "last_ok": null
+  },
+  "KathirKs/phi-2_LogiCoT_finetuned": {
+   "arm": "resolving_tail",
+   "verdict": "absent",
+   "last_ok": null
+  },
+  "prathameshbandal/VerdictAI-8b-V2": {
+   "arm": "resolving_tail",
+   "verdict": "absent",
+   "last_ok": null
+  },
+  "VinitT/Gemma3-Chess-270m": {
+   "arm": "resolving_tail",
+   "verdict": "absent",
+   "last_ok": null
+  },
+  "MergeMerge/gemma-2-2B-allenai-tulu-3-sft-codealpaca": {
+   "arm": "resolving_tail",
+   "verdict": "absent",
+   "last_ok": null
+  },
+  "TIGER-Lab/General-Reasoner-Qwen3-4B": {
+   "arm": "resolving_tail",
+   "verdict": "archived",
+   "last_ok": "20251019182105"
+  },
+  "arise-sustech/llm4decompile-33b": {
+   "arm": "resolving_tail",
+   "verdict": "archived",
+   "last_ok": "20240320135148"
+  },
+  "dulguun222/Mongolhel": {
+   "arm": "resolving_tail",
+   "verdict": "absent",
+   "last_ok": null
+  },
+  "Yntec/rainbowpatch": {
+   "arm": "resolving_tail",
+   "verdict": "archived",
+   "last_ok": "20250621151413"
+  },
+  "MaziyarPanahi/Experiment28M7_M7Alloyingotneoy": {
+   "arm": "resolving_tail",
+   "verdict": "absent",
+   "last_ok": null
+  },
+  "Marcjoni/SingularitySynth-12B": {
+   "arm": "resolving_tail",
+   "verdict": "archived",
+   "last_ok": "20260716044336"
+  },
+  "nullvektordom/grid-runner-7b": {
+   "arm": "resolving_tail",
+   "verdict": "absent",
+   "last_ok": null
+  },
+  "FourOhFour/Zenith_4B": {
+   "arm": "resolving_tail",
+   "verdict": "absent",
+   "last_ok": null
+  },
+  "utter-project/EuroLLM-22B-Preview": {
+   "arm": "resolving_tail",
+   "verdict": "archived",
+   "last_ok": "20260610125944"
+  },
+  "minglingfeng/Ocean_R1_3B_Instruct": {
+   "arm": "resolving_tail",
+   "verdict": "absent",
+   "last_ok": null
+  },
+  "matrixportalx/Anka": {
+   "arm": "resolving_tail",
+   "verdict": "absent",
+   "last_ok": null
+  },
+  "Casual-Autopsy/WorldGen-v1.1": {
+   "arm": "resolving_tail",
+   "verdict": "error",
+   "last_ok": "URLError"
+  },
+  "ycros/crunchy-onion-bagel": {
+   "arm": "resolving_tail",
+   "verdict": "error",
+   "last_ok": "URLError"
+  },
+  "migueldeguzmandev/gpt2-insight-v1.0": {
+   "arm": "resolving_tail",
+   "verdict": "error",
+   "last_ok": "URLError"
+  },
+  "ahans1/8-goldfish-loss-llama-1B": {
+   "arm": "resolving_tail",
+   "verdict": "absent",
+   "last_ok": null
+  },
+  "Goekdeniz-Guelmez/JOSIE-1.1-4B-Thinking": {
+   "arm": "resolving_tail",
+   "verdict": "error",
+   "last_ok": "URLError"
+  },
+  "Hachipo/qwen2.5-0.5B_educational_instruct_top9000_codeonly": {
+   "arm": "resolving_tail",
+   "verdict": "absent",
+   "last_ok": null
+  },
+  "Craleo/Sayo-Qwen-8B": {
+   "arm": "resolving_tail",
+   "verdict": "error",
+   "last_ok": "URLError"
+  },
+  "Statuo/Deepseeker-Kunou-Qwen2.5-14b": {
+   "arm": "resolving_tail",
+   "verdict": "archived",
+   "last_ok": "20250825002639"
+  },
+  "llamafy/Qwen-Qwen2.5-7B-llamafied": {
+   "arm": "resolving_tail",
+   "verdict": "archived",
+   "last_ok": "20250113000323"
+  },
+  "SillyTilly/mistralai_Mistral-Nemo-Base-2407": {
+   "arm": "resolving_tail",
+   "verdict": "archived",
+   "last_ok": "20250710203237"
+  },
+  "yuiseki/YuisekinAI-mistral-en-1.1B-aya": {
+   "arm": "resolving_tail",
+   "verdict": "archived",
+   "last_ok": "20260415012241"
+  },
+  "Gryphe/Pantheon-RP-1.6.2-22b-Small": {
+   "arm": "resolving_tail",
+   "verdict": "archived",
+   "last_ok": "20260129215122"
+  },
+  "AIencoder/Llama3-CodeInstruct-8B": {
+   "arm": "resolving_tail",
+   "verdict": "absent",
+   "last_ok": null
+  },
+  "cathuriges/tigerlily-r1.1": {
+   "arm": "resolving_tail",
+   "verdict": "absent",
+   "last_ok": null
+  },
+  "Elfrino/PsyMedLewd_v3": {
+   "arm": "resolving_tail",
+   "verdict": "absent",
+   "last_ok": null
+  },
+  "vihangd/neuralplats-1.1b-2T-v1": {
+   "arm": "resolving_tail",
+   "verdict": "absent",
+   "last_ok": null
+  },
+  "Chungus817/seed-oss-36b-chat": {
+   "arm": "resolving_tail",
+   "verdict": "absent",
+   "last_ok": null
+  },
+  "cypienai/cymist-2-v03-SFT": {
+   "arm": "resolving_tail",
+   "verdict": "archived",
+   "last_ok": "20250529080217"
+  },
+  "CalmState/gemma-3-4b-polyglot-r1": {
+   "arm": "resolving_tail",
+   "verdict": "absent",
+   "last_ok": null
+  },
+  "DopeyGay/L3-Unholy-Mind-RP-v0.1": {
+   "arm": "resolving_tail",
+   "verdict": "absent",
+   "last_ok": null
+  },
+  "ouzkaan/ManagerGPT-v0.2": {
+   "arm": "resolving_tail",
+   "verdict": "absent",
+   "last_ok": null
+  },
+  "Dat1710/nexus-1.5b": {
+   "arm": "resolving_tail",
+   "verdict": "absent",
+   "last_ok": null
+  },
+  "nineninesix/kani-tts-450m-0.2-pt": {
+   "arm": "resolving_tail",
+   "verdict": "archived",
+   "last_ok": "20260608092936"
+  },
+  "Babitak18/never-existed-9e8cde0aee": {
+   "arm": "never_existed",
+   "verdict": "absent",
+   "last_ok": null
+  },
+  "nonexistent-owner-9f1faa7905/never-existed-9f1faa7905": {
+   "arm": "never_existed",
+   "verdict": "absent",
+   "last_ok": null
+  },
+  "Invalid-Null/never-existed-b774c6430d": {
+   "arm": "never_existed",
+   "verdict": "absent",
+   "last_ok": null
+  },
+  "nonexistent-owner-31f09e14dc/never-existed-31f09e14dc": {
+   "arm": "never_existed",
+   "verdict": "absent",
+   "last_ok": null
+  },
+  "nonexistent-owner-62567e5997/never-existed-62567e5997": {
+   "arm": "never_existed",
+   "verdict": "absent",
+   "last_ok": null
+  },
+  "FynderAI/never-existed-1201ec321d": {
+   "arm": "never_existed",
+   "verdict": "absent",
+   "last_ok": null
+  },
+  "Gragroo/never-existed-7a5385c5a0": {
+   "arm": "never_existed",
+   "verdict": "absent",
+   "last_ok": null
+  },
+  "Jackrong/never-existed-58b48f6f3f": {
+   "arm": "never_existed",
+   "verdict": "absent",
+   "last_ok": null
+  },
+  "nonexistent-owner-3e08d112da/never-existed-3e08d112da": {
+   "arm": "never_existed",
+   "verdict": "absent",
+   "last_ok": null
+  },
+  "Frywind/never-existed-6c6a26de00": {
+   "arm": "never_existed",
+   "verdict": "absent",
+   "last_ok": null
+  },
+  "nonexistent-owner-9cea86c8a8/never-existed-9cea86c8a8": {
+   "arm": "never_existed",
+   "verdict": "absent",
+   "last_ok": null
+  },
+  "nonexistent-owner-38323c45ea/never-existed-38323c45ea": {
+   "arm": "never_existed",
+   "verdict": "absent",
+   "last_ok": null
+  },
+  "Desalegnn/never-existed-aa85968273": {
+   "arm": "never_existed",
+   "verdict": "absent",
+   "last_ok": null
+  },
+  "nonexistent-owner-739b308238/never-existed-739b308238": {
+   "arm": "never_existed",
+   "verdict": "absent",
+   "last_ok": null
+  },
+  "nonexistent-owner-404d34f7a8/never-existed-404d34f7a8": {
+   "arm": "never_existed",
+   "verdict": "absent",
+   "last_ok": null
+  },
+  "BluebrainAI/never-existed-e5c7cd4db3": {
+   "arm": "never_existed",
+   "verdict": "absent",
+   "last_ok": null
+  },
+  "nonexistent-owner-1a012fced0/never-existed-1a012fced0": {
+   "arm": "never_existed",
+   "verdict": "absent",
+   "last_ok": null
+  },
+  "Etherll/never-existed-543467a42a": {
+   "arm": "never_existed",
+   "verdict": "absent",
+   "last_ok": null
+  },
+  "LunaticPython161/never-existed-b54fda6a52": {
+   "arm": "never_existed",
+   "verdict": "absent",
+   "last_ok": null
+  },
+  "nonexistent-owner-c3978a9e6e/never-existed-c3978a9e6e": {
+   "arm": "never_existed",
+   "verdict": "error",
+   "last_ok": "URLError"
+  },
+  "Danaasa/never-existed-22308e258f": {
+   "arm": "never_existed",
+   "verdict": "error",
+   "last_ok": "URLError"
+  },
+  "nonexistent-owner-1f5e41e301/never-existed-1f5e41e301": {
+   "arm": "never_existed",
+   "verdict": "absent",
+   "last_ok": null
+  },
+  "nonexistent-owner-daabbfaf8d/never-existed-daabbfaf8d": {
+   "arm": "never_existed",
+   "verdict": "error",
+   "last_ok": "URLError"
+  },
+  "LOGOS-Hub/never-existed-ec701c07b1": {
+   "arm": "never_existed",
+   "verdict": "error",
+   "last_ok": "URLError"
+  },
+  "2A2I-R/never-existed-783e967990": {
+   "arm": "never_existed",
+   "verdict": "error",
+   "last_ok": "URLError"
+  },
+  "nonexistent-owner-5cc4938491/never-existed-5cc4938491": {
+   "arm": "never_existed",
+   "verdict": "absent",
+   "last_ok": null
+  },
+  "nonexistent-owner-01dac4d5a0/never-existed-01dac4d5a0": {
+   "arm": "never_existed",
+   "verdict": "error",
+   "last_ok": "URLError"
+  },
+  "nonexistent-owner-5f5a351cc2/never-existed-5f5a351cc2": {
+   "arm": "never_existed",
+   "verdict": "absent",
+   "last_ok": null
+  },
+  "BAAI/never-existed-a41c9d2c83": {
+   "arm": "never_existed",
+   "verdict": "absent",
+   "last_ok": null
+  },
+  "KOREAson/never-existed-d37451d943": {
+   "arm": "never_existed",
+   "verdict": "absent",
+   "last_ok": null
+  },
+  "KushGupster/never-existed-0daccd3ce5": {
+   "arm": "never_existed",
+   "verdict": "absent",
+   "last_ok": null
+  },
+  "LMIS-ORG/never-existed-9a26ff566d": {
+   "arm": "never_existed",
+   "verdict": "error",
+   "last_ok": "URLError"
+  },
+  "nonexistent-owner-705bc864ce/never-existed-705bc864ce": {
+   "arm": "never_existed",
+   "verdict": "absent",
+   "last_ok": null
+  },
+  "nonexistent-owner-c5c2dbdaa4/never-existed-c5c2dbdaa4": {
+   "arm": "never_existed",
+   "verdict": "absent",
+   "last_ok": null
+  },
+  "ChenkinNoob/never-existed-3f124b2f00": {
+   "arm": "never_existed",
+   "verdict": "error",
+   "last_ok": "URLError"
+  },
+  "AndresCamargo/never-existed-aeb8e13e03": {
+   "arm": "never_existed",
+   "verdict": "error",
+   "last_ok": "URLError"
+  },
+  "nonexistent-owner-ca5cbe2ea3/never-existed-ca5cbe2ea3": {
+   "arm": "never_existed",
+   "verdict": "error",
+   "last_ok": "URLError"
+  },
+  "Hulk810154/never-existed-a0e22d587c": {
+   "arm": "never_existed",
+   "verdict": "absent",
+   "last_ok": null
+  },
+  "nonexistent-owner-1d89658bf2/never-existed-1d89658bf2": {
+   "arm": "never_existed",
+   "verdict": "absent",
+   "last_ok": null
+  },
+  "nonexistent-owner-5d892d2b7a/never-existed-5d892d2b7a": {
+   "arm": "never_existed",
+   "verdict": "absent",
+   "last_ok": null
+  },
+  "AlekseyCalvin/never-existed-2dd1506ad9": {
+   "arm": "never_existed",
+   "verdict": "absent",
+   "last_ok": null
+  },
+  "nonexistent-owner-545febed4a/never-existed-545febed4a": {
+   "arm": "never_existed",
+   "verdict": "absent",
+   "last_ok": null
+  },
+  "nonexistent-owner-9e7424e0ea/never-existed-9e7424e0ea": {
+   "arm": "never_existed",
+   "verdict": "absent",
+   "last_ok": null
+  },
+  "ForSureTesterSim/never-existed-fd9d6999f3": {
+   "arm": "never_existed",
+   "verdict": "absent",
+   "last_ok": null
+  },
+  "Kate-03/never-existed-9ee6fa7f55": {
+   "arm": "never_existed",
+   "verdict": "absent",
+   "last_ok": null
+  },
+  "nonexistent-owner-c822e9e125/never-existed-c822e9e125": {
+   "arm": "never_existed",
+   "verdict": "absent",
+   "last_ok": null
+  },
+  "Intelligent-Internet/never-existed-2be9ecd218": {
+   "arm": "never_existed",
+   "verdict": "absent",
+   "last_ok": null
+  },
+  "nonexistent-owner-c0fc2a706f/never-existed-c0fc2a706f": {
+   "arm": "never_existed",
+   "verdict": "error",
+   "last_ok": "URLError"
+  },
+  "BillyWang1/never-existed-fca0f04ffa": {
+   "arm": "never_existed",
+   "verdict": "absent",
+   "last_ok": null
+  },
+  "ExponentialScience/never-existed-c7c6732dad": {
+   "arm": "never_existed",
+   "verdict": "error",
+   "last_ok": "URLError"
+  },
+  "nonexistent-owner-dfd240a335/never-existed-dfd240a335": {
+   "arm": "never_existed",
+   "verdict": "absent",
+   "last_ok": null
+  },
+  "Cusul/never-existed-406ef8b4eb": {
+   "arm": "never_existed",
+   "verdict": "error",
+   "last_ok": "URLError"
+  },
+  "Chvigo/never-existed-f83842b9ea": {
+   "arm": "never_existed",
+   "verdict": "error",
+   "last_ok": "URLError"
+  },
+  "nonexistent-owner-1a59305e37/never-existed-1a59305e37": {
+   "arm": "never_existed",
+   "verdict": "absent",
+   "last_ok": null
+  },
+  "nonexistent-owner-de9cd55e86/never-existed-de9cd55e86": {
+   "arm": "never_existed",
+   "verdict": "absent",
+   "last_ok": null
+  },
+  "nonexistent-owner-2b5c2f3511/never-existed-2b5c2f3511": {
+   "arm": "never_existed",
+   "verdict": "absent",
+   "last_ok": null
+  },
+  "ExAi/never-existed-5008d94f9d": {
+   "arm": "never_existed",
+   "verdict": "absent",
+   "last_ok": null
+  },
+  "nonexistent-owner-c632473df3/never-existed-c632473df3": {
+   "arm": "never_existed",
+   "verdict": "absent",
+   "last_ok": null
+  },
+  "JobixAi/never-existed-24c3e59958": {
+   "arm": "never_existed",
+   "verdict": "absent",
+   "last_ok": null
+  },
+  "nonexistent-owner-f5a93a6152/never-existed-f5a93a6152": {
+   "arm": "never_existed",
+   "verdict": "absent",
+   "last_ok": null
+  },
+  "CohereLabs/tiny-aya": {
+   "arm": "phantom_control",
+   "verdict": "absent",
+   "last_ok": null
+  },
+  "LiquidAI/LFM2.5-1.2B": {
+   "arm": "phantom_control",
+   "verdict": "absent",
+   "last_ok": null
+  },
+  "OpenLLM-France/Lucie-7B-Instruct": {
+   "arm": "phantom_control",
+   "verdict": "archived",
+   "last_ok": "20250119115853"
+  },
+  "LiquidAI/LFM2-24B-A2B-Preview": {
+   "arm": "phantom_control",
+   "verdict": "absent",
+   "last_ok": null
+  },
+  "Marvis-AI/marvis-tts-250m-v0.1-base": {
+   "arm": "phantom_control",
+   "verdict": "absent",
+   "last_ok": null
+  },
+  "Qwen/Qwen2.5-0.5B-Instruct-Instruct": {
+   "arm": "phantom_control",
+   "verdict": "absent",
+   "last_ok": null
+  },
+  "HuggingFaceTB/SmolLM3-3B-Instruct": {
+   "arm": "phantom_control",
+   "verdict": "absent",
+   "last_ok": null
+  },
+  "Qwen/Qwen3-Coder-30B-A3B": {
+   "arm": "phantom_control",
+   "verdict": "absent",
+   "last_ok": null
+  },
+  "Qwen/Qwen2.5-VL-3B": {
+   "arm": "phantom_control",
+   "verdict": "absent",
+   "last_ok": null
+  },
+  "Qwen/Qwen3-8B-Instruct": {
+   "arm": "phantom_control",
+   "verdict": "absent",
+   "last_ok": null
+  },
+  "PrimeIntellect/Qwen3-1.7B-SFT": {
+   "arm": "phantom_control",
+   "verdict": "absent",
+   "last_ok": null
+  },
+  "Qwen/Qwen3-VL-235B-A22B": {
+   "arm": "phantom_control",
+   "verdict": "absent",
+   "last_ok": null
+  },
+  "Qwen/Qwen3-VL-4B": {
+   "arm": "phantom_control",
+   "verdict": "error",
+   "last_ok": "URLError"
+  },
+  "Qwen/Qwen3-VL-2B": {
+   "arm": "phantom_control",
+   "verdict": "absent",
+   "last_ok": null
+  },
+  "Qwen/Qwen3-VL-8B": {
+   "arm": "phantom_control",
+   "verdict": "error",
+   "last_ok": "URLError"
+  },
+  "Qwen/Qwen3.6-27B-Instruct": {
+   "arm": "phantom_control",
+   "verdict": "absent",
+   "last_ok": null
+  },
+  "Qwen/Qwen3.6-35B-A3B-Instruct": {
+   "arm": "phantom_control",
+   "verdict": "absent",
+   "last_ok": null
+  },
+  "Qwen/Qwen3.5-9B-Instruct": {
+   "arm": "phantom_control",
+   "verdict": "absent",
+   "last_ok": null
+  },
+  "Qwen/Qwen3.5-4B-Instruct": {
+   "arm": "phantom_control",
+   "verdict": "absent",
+   "last_ok": null
+  },
+  "google/gemma-3-4b": {
+   "arm": "phantom_control",
+   "verdict": "error",
+   "last_ok": "URLError"
+  },
+  "huihui-ai/Qwen2.5-32B-Instruct-abliterated-SFT": {
+   "arm": "phantom_control",
+   "verdict": "error",
+   "last_ok": "URLError"
+  },
+  "ibm-granite/granite-4.1-8b-instruct": {
+   "arm": "phantom_control",
+   "verdict": "error",
+   "last_ok": "URLError"
+  },
+  "Qwen/Qwen3.5-122B-A10B-Instruct": {
+   "arm": "phantom_control",
+   "verdict": "absent",
+   "last_ok": null
+  },
+  "inclusionAI/Ring-1T-preview": {
+   "arm": "phantom_control",
+   "verdict": "archived",
+   "last_ok": "20260223035914"
+  },
+  "meta-llama/Llama-3.1-8B-Instruct-Instruct": {
+   "arm": "phantom_control",
+   "verdict": "absent",
+   "last_ok": null
+  },
+  "meta-llama/Llama-3-70B-Instruct": {
+   "arm": "phantom_control",
+   "verdict": "error",
+   "last_ok": "URLError"
+  },
+  "meta-llama/Llama-3-8B": {
+   "arm": "phantom_control",
+   "verdict": "absent",
+   "last_ok": null
+  },
+  "tencent/WeDLM-7B": {
+   "arm": "phantom_control",
+   "verdict": "absent",
+   "last_ok": null
+  },
+  "meta-llama/Meta-Llama-3.2-1B": {
+   "arm": "phantom_control",
+   "verdict": "absent",
+   "last_ok": null
+  },
+  "tencent/WeDLM-8B": {
+   "arm": "phantom_control",
+   "verdict": "absent",
+   "last_ok": null
+  },
+  "meta-llama/Meta-Llama-3.3-70B-Instruct": {
+   "arm": "phantom_control",
+   "verdict": "absent",
+   "last_ok": null
+  },
+  "unsloth/Meta-Llama-3.2-1B-Instruct": {
+   "arm": "phantom_control",
+   "verdict": "absent",
+   "last_ok": null
+  },
+  "xingyang1/Distill-Any-Depth-Large": {
+   "arm": "phantom_control",
+   "verdict": "absent",
+   "last_ok": null
+  },
+  "utter-project/EuroLLM-22B-Instruct": {
+   "arm": "phantom_control",
+   "verdict": "absent",
+   "last_ok": null
+  },
+  "Scicom-intl/Multilingual-TTS-1.7B": {
+   "arm": "phantom_control",
+   "verdict": "absent",
+   "last_ok": null
+  },
+  "zenlm/zen-nano-instruct": {
+   "arm": "phantom_control",
+   "verdict": "absent",
+   "last_ok": null
+  }
+ }
+}

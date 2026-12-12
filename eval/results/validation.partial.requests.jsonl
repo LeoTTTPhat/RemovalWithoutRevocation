@@ -1,0 +1,2 @@
+{"phase": "initial_run_head_tail", "requests": 3139, "transport_errors": 0, "utc": "2026-08-17T16:56:38.972314+00:00", "note": "head and tail arms; its control arm was vacuous and is superseded"}
+{"phase": "control_redo", "requests": 614, "transport_errors": 0, "utc": "2026-08-17T17:06:47.383313+00:00"}
